@@ -66,13 +66,30 @@
 
   function onSubmit(e) {
     var form = e.target;
+    var btn = form.querySelector('[type="submit"]');
     var honey = form.querySelector('[name="_honey"]');
     if (honey && honey.value) { e.preventDefault(); return; }
+
+    // Nothing visibly happens while the cross-origin post is in flight, so
+    // people press again. On 2026-11-25 one enquiry arrived ten times from
+    // /contact. Lock the form after the first genuine submit: it stops the
+    // duplicates and, more importantly, it tells the visitor the press
+    // registered instead of leaving them guessing on a page ads paid for.
+    if (form.dataset.sent) { e.preventDefault(); return; }
+
     if (Date.now() - opened < MIN_MS) {
       e.preventDefault();
-      var btn = form.querySelector('[type="submit"]');
       if (btn) { btn.textContent = 'One moment, then press again →'; }
       return;
+    }
+
+    form.dataset.sent = '1';
+    if (btn) {
+      btn.textContent = 'Sending…';
+      btn.setAttribute('aria-busy', 'true');
+      // Disabled after the event, never during it: a disabled submit button
+      // is not a successful control and the browser would drop its value.
+      setTimeout(function () { btn.disabled = true; }, 0);
     }
     form.action = ENDPOINT;
     try { localStorage.setItem('bl_quote_sent', String(Date.now())); } catch (err) {}
