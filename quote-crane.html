@@ -76,6 +76,17 @@
   .lp-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:22px 20px}
   .lp-foot a{color:var(--yellow);text-decoration:none}
   .lp-card .cap{border:0;box-shadow:none;background:none;padding:0;margin:0 0 6px}
+
+  .lp-tile a.more{display:inline-block;margin-top:10px;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:13px;letter-spacing:.5px;color:var(--ink);border-bottom:2px solid var(--yellow);text-decoration:none}
+  .lp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:st}
+  .lp-step{border:3px solid var(--ink);background:var(--white);padding:18px 18px 20px;position:relative}
+  .lp-step:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;background:var(--yellow);border:2px solid var(--ink);font-family:"Anton",sans-serif;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+  .lp-step h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:17px;margin:6px 0 6px}
+  .lp-step p{margin:0;color:#4a463b;font-size:14.5px}
+  .lp-metros{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+  .lp-metros a{display:inline-block;border:2px solid var(--ink);background:var(--white);padding:6px 11px;font-weight:600;font-size:14.5px;color:var(--ink);text-decoration:none}
+  .lp-metros a:hover{background:var(--yellow)}
+  .lp-lead{max-width:70ch;color:#4a463b;margin:-10px 0 20px;font-size:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","serviceType":"Crane &amp; Rigging Services","provider":{"@type":"LocalBusiness","@id":"https://badasslogistics.com/#organization","name":"Badass Logistics","telephone":"+1-307-284-1332","url":"https://badasslogistics.com/"},"areaServed":{"@type":"Country","name":"United States"},"description":"Crane and forklift services with operators, including lift planning, machinery loading and unloading, jacking and skidding, set-in-place work, and industrial crating and export packing."}
@@ -91,8 +102,8 @@
 
 <section class="lp-hero"><div class="wrap lp-grid">
   <div>
-    <span class="lp-eyebrow">// crane, forklift, skidding &amp; crating</span>
-    <h1>Crane, crew, <span class="y">and a plan for the pick.</span></h1>
+    <span class="lp-eyebrow">// crane &amp; rigging services · lifts with operators · set-in-place</span>
+    <h1>Crane &amp; Rigging Services. <span class="y">Crane, crew, and a plan for the pick.</span></h1>
     <p class="lp-sub">Crane lifts with operators, forklift loading and unloading, jacking and skidding through buildings with no crane access, set-in-place work, and crating for whatever leaves the site. One call covers the lift and the crew that runs it.</p>
     <ul class="lp-bul">
       <li><b>✓</b><span>Crane lifts with operators and riggers — lift plans, load charts, pick points</span></li>
@@ -165,6 +176,58 @@
   <details class="lpq"><summary>Can you just load our machine onto a truck?</summary><div>Yes — loading and unloading on its own is a normal job for us, whether it’s a forklift job at a dock or a crane pick off a trailer.</div></details>
   <details class="lpq"><summary>Do you build crates?</summary><div>Yes — custom crates, skids, and ISPM-15 heat-treated export packing built around the machine, including vapor barrier and desiccant for ocean freight.</div></details>
   <details class="lpq"><summary>How far ahead do you need to book?</summary><div>Send the load, the site, and the date. Lead time depends on the crane class and the site, and we’ll tell you straight what the window looks like.</div></details>
+  <details class="lpq"><summary>Are you a crane rental company?</summary><div>We provide lifts with the operator, the riggers, the rigging gear and a lift plan — not bare crane rental. The same crew then sets the equipment.</div></details>
+</div></section>
+
+
+<section class="lp-sec" id="services"><div class="wrap">
+  <h2>Crane and rigging services</h2>
+  <p class="lp-lead">Lifts come with the operator, the riggers, the gear and a lift plan — then the same crew sets what was lifted.</p>
+  <div class="lp-cards">
+    <div class="lp-tile"><h3>Crane Service with Operator</h3><p>Cranes sized to the pick, with operators, riggers and a lift plan worked from the load chart.</p><a class="more" href="services/crane-services">More on Crane Service with Operator →</a></div>
+    <div class="lp-tile"><h3>Critical Lift Planning</h3><p>Load weight, center of gravity, radius, ground bearing and rigging gear worked out before the crane arrives.</p><a class="more" href="services/heavy-lift-rigging">More on Critical Lift Planning →</a></div>
+    <div class="lp-tile"><h3>Rooftop Unit &amp; Chiller Lifts</h3><p>RTUs, chillers and air handlers flown to rooftops and mezzanines and set on their curbs and pads.</p><a class="more" href="services/hvac-chiller-rigging">More on Rooftop Unit &amp; Chiller Lifts →</a></div>
+    <div class="lp-tile"><h3>Set-In-Place Services</h3><p>Equipment lifted, skidded into position, set and leveled by the same crew that made the pick.</p><a class="more" href="services/rigging">More on Set-In-Place Services →</a></div>
+    <div class="lp-tile"><h3>Jacking, Skidding &amp; Gantry</h3><p>Loads moved and raised inside buildings where no crane can reach.</p><a class="more" href="services/heavy-lift-rigging">More on Jacking, Skidding &amp; Gantry →</a></div>
+    <div class="lp-tile"><h3>Forklift Loading &amp; Unloading</h3><p>Machinery and crates on and off trailers, containers and docks.</p><a class="more" href="services/forklift-loading-unloading">More on Forklift Loading &amp; Unloading →</a></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" style="background:#f4f1e6;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)"><div class="wrap">
+  <h2>How a job runs</h2>
+  <div class="lp-steps">
+    <div class="lp-step"><h3>Send the load</h3><p>What it weighs, where it sits, where it’s going, and the date.</p></div>
+    <div class="lp-step"><h3>Lift plan</h3><p>Crane class, radius, ground bearing and rigging gear planned against the load chart.</p></div>
+    <div class="lp-step"><h3>Lift day</h3><p>Crane, operator, riggers and gear arrive together — you aren’t coordinating three vendors that morning.</p></div>
+    <div class="lp-step"><h3>Set and finished</h3><p>The same crew skids it into position, sets and levels it.</p></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" id="where"><div class="wrap">
+  <h2>Crane and rigging crews in your metro</h2>
+  <p class="lp-lead">Rigging crews cover these metros, and 88 locations cover all 50 states. Pick your city for local crane and rigging detail.</p>
+  <ul class="lp-metros">
+    <li><a href="services/crane-services/houston-tx">Houston</a></li>
+    <li><a href="services/crane-services/chicago-il">Chicago</a></li>
+    <li><a href="services/crane-services/detroit-mi">Detroit</a></li>
+    <li><a href="services/crane-services/dallas-tx">Dallas</a></li>
+    <li><a href="services/crane-services/atlanta-ga">Atlanta</a></li>
+    <li><a href="services/crane-services/cleveland-oh">Cleveland</a></li>
+    <li><a href="services/crane-services/charlotte-nc">Charlotte</a></li>
+    <li><a href="services/crane-services/indianapolis-in">Indianapolis</a></li>
+    <li><a href="services/crane-services/columbus-oh">Columbus</a></li>
+    <li><a href="services/crane-services/milwaukee-wi">Milwaukee</a></li>
+    <li><a href="services/crane-services/nashville-tn">Nashville</a></li>
+    <li><a href="services/crane-services/pittsburgh-pa">Pittsburgh</a></li>
+    <li><a href="services/crane-services/phoenix-az">Phoenix</a></li>
+    <li><a href="services/crane-services/kansas-city-mo">Kansas City</a></li>
+    <li><a href="services/crane-services/st-louis-mo">St. Louis</a></li>
+    <li><a href="services/crane-services/denver-co">Denver</a></li>
+    <li><a href="services/crane-services/minneapolis-mn">Minneapolis</a></li>
+    <li><a href="services/crane-services/louisville-ky">Louisville</a></li>
+    <li><a href="services/crane-services/san-antonio-tx">San Antonio</a></li>
+    <li><a href="services/crane-services/memphis-tn">Memphis</a></li>
+  </ul>
 </div></section>
 
 <div class="lp-cta"><div class="wrap">

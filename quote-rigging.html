@@ -76,6 +76,17 @@
   .lp-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:22px 20px}
   .lp-foot a{color:var(--yellow);text-decoration:none}
   .lp-card .cap{border:0;box-shadow:none;background:none;padding:0;margin:0 0 6px}
+
+  .lp-tile a.more{display:inline-block;margin-top:10px;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:13px;letter-spacing:.5px;color:var(--ink);border-bottom:2px solid var(--yellow);text-decoration:none}
+  .lp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:st}
+  .lp-step{border:3px solid var(--ink);background:var(--white);padding:18px 18px 20px;position:relative}
+  .lp-step:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;background:var(--yellow);border:2px solid var(--ink);font-family:"Anton",sans-serif;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+  .lp-step h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:17px;margin:6px 0 6px}
+  .lp-step p{margin:0;color:#4a463b;font-size:14.5px}
+  .lp-metros{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+  .lp-metros a{display:inline-block;border:2px solid var(--ink);background:var(--white);padding:6px 11px;font-weight:600;font-size:14.5px;color:var(--ink);text-decoration:none}
+  .lp-metros a:hover{background:var(--yellow)}
+  .lp-lead{max-width:70ch;color:#4a463b;margin:-10px 0 20px;font-size:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","serviceType":"Industrial Rigging","provider":{"@type":"LocalBusiness","@id":"https://badasslogistics.com/#organization","name":"Badass Logistics","telephone":"+1-307-284-1332","url":"https://badasslogistics.com/"},"areaServed":{"@type":"Country","name":"United States"},"description":"Industrial rigging, machine setting, and heavy lifts up to 200,000 lbs and beyond, with project freight between facilities and re-leveling to spec."}
@@ -90,8 +101,8 @@
 
 <section class="lp-hero"><div class="wrap lp-grid">
   <div>
-    <span class="lp-eyebrow">// industrial rigging &amp; machine moving</span>
-    <h1>Too heavy to move? <span class="y">We rig it.</span></h1>
+    <span class="lp-eyebrow">// rigging services · millwright · machine moving · plant relocation</span>
+    <h1>Industrial Rigging Company. <span class="y">We rig it.</span></h1>
     <p class="lp-sub">Engineered lifts, machine setting, and heavy moves — rigged, moved, and re-leveled by one accountable crew. From a few hundred pounds to 200,000+, through tight doorways and onto trailers without a scratch.</p>
     <ul class="lp-bul">
       <li><b>✓</b><span>Lifts to 200,000+ lbs — cranes, gantries, air skates, jack-and-slide</span></li>
@@ -161,6 +172,61 @@
   <details class="lpq"><summary>Can you move it to another facility?</summary><div>Yes — we manage it as project freight: prepped or crated, moved through our licensed broker and carrier partners, and set by the same crew at the other end, with no hand-off between a rigger, a trucking company, and an installer.</div></details>
   <details class="lpq"><summary>How fast can you quote?</summary><div>Tell us the machine and the site and we'll get back to you fast, often the same day, with a plan. Every move is priced after we understand the load and access.</div></details>
   <details class="lpq"><summary>What areas do you cover?</summary><div>Nationwide — 88 locations covering all 50 states.</div></details>
+  <details class="lpq"><summary>Are you a rigging company or a trucking company?</summary><div>A rigging company. Our crews rig, move and set machines. When a machine leaves the building, the freight moves through our network of licensed broker and carrier partners, coordinated inside the project plan.</div></details>
+  <details class="lpq"><summary>Do you offer millwright services?</summary><div>Yes. Machines are set on their anchors, shimmed and leveled to the manufacturer’s spec, with drives aligned — by the same crew that moved them.</div></details>
+  <details class="lpq"><summary>Can you relocate a whole plant or production line?</summary><div>Yes. Lines are tagged, mapped and photographed during teardown, moved in reassembly order, then rebuilt and leveled at the new site.</div></details>
+  <details class="lpq"><summary>Do you install new machines?</summary><div>Yes. We take new equipment off the delivery, rig it into the building, set it on its foundation and level it so the OEM can commission it.</div></details>
+</div></section>
+
+
+<section class="lp-sec" id="services"><div class="wrap">
+  <h2>Rigging services, start to finish</h2>
+  <p class="lp-lead">One rigging crew for the whole job — from the first pick to the last shim. Each service below has its own page with the detail.</p>
+  <div class="lp-cards">
+    <div class="lp-tile"><h3>Industrial Rigging</h3><p>Machines, presses, tanks and process equipment rigged out, moved and set. Cranes, gantries, air skates and jack-and-slide sized to the load and the floor.</p><a class="more" href="services/rigging">More on Industrial Rigging →</a></div>
+    <div class="lp-tile"><h3>Millwright Services</h3><p>Setting, anchoring, shimming and leveling to the manufacturer’s spec, with drives and couplings aligned so the machine is ready for start-up.</p><a class="more" href="services/millwright-services">More on Millwright Services →</a></div>
+    <div class="lp-tile"><h3>Machine Installation</h3><p>New equipment off the delivery, through the building and onto its foundation — set, anchored and leveled for the OEM’s commissioning tech.</p><a class="more" href="services/millwright-services">More on Machine Installation →</a></div>
+    <div class="lp-tile"><h3>Plant &amp; Factory Relocation</h3><p>Whole lines and plants moved in sequence: every machine tagged and photographed at teardown, then rebuilt in the same order at the new site.</p><a class="more" href="services/plant-relocation">More on Plant &amp; Factory Relocation →</a></div>
+    <div class="lp-tile"><h3>Machine Moving</h3><p>Single machines moved across the floor, across town or to another state, with the freight coordinated inside the project plan.</p><a class="more" href="services/machinery-moving">More on Machine Moving →</a></div>
+    <div class="lp-tile"><h3>Machinery Removal</h3><p>Old equipment disconnected, rigged out and taken away, so the floor is clear for what comes next.</p><a class="more" href="services/machinery-removal">More on Machinery Removal →</a></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" style="background:#f4f1e6;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)"><div class="wrap">
+  <h2>How a job runs</h2>
+  <div class="lp-steps">
+    <div class="lp-step"><h3>Tell us the machine</h3><p>Make, model and weight, where it sits and where it’s going. Photos of the machine and the route help.</p></div>
+    <div class="lp-step"><h3>We plan the pick</h3><p>Center of gravity, pick points, floor loading, door widths and the right gear — worked out before rig day.</p></div>
+    <div class="lp-step"><h3>One crew moves it</h3><p>The same crew rigs it out, moves it and sets it at the other end. No hand-off between three companies.</p></div>
+    <div class="lp-step"><h3>Set and leveled</h3><p>Anchored, shimmed and leveled to spec, then handed back ready for your team to recommission.</p></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" id="where"><div class="wrap">
+  <h2>Rigging crews in your metro</h2>
+  <p class="lp-lead">Rigging crews cover these metros, and 88 locations cover all 50 states. Pick your city for local rigging detail.</p>
+  <ul class="lp-metros">
+    <li><a href="services/rigging/houston-tx">Houston</a></li>
+    <li><a href="services/rigging/chicago-il">Chicago</a></li>
+    <li><a href="services/rigging/detroit-mi">Detroit</a></li>
+    <li><a href="services/rigging/dallas-tx">Dallas</a></li>
+    <li><a href="services/rigging/atlanta-ga">Atlanta</a></li>
+    <li><a href="services/rigging/cleveland-oh">Cleveland</a></li>
+    <li><a href="services/rigging/charlotte-nc">Charlotte</a></li>
+    <li><a href="services/rigging/indianapolis-in">Indianapolis</a></li>
+    <li><a href="services/rigging/columbus-oh">Columbus</a></li>
+    <li><a href="services/rigging/milwaukee-wi">Milwaukee</a></li>
+    <li><a href="services/rigging/nashville-tn">Nashville</a></li>
+    <li><a href="services/rigging/pittsburgh-pa">Pittsburgh</a></li>
+    <li><a href="services/rigging/phoenix-az">Phoenix</a></li>
+    <li><a href="services/rigging/kansas-city-mo">Kansas City</a></li>
+    <li><a href="services/rigging/st-louis-mo">St. Louis</a></li>
+    <li><a href="services/rigging/denver-co">Denver</a></li>
+    <li><a href="services/rigging/minneapolis-mn">Minneapolis</a></li>
+    <li><a href="services/rigging/louisville-ky">Louisville</a></li>
+    <li><a href="services/rigging/san-antonio-tx">San Antonio</a></li>
+    <li><a href="services/rigging/memphis-tn">Memphis</a></li>
+  </ul>
 </div></section>
 
 <div class="lp-cta"><div class="wrap">

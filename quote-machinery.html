@@ -76,6 +76,17 @@
   .lp-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:22px 20px}
   .lp-foot a{color:var(--yellow);text-decoration:none}
   .lp-card .cap{border:0;box-shadow:none;background:none;padding:0;margin:0 0 6px}
+
+  .lp-tile a.more{display:inline-block;margin-top:10px;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:13px;letter-spacing:.5px;color:var(--ink);border-bottom:2px solid var(--yellow);text-decoration:none}
+  .lp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:st}
+  .lp-step{border:3px solid var(--ink);background:var(--white);padding:18px 18px 20px;position:relative}
+  .lp-step:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;background:var(--yellow);border:2px solid var(--ink);font-family:"Anton",sans-serif;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+  .lp-step h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:17px;margin:6px 0 6px}
+  .lp-step p{margin:0;color:#4a463b;font-size:14.5px}
+  .lp-metros{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+  .lp-metros a{display:inline-block;border:2px solid var(--ink);background:var(--white);padding:6px 11px;font-weight:600;font-size:14.5px;color:var(--ink);text-decoration:none}
+  .lp-metros a:hover{background:var(--yellow)}
+  .lp-lead{max-width:70ch;color:#4a463b;margin:-10px 0 20px;font-size:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","serviceType":"Machinery Moving","provider":{"@type":"LocalBusiness","@id":"https://badasslogistics.com/#organization","name":"Badass Logistics","telephone":"+1-307-284-1332","url":"https://badasslogistics.com/"},"areaServed":{"@type":"Country","name":"United States"},"description":"Machinery moving and rigging for CNC machines, presses, generators, transformers, switchgear and complete production lines, including setting, anchoring and precision leveling."}
@@ -91,8 +102,8 @@
 
 <section class="lp-hero"><div class="wrap lp-grid">
   <div>
-    <span class="lp-eyebrow">// cnc, presses, generators &amp; transformers</span>
-    <h1>Off the floor. <span class="y">Onto the pad. Level.</span></h1>
+    <span class="lp-eyebrow">// machinery moving company · cnc · presses · generators &amp; transformers</span>
+    <h1>Machinery Movers. <span class="y">Off the floor. Onto the pad. Level.</span></h1>
     <p class="lp-sub">CNC machining centers, stamping presses, gensets, transformers, switchgear, and whole production lines — disconnected, rigged out, moved, set on the new foundation and leveled to the builder’s spec by one crew.</p>
     <ul class="lp-bul">
       <li><b>✓</b><span>CNC &amp; machine tools, presses, injection molding, packaging &amp; converting lines</span></li>
@@ -165,6 +176,60 @@
   <details class="lpq"><summary>Can you move it to another state?</summary><div>Yes. Machines are prepped or crated and moved between sites through our licensed broker and carrier partners, then set and leveled by the same crew at the other end.</div></details>
   <details class="lpq"><summary>Do you move transformers and generators?</summary><div>Yes — dry-type and oil-filled transformers, switchgear, gensets, and powerhouse equipment, rigged and set on pads or skids.</div></details>
   <details class="lpq"><summary>Can you relocate a whole line?</summary><div>Yes. Lines are tagged, mapped and photographed during teardown, moved in reassembly order, then rebuilt, leveled and aligned in sequence.</div></details>
+  <details class="lpq"><summary>Are you a machinery moving company or a trucking company?</summary><div>A machinery moving and rigging company. Our crews rig, move and set the machines. Freight between sites moves through our licensed broker and carrier partners, coordinated inside the project plan.</div></details>
+  <details class="lpq"><summary>Do you move CNC machines and whole machine shops?</summary><div>Yes — single CNC machines, machining centers, lathes and press brakes, or a complete machine shop relocation, each machine re-leveled to spec.</div></details>
+  <details class="lpq"><summary>Can you remove and decommission old machinery?</summary><div>Yes. Equipment is disconnected, rigged out and removed so the space is clear for new equipment or for handing the building back.</div></details>
+</div></section>
+
+
+<section class="lp-sec" id="services"><div class="wrap">
+  <h2>Machinery moving services</h2>
+  <p class="lp-lead">Industrial machinery movers for single machines, machine shops and whole production lines. Each service below has its own page with the detail.</p>
+  <div class="lp-cards">
+    <div class="lp-tile"><h3>Machinery Moving</h3><p>Machines rigged out, moved across the plant or between facilities, set on the pad and leveled to the builder’s spec.</p><a class="more" href="services/machinery-moving">More on Machinery Moving →</a></div>
+    <div class="lp-tile"><h3>CNC &amp; Machine Tool Movers</h3><p>Mills, lathes, machining centers and press brakes skated out, moved and re-leveled — machine shop relocations included.</p><a class="more" href="services/cnc-machine-movers">More on CNC &amp; Machine Tool Movers →</a></div>
+    <div class="lp-tile"><h3>Production Line Relocation</h3><p>Packaging, converting, molding and assembly lines torn down in sequence and rebuilt in the same order.</p><a class="more" href="services/plant-relocation">More on Production Line Relocation →</a></div>
+    <div class="lp-tile"><h3>Machinery Removal &amp; Decommissioning</h3><p>Old or surplus equipment disconnected, rigged out and removed so the floor is clear.</p><a class="more" href="services/machinery-removal">More on Machinery Removal &amp; Decommissioning →</a></div>
+    <div class="lp-tile"><h3>Transformers, Generators &amp; Switchgear</h3><p>Electrical and powerhouse equipment rigged, moved and set on pads or skids.</p><a class="more" href="services/transformer-generator-rigging">More on Transformers, Generators &amp; Switchgear →</a></div>
+    <div class="lp-tile"><h3>Equipment Relocation</h3><p>When a machine moves to another site, the freight runs through our licensed carrier partners inside the project plan — set by the same crew at the other end.</p><a class="more" href="services/project-freight">More on Equipment Relocation →</a></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" style="background:#f4f1e6;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)"><div class="wrap">
+  <h2>How a job runs</h2>
+  <div class="lp-steps">
+    <div class="lp-step"><h3>Send the machine</h3><p>Make, model, weight and both sites. Photos of the machine, the doors and the route help us quote it fast.</p></div>
+    <div class="lp-step"><h3>We engineer the move</h3><p>Pick points, center of gravity, floor loading and the gear — cranes, gantries, skates or jack-and-slide — planned first.</p></div>
+    <div class="lp-step"><h3>Rigged out and moved</h3><p>Disconnected for the move, rigged out, moved across the plant or to the new facility.</p></div>
+    <div class="lp-step"><h3>Set, leveled, running</h3><p>Set on anchors, shimmed and leveled to the builder’s spec, drives aligned, ready for start-up.</p></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" id="where"><div class="wrap">
+  <h2>Machinery movers in your metro</h2>
+  <p class="lp-lead">Rigging crews cover these metros, and 88 locations cover all 50 states. Pick your city for local machinery moving detail.</p>
+  <ul class="lp-metros">
+    <li><a href="services/machinery-moving/houston-tx">Houston</a></li>
+    <li><a href="services/machinery-moving/chicago-il">Chicago</a></li>
+    <li><a href="services/machinery-moving/detroit-mi">Detroit</a></li>
+    <li><a href="services/machinery-moving/dallas-tx">Dallas</a></li>
+    <li><a href="services/machinery-moving/atlanta-ga">Atlanta</a></li>
+    <li><a href="services/machinery-moving/cleveland-oh">Cleveland</a></li>
+    <li><a href="services/machinery-moving/charlotte-nc">Charlotte</a></li>
+    <li><a href="services/machinery-moving/indianapolis-in">Indianapolis</a></li>
+    <li><a href="services/machinery-moving/columbus-oh">Columbus</a></li>
+    <li><a href="services/machinery-moving/milwaukee-wi">Milwaukee</a></li>
+    <li><a href="services/machinery-moving/nashville-tn">Nashville</a></li>
+    <li><a href="services/machinery-moving/pittsburgh-pa">Pittsburgh</a></li>
+    <li><a href="services/machinery-moving/phoenix-az">Phoenix</a></li>
+    <li><a href="services/machinery-moving/kansas-city-mo">Kansas City</a></li>
+    <li><a href="services/machinery-moving/st-louis-mo">St. Louis</a></li>
+    <li><a href="services/machinery-moving/denver-co">Denver</a></li>
+    <li><a href="services/machinery-moving/minneapolis-mn">Minneapolis</a></li>
+    <li><a href="services/machinery-moving/louisville-ky">Louisville</a></li>
+    <li><a href="services/machinery-moving/san-antonio-tx">San Antonio</a></li>
+    <li><a href="services/machinery-moving/memphis-tn">Memphis</a></li>
+  </ul>
 </div></section>
 
 <div class="lp-cta"><div class="wrap">

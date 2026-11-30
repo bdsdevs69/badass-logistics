@@ -76,6 +76,17 @@
   .lp-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:22px 20px}
   .lp-foot a{color:var(--yellow);text-decoration:none}
   .lp-card .cap{border:0;box-shadow:none;background:none;padding:0;margin:0 0 6px}
+
+  .lp-tile a.more{display:inline-block;margin-top:10px;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:13px;letter-spacing:.5px;color:var(--ink);border-bottom:2px solid var(--yellow);text-decoration:none}
+  .lp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:st}
+  .lp-step{border:3px solid var(--ink);background:var(--white);padding:18px 18px 20px;position:relative}
+  .lp-step:before{counter-increment:st;content:counter(st);position:absolute;top:-14px;left:14px;background:var(--yellow);border:2px solid var(--ink);font-family:"Anton",sans-serif;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+  .lp-step h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:17px;margin:6px 0 6px}
+  .lp-step p{margin:0;color:#4a463b;font-size:14.5px}
+  .lp-metros{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+  .lp-metros a{display:inline-block;border:2px solid var(--ink);background:var(--white);padding:6px 11px;font-weight:600;font-size:14.5px;color:var(--ink);text-decoration:none}
+  .lp-metros a:hover{background:var(--yellow)}
+  .lp-lead{max-width:70ch;color:#4a463b;margin:-10px 0 20px;font-size:16px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","serviceType":"Medical Equipment Rigging","provider":{"@type":"LocalBusiness","@id":"https://badasslogistics.com/#organization","name":"Badass Logistics","telephone":"+1-307-284-1332","url":"https://badasslogistics.com/"},"areaServed":{"@type":"Country","name":"United States"},"description":"Rigging and transport of medical imaging equipment — MRI, CT, PET, X-ray, C-arm, cath lab and linear accelerator systems — with shock and tilt monitoring and OEM coordination."}
@@ -91,8 +102,8 @@
 
 <section class="lp-hero"><div class="wrap lp-grid">
   <div>
-    <span class="lp-eyebrow">// mri, ct, x-ray &amp; linac rigging</span>
-    <h1>Imaging equipment <span class="y">moves quiet.</span></h1>
+    <span class="lp-eyebrow">// medical equipment movers · mri · ct · x-ray &amp; linac</span>
+    <h1>Medical Equipment Movers. <span class="y">Imaging moves, done quiet.</span></h1>
     <p class="lp-sub">MRI magnets, CT and PET gantries, X-ray and cath lab systems, linear accelerators. Rigged out, monitored the whole way, and set in the new room for your OEM to bring back online — without tearing up a working hospital.</p>
     <ul class="lp-bul">
       <li><b>✓</b><span>MRI, CT, PET, X-ray, C-arm, mammo, cath lab &amp; linear accelerators</span></li>
@@ -165,6 +176,58 @@
   <details class="lpq"><summary>Can you work nights or weekends?</summary><div>Yes — most imaging moves are scheduled outside clinical hours so the department keeps running. We plan the window around your schedule, not ours.</div></details>
   <details class="lpq"><summary>How do you protect the system in transit?</summary><div>Shock and tilt indicators from rig-out to set-down, protection and crating matched to the unit, and air-ride transport between sites through our licensed broker and carrier partners.</div></details>
   <details class="lpq"><summary>Do you move mobile MRI and CT coaches?</summary><div>Yes — loading, unloading, and setting mobile imaging units on their pads, plus the rigging when a unit moves in or out of a fixed building.</div></details>
+  <details class="lpq"><summary>Do you move MRI and CT scanners between hospitals?</summary><div>Yes. We rig the system out, move it between sites on air-ride equipment through our licensed carrier partners, and set it for your service engineer at the new site.</div></details>
+  <details class="lpq"><summary>Can you move hospital equipment without closing the department?</summary><div>Usually yes. Most imaging and hospital equipment moves are planned outside clinical hours so the department keeps running.</div></details>
+</div></section>
+
+
+<section class="lp-sec" id="services"><div class="wrap">
+  <h2>Medical &amp; hospital equipment moving</h2>
+  <p class="lp-lead">Imaging and hospital equipment relocation, worked to the OEM’s handling plan and scheduled around clinical hours.</p>
+  <div class="lp-cards">
+    <div class="lp-tile"><h3>MRI Rigging &amp; MRI Machine Movers</h3><p>Magnets rigged out and in on the OEM’s handling plan, with the route surveyed before anything is disconnected.</p><a class="more" href="services/mri-medical-equipment-rigging">More on MRI Rigging &amp; MRI Machine Movers →</a></div>
+    <div class="lp-tile"><h3>CT Scanner Moving</h3><p>Gantries and tables moved as a system and set back on their pads, room to room or site to site.</p><a class="more" href="services/mri-medical-equipment-rigging">More on CT Scanner Moving →</a></div>
+    <div class="lp-tile"><h3>X-Ray &amp; C-Arm Moving</h3><p>Radiographic rooms, C-arms and fluoroscopy units moved and set for re-installation.</p><a class="more" href="services/mri-medical-equipment-rigging">More on X-Ray &amp; C-Arm Moving →</a></div>
+    <div class="lp-tile"><h3>Linear Accelerator Removal</h3><p>Linac components rigged in and out of shielded vaults on planned paths.</p><a class="more" href="services/mri-medical-equipment-rigging">More on Linear Accelerator Removal →</a></div>
+    <div class="lp-tile"><h3>Hospital Equipment Relocation</h3><p>Cath lab, surgical and lab equipment moved around live departments, nights and weekends when needed.</p><a class="more" href="services/lab-equipment-movers">More on Hospital Equipment Relocation →</a></div>
+    <div class="lp-tile"><h3>Moves Between Facilities</h3><p>Transport between sites runs on air-ride equipment through our licensed carrier partners, monitored from rig-out to set-down.</p><a class="more" href="services/project-freight">More on Moves Between Facilities →</a></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" style="background:#f4f1e6;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)"><div class="wrap">
+  <h2>How a job runs</h2>
+  <div class="lp-steps">
+    <div class="lp-step"><h3>Tell us the system</h3><p>Make, model, the room it’s in and where it’s going. Your OEM’s de-install date if you have it.</p></div>
+    <div class="lp-step"><h3>Route survey</h3><p>Door widths, corridor turns, elevator ratings and floor loading checked before anything is disconnected.</p></div>
+    <div class="lp-step"><h3>Rig, move, protect</h3><p>Rigged out on the OEM’s handling plan, with shock and tilt indicators riding along the whole way.</p></div>
+    <div class="lp-step"><h3>Set for the engineer</h3><p>Set on its pad and handed to your service engineer to recommission, on schedule.</p></div>
+  </div>
+</div></section>
+
+<section class="lp-sec" id="where"><div class="wrap">
+  <h2>Medical equipment movers in your metro</h2>
+  <p class="lp-lead">Rigging crews cover these metros, and 88 locations cover all 50 states. Pick your city for local medical equipment moving detail.</p>
+  <ul class="lp-metros">
+    <li><a href="services/mri-medical-equipment-rigging/houston-tx">Houston</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/chicago-il">Chicago</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/detroit-mi">Detroit</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/dallas-tx">Dallas</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/atlanta-ga">Atlanta</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/cleveland-oh">Cleveland</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/charlotte-nc">Charlotte</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/indianapolis-in">Indianapolis</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/columbus-oh">Columbus</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/milwaukee-wi">Milwaukee</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/nashville-tn">Nashville</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/pittsburgh-pa">Pittsburgh</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/phoenix-az">Phoenix</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/kansas-city-mo">Kansas City</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/st-louis-mo">St. Louis</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/denver-co">Denver</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/minneapolis-mn">Minneapolis</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/san-antonio-tx">San Antonio</a></li>
+    <li><a href="services/mri-medical-equipment-rigging/memphis-tn">Memphis</a></li>
+  </ul>
 </div></section>
 
 <div class="lp-cta"><div class="wrap">
