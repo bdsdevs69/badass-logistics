@@ -18,8 +18,35 @@
 (function () {
   var ENDPOINT = 'https://formsubmit.co/' + ['info', 'badasslogistics.com'].join('@');
   var PORTAL = 'https://badass-ops-production.up.railway.app/api/leads';
+  // Second delivery path. The beacon above is a cross-origin request to a
+  // domain that is not this site, and content blockers do block those — the
+  // enquiry still emails but the portal never hears about it. FormSubmit
+  // calls this from its own server instead, so it survives anything
+  // happening in the visitor's browser. FormSubmit publishes no signature,
+  // so the unguessable URL is the only credential; it is assembled here at
+  // submit time rather than sitting in the page HTML.
+  var HOOK = 'https://badass-ops-production.up.railway.app/api/fs/' + '6783f8097652275e550b81051741546e';
   var MIN_MS = 3000;
   var opened = Date.now();
+
+  // One short reference per submission. It rides along in the beacon and
+  // through FormSubmit into the webhook, and it is the only thing that lets
+  // the two be recognised as the same enquiry — FormSubmit sends no id or
+  // timestamp of its own. Short and readable because it also shows up in
+  // the notification email, where it is useful for tracing a lead.
+  function makeRef() {
+    var s = '';
+    try {
+      var a = new Uint8Array(5); crypto.getRandomValues(a);
+      for (var i = 0; i < a.length; i++) s += ('0' + a[i].toString(16)).slice(-2);
+    } catch (err) { s = String(Date.now().toString(36)) + Math.random().toString(36).slice(2, 6); }
+    return s;
+  }
+  function hidden(form, name, value) {
+    var el = form.querySelector('input[name="' + name + '"]');
+    if (!el) { el = document.createElement('input'); el.type = 'hidden'; el.name = name; form.appendChild(el); }
+    el.value = value;
+  }
 
   // Google's click id lands on the landing page, which is usually not the
   // page the form sits on. Remember it for the session so a lead can still
@@ -84,6 +111,9 @@
     }
 
     form.dataset.sent = '1';
+    var ref = makeRef();
+    hidden(form, 'ref', ref);
+    hidden(form, '_webhook', HOOK);
     if (btn) {
       btn.textContent = 'Sending…';
       btn.setAttribute('aria-busy', 'true');
