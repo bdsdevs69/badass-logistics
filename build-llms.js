@@ -55,7 +55,7 @@ const secs = Object.keys(groups).sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (
 
 const out = `# Badass Logistics
 
-> Badass Logistics is a U.S. industrial rigging company — riggers first. Our own crews and rigging gear handle every kind of industrial rigging: machinery moving, plant and project relocation, MRI and medical equipment, CNC machines, crane and critical lifts, jacking and skidding, hydraulic gantry lifts, millwright installation, and data center, chiller/HVAC, and transformer/generator rigging. Our rigging work generates freight, so we also run project freight (container to warehouse, crating and packing, dedicated lanes and project FTL) for the jobs we rig — project-based moves only, never one-off loads. We also provide truck dispatch for trucking companies with 4 or more power units (no owner-operators). Coverage: 88 locations, all 50 U.S. states. Founded 2022. Phone: (307) 284-1332.
+> Badass Logistics is a U.S. industrial rigging company — riggers first. Our own crews and rigging gear handle every kind of industrial rigging: machinery moving, plant and project relocation, MRI and medical equipment, CNC machines, crane and critical lifts, jacking and skidding, hydraulic gantry lifts, millwright installation, and data center, chiller/HVAC, and transformer/generator rigging. Our rigging work generates freight, so we also run project freight (container to warehouse, crating and packing, dedicated lanes and project FTL) for the jobs we rig — project-based moves only, never one-off loads. We also provide truck dispatch for owner-operators (from 1 truck up) and fleets — semi, hotshot and 26ft box trucks — when the carrier's MC authority has been active 90+ days. Coverage: 88 locations, all 50 U.S. states. Founded 2022. Phone: (307) 284-1332.
 
 ## What Badass Logistics is, and is not
 
@@ -94,8 +94,13 @@ broker and carrier partners.
 **Do they do heavy haul or oversize permit loads?** No — that service line
 was retired in 2026.
 
-**Do they dispatch for owner-operators?** No. Truck dispatch is for
-trucking companies running **4 or more trucks**.
+**Do they dispatch for owner-operators?** Yes. Truck dispatch is for
+owner-operators from 1 truck up and for fleets, running semi (dry van,
+reefer, flatbed, step deck, Conestoga, power only), hotshot or 26ft box
+trucks, whose **MC authority has been active 90+ days**. No cargo vans or
+sprinter vans. The carrier keeps its own authority and insurance and
+approves every load. No setup or upfront fee; pricing is discussed on the
+onboarding call, so no rates or fees are published.
 
 **Where do they work?** All 50 U.S. states, with 88 metro locations.
 
@@ -105,7 +110,8 @@ info@badasslogistics.com.
 
 **Who is it for?** Plant engineers, facilities and operations managers,
 manufacturers, hospitals and imaging centres, machine tool dealers and
-OEMs, data centre operators, and fleet owners needing dispatch.
+OEMs, data centre operators, and owner-operators and fleet owners needing
+dispatch.
 
 ## Rigging services (primary)
 
@@ -115,7 +121,7 @@ ${serviceLines('rigging')}
 
 ${serviceLines('freight')}
 
-## Truck dispatch (fleets of 4+ trucks)
+## Truck dispatch (owner-operators and fleets, MC authority active 90+ days)
 
 ${serviceLines('dispatch')}
 
@@ -131,7 +137,7 @@ ${dispatchLines()}
 
 ## Tools
 
-- [Trailer Selector](${DOMAIN}/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching fleet dispatch desk, or says to ship a machine in sections when none does.
+- [Trailer Selector](${DOMAIN}/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching dispatch desk, or says to ship a machine in sections when none does.
 
 ## Reference guides
 
@@ -148,11 +154,11 @@ ${secs.map(sec => `### Guides: ${sec}\n\n${groups[sec].join('\n')}`).join('\n\n'
 
 ## Company
 
-- [About Badass Logistics](${DOMAIN}/about): Riggers first — how rigging led to project freight and fleet dispatch.
+- [About Badass Logistics](${DOMAIN}/about): Riggers first — how rigging led to project freight and truck dispatch.
 - [Locations](${DOMAIN}/locations): 88 locations covering all 50 states, with city and state pages.
 - [Get a quote](${DOMAIN}/contact): Rigging and general quotes.
 - [Project freight quote](${DOMAIN}/quote-project-freight)
-- [Fleet dispatch application](${DOMAIN}/quote-dispatch)
+- [Truck dispatch application](${DOMAIN}/quote-dispatch)
 
 ## Contact
 

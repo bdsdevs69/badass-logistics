@@ -3,6 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'dispatch-hero.jpg',
   date: '2026-10-19',
+  updated: '2026-11-29',
   title: 'How to Evaluate a Truck Dispatch Service for Your Fleet',
   desc: 'How to vet a truck dispatch service for a fleet of 4+ trucks — how to spot a real desk, check freight sourcing, and set reporting before you sign.',
   dek: 'A sales call tells you what a dispatch service wants you to believe. Here is how to find out what the desk actually does once your trucks are on it.',
@@ -48,7 +49,7 @@ module.exports = {
 
 <h2>What are the signs a dispatch service isn't actually built for fleets?</h2>
 <ul>
-  <li>They'll take any carrier, any size, no minimum — a fleet desk that also dispatches single owner-operators is splitting its attention across two very different jobs.</li>
+  <li>They take single trucks and fleets but can't explain how the two are handled differently — one dispatcher juggling a lone owner-operator and a twelve-truck fleet out of the same queue, with no plan for reloads across the fleet.</li>
   <li>No one can tell you where freight comes from beyond "the boards" and "our network," with no specifics behind the second part.</li>
   <li>Reporting is whatever you remember to ask for, with no standing format or schedule.</li>
   <li>No second contact who can speak to your trucks if the one person you've been dealing with is unreachable.</li>
@@ -64,17 +65,17 @@ module.exports = {
   </ul>
 </div>
 
-<p>Running four trucks or more and weighing whether to move dispatch off your own desk? See how our <a href="../services/truck-dispatch.html">truck dispatch for fleets</a> works, and if freight sourcing is the piece you're trying to evaluate, read how a dispatcher's role differs from a <a href="truck-dispatcher-vs-freight-broker.html">freight broker's</a> before you sign with anyone.</p>
+<p>Weighing whether to move dispatch off your own desk, for one truck or a fleet? See how our <a href="../services/truck-dispatch.html">truck dispatch for owner-operators and fleets</a> works, and if freight sourcing is the piece you're trying to evaluate, read how a dispatcher's role differs from a <a href="truck-dispatcher-vs-freight-broker.html">freight broker's</a> before you sign with anyone.</p>
 `,
   faq: [
     { q: 'How many dispatchers should be covering a fleet of 4 to 10 trucks?', a: 'There should be more than one person who can speak to your loads. A single dispatcher handling the fleet alone, with no named backup for nights, weekends, or sick days, is a coverage gap waiting to happen.' },
     { q: 'What is a reasonable trial period before moving a whole fleet to a dispatch service?', a: 'A few weeks with two or three trucks is usually enough to see whether reloads get planned ahead, rates match what was quoted, and reporting actually shows up on schedule before committing the rest of the fleet.' },
     { q: 'Should a dispatch service explain where its freight comes from?', a: 'Yes. A service that can only point to load boards is reselling the same spot market you could access yourself. Ask what share comes from direct shippers, vetted brokers, or freight moving through their own operations.' },
     { q: 'What reporting should a fleet expect from a dispatcher?', a: 'At minimum, per-load rate and lane detail, deadhead tracking, detention and TONU logged and pursued, and a standing schedule for check calls and summaries — agreed before the first load moves, not improvised afterward.' },
-    { q: 'Is it a red flag if a dispatch service also works with owner-operators?', a: 'Not automatically, but it means the desk is splitting attention between two different jobs. Dispatching one truck and planning lanes across a fleet require different structure, and a service built for fleets usually sets a minimum truck count for that reason.' },
+    { q: 'Is it a red flag if a dispatch service also works with owner-operators?', a: 'Not by itself. Dispatching one truck and planning lanes across a fleet need different structure, so ask how the desk handles each: whether fleet trucks are planned together, and whether a single-truck operator gets a dispatcher who knows the truck. Our own desk dispatches both, from one truck up.' },
   ],
   related: [
-    { h: 'Truck Dispatch for Fleets', u: '../services/truck-dispatch.html' },
+    { h: 'Truck Dispatch for Owner-Operators & Fleets', u: '../services/truck-dispatch.html' },
     { h: 'Dedicated Lanes', u: '../services/dedicated-lanes.html' },
     { h: 'Truck Dispatcher vs Freight Broker', u: 'truck-dispatcher-vs-freight-broker.html' },
     { h: 'Truck Dispatch for Small Fleets', u: 'truck-dispatch-for-small-fleets.html' },

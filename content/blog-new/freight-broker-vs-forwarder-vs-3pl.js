@@ -3,7 +3,7 @@ module.exports = {
   cat: 'Freight & Trucking',
   hero: 'dispatch-hero.jpg',
   date: '2026-07-03',
-  updated: '2026-09-27',
+  updated: '2026-11-29',
   title: "Freight Broker vs Freight Forwarder vs 3PL: What's the Difference?",
   desc: 'Freight broker vs forwarder vs 3PL, in plain English: who holds the freight, who is liable, and which one a shipper actually needs for the job.',
   dek: 'Three roles that get used interchangeably and shouldn\'t be. Here\'s who does what, who\'s liable if something goes wrong, and which one answers your call.',
@@ -44,7 +44,7 @@ module.exports = {
 </ul>
 
 <h2>Where does Badass Logistics fit?</h2>
-<p>Badass Logistics is none of the three. We're a rigging and industrial moving company: crane picks, jacking and skidding, machinery loadout, and millwright work on the plant-floor side, plus a <a href="../services/truck-dispatch.html">fleet dispatch desk</a> for trucking companies running four or more trucks. When a rigging or relocation job needs freight moved between sites, that freight goes through our <strong>licensed broker and carrier partners</strong> — we coordinate the rigging and the loadout; the actual line-haul is arranged and carried by parties who hold that authority. Related reading on a nearby distinction: <a href="truck-dispatcher-vs-freight-broker.html">truck dispatcher vs. freight broker</a>.</p>
+<p>Badass Logistics is none of the three. We're a rigging and industrial moving company: crane picks, jacking and skidding, machinery loadout, and millwright work on the plant-floor side, plus a <a href="../services/truck-dispatch.html">truck dispatch desk</a> for owner-operators and fleets running under their own authority. When a rigging or relocation job needs freight moved between sites, that freight goes through our <strong>licensed broker and carrier partners</strong> — we coordinate the rigging and the loadout; the actual line-haul is arranged and carried by parties who hold that authority. Related reading on a nearby distinction: <a href="truck-dispatcher-vs-freight-broker.html">truck dispatcher vs. freight broker</a>.</p>
 
 <div class="takeaways"><h3>Bottom line</h3><ul>
   <li>Broker: arranges transport, never takes possession, generally not liable for the cargo itself. Best for a single domestic load.</li>
@@ -77,13 +77,13 @@ module.exports = {
     },
     {
       q: 'Is Badass Logistics a freight broker, forwarder, or 3PL?',
-      a: 'None of the three. Badass is a rigging and industrial moving company — crane picks, machinery loadout, and millwright work, plus fleet dispatch for trucking companies running four or more trucks. When a job needs freight moved between sites, that move goes through our licensed broker and carrier partners rather than through any brokering done by Badass itself.'
+      a: 'None of the three. Badass is a rigging and industrial moving company — crane picks, machinery loadout, and millwright work, plus truck dispatch for owner-operators and fleets running under their own authority. When a job needs freight moved between sites, that move goes through our licensed broker and carrier partners rather than through any brokering done by Badass itself.'
     }
   ],
   related: [
     { h: 'Truck Dispatcher vs Freight Broker', u: 'truck-dispatcher-vs-freight-broker.html' },
     { h: 'Project Freight', u: '../services/project-freight.html' },
-    { h: 'Fleet Dispatch', u: '../services/truck-dispatch.html' },
+    { h: 'Truck Dispatch', u: '../services/truck-dispatch.html' },
     { h: 'Get a Quote', u: '../contact.html' },
   ],
 };

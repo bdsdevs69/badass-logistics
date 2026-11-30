@@ -679,7 +679,7 @@ function rigTypes(serviceSlug, city, CS, slug, key) {
   <div class="type-grid">
 ${items.map(x => `    <a href="/services/${x.slug}${key && inWave(x.slug, key) ? `/${slug}` : ''}"><span class="k">// ${RIG_TYPE_PITCH[x.slug] || x.short.toLowerCase()}</span><h3>${x.label}</h3></a>`).join('\n')}
   </div>
-  <p style="margin-top:20px;font-weight:600;">Running a trucking fleet out of ${city}? See <a href="/services/truck-dispatch" style="color:var(--yellow-deep);text-decoration:underline;">truck dispatch for fleets of 4+ trucks</a>.</p>
+  <p style="margin-top:20px;font-weight:600;">Running trucks out of ${city}? See <a href="/services/truck-dispatch" style="color:var(--yellow-deep);text-decoration:underline;">truck dispatch for owner-operators and fleets</a>.</p>
 </div></section>`;
 }
 

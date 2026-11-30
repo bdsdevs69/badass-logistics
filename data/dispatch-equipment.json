@@ -1,8 +1,8 @@
 {
   "generated": "2026-11-30",
   "hub": "/services/truck-dispatch/equipment",
-  "count": 14,
-  "equipment": 10,
+  "count": 15,
+  "equipment": 11,
   "fleet": 4,
   "pages": [
     {
@@ -31,11 +31,6 @@
       "name": "Conestoga Dispatch"
     },
     {
-      "slug": "rgn-lowboy",
-      "url": "/services/truck-dispatch/rgn-lowboy",
-      "name": "RGN & Lowboy Dispatch"
-    },
-    {
       "slug": "power-only",
       "url": "/services/truck-dispatch/power-only",
       "name": "Power Only Dispatch"
@@ -44,6 +39,16 @@
       "slug": "hotshot",
       "url": "/services/truck-dispatch/hotshot",
       "name": "Hotshot Dispatch"
+    },
+    {
+      "slug": "box-truck",
+      "url": "/services/truck-dispatch/box-truck",
+      "name": "26ft Box Truck Dispatch"
+    },
+    {
+      "slug": "rgn-lowboy",
+      "url": "/services/truck-dispatch/rgn-lowboy",
+      "name": "RGN & Lowboy Dispatch"
     },
     {
       "slug": "car-hauler",
@@ -76,7 +81,7 @@
     {
       "slug": "after-hours-dispatch",
       "url": "/services/truck-dispatch/after-hours-dispatch",
-      "name": "After-Hours Dispatch for Fleets",
+      "name": "After-Hours Truck Dispatch",
       "kind": "fleet"
     }
   ]

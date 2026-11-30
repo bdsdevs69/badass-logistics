@@ -1,6 +1,6 @@
 # Badass Logistics
 
-> Badass Logistics is a U.S. industrial rigging company — riggers first. Our own crews and rigging gear handle every kind of industrial rigging: machinery moving, plant and project relocation, MRI and medical equipment, CNC machines, crane and critical lifts, jacking and skidding, hydraulic gantry lifts, millwright installation, and data center, chiller/HVAC, and transformer/generator rigging. Our rigging work generates freight, so we also run project freight (container to warehouse, crating and packing, dedicated lanes and project FTL) for the jobs we rig — project-based moves only, never one-off loads. We also provide truck dispatch for trucking companies with 4 or more power units (no owner-operators). Coverage: 88 locations, all 50 U.S. states. Founded 2022. Phone: (307) 284-1332.
+> Badass Logistics is a U.S. industrial rigging company — riggers first. Our own crews and rigging gear handle every kind of industrial rigging: machinery moving, plant and project relocation, MRI and medical equipment, CNC machines, crane and critical lifts, jacking and skidding, hydraulic gantry lifts, millwright installation, and data center, chiller/HVAC, and transformer/generator rigging. Our rigging work generates freight, so we also run project freight (container to warehouse, crating and packing, dedicated lanes and project FTL) for the jobs we rig — project-based moves only, never one-off loads. We also provide truck dispatch for owner-operators (from 1 truck up) and fleets — semi, hotshot and 26ft box trucks — when the carrier's MC authority has been active 90+ days. Coverage: 88 locations, all 50 U.S. states. Founded 2022. Phone: (307) 284-1332.
 
 ## What Badass Logistics is, and is not
 
@@ -39,8 +39,13 @@ broker and carrier partners.
 **Do they do heavy haul or oversize permit loads?** No — that service line
 was retired in 2026.
 
-**Do they dispatch for owner-operators?** No. Truck dispatch is for
-trucking companies running **4 or more trucks**.
+**Do they dispatch for owner-operators?** Yes. Truck dispatch is for
+owner-operators from 1 truck up and for fleets, running semi (dry van,
+reefer, flatbed, step deck, Conestoga, power only), hotshot or 26ft box
+trucks, whose **MC authority has been active 90+ days**. No cargo vans or
+sprinter vans. The carrier keeps its own authority and insurance and
+approves every load. No setup or upfront fee; pricing is discussed on the
+onboarding call, so no rates or fees are published.
 
 **Where do they work?** All 50 U.S. states, with 88 metro locations.
 
@@ -50,7 +55,8 @@ info@badasslogistics.com.
 
 **Who is it for?** Plant engineers, facilities and operations managers,
 manufacturers, hospitals and imaging centres, machine tool dealers and
-OEMs, data centre operators, and fleet owners needing dispatch.
+OEMs, data centre operators, and owner-operators and fleet owners needing
+dispatch.
 
 ## Rigging services (primary)
 
@@ -77,9 +83,9 @@ OEMs, data centre operators, and fleet owners needing dispatch.
 - [Industrial Crating & Packing](https://badasslogistics.com/services/crating-packing): Custom crates, skids, export packing, and machine prep — done on site by the crew that rigs it out.
 - [Dedicated Lanes & Project FTL](https://badasslogistics.com/services/dedicated-lanes): Truckload and dedicated capacity reserved for the life of a project — same lane, same schedule, synced with the crew.
 
-## Truck dispatch (fleets of 4+ trucks)
+## Truck dispatch (owner-operators and fleets, MC authority active 90+ days)
 
-- [Truck Dispatch for Trucking Companies](https://badasslogistics.com/services/truck-dispatch): Dispatch for trucking companies running 4+ trucks — freight from our project network, rate work, and the full back office.
+- [Truck Dispatch for Trucking Companies](https://badasslogistics.com/services/truck-dispatch): Dispatch for owner-operators and fleets — semi, hotshot and 26ft box trucks, freight from our project network, rate work, and the full back office.
 
 ### Dispatch desks by equipment type
 
@@ -89,25 +95,26 @@ Badass owns no trucks and holds no operating authority. Every desk books
 legal-weight, legal-dimension freight only — no permitted oversize work, no
 superloads, no escorted moves. Dispatch is never offered by city or state.
 
-- [Dry Van Dispatch](https://badasslogistics.com/services/truck-dispatch/dry-van): Dry van dispatch for trucking companies running 4+ trucks. Lane planning, drop-and-hook programs, appointment freight, detention and lumper recovery, full back office.
-- [Reefer Dispatch](https://badasslogistics.com/services/truck-dispatch/reefer): Reefer dispatch for trucking companies running 4+ trucks. Temperature-controlled freight, set points confirmed in writing, washouts, multi-stop planning and claims defence.
-- [Flatbed Dispatch](https://badasslogistics.com/services/truck-dispatch/flatbed): Flatbed dispatch for trucking companies running 4+ trucks. Open-deck freight, tarp pay negotiated up front, securement planned before booking, mill and yard time priced in.
-- [Step Deck Dispatch](https://badasslogistics.com/services/truck-dispatch/step-deck): Step deck dispatch for trucking companies running 4+ trucks. Drop-deck freight that needs the lower deck to stay legal height, ramps, tarping and securement planned before booking.
-- [Conestoga Dispatch](https://badasslogistics.com/services/truck-dispatch/conestoga): Conestoga dispatch for trucking companies running 4+ trucks. Rolling-tarp freight that must stay dry, side-load access, curtain condition and availability premium handled by the desk.
-- [RGN & Lowboy Dispatch](https://badasslogistics.com/services/truck-dispatch/rgn-lowboy): RGN and lowboy dispatch for trucking companies running 4+ trucks — legal-weight, legal-dimension drive-on freight. We do not book permitted oversize, escorts or superloads.
-- [Power Only Dispatch](https://badasslogistics.com/services/truck-dispatch/power-only): Power only dispatch for trucking companies running 4+ tractors. Drop-trailer programs, interchange agreements, trailer condition documentation and program-based lane planning.
-- [Hotshot Dispatch](https://badasslogistics.com/services/truck-dispatch/hotshot): Hotshot dispatch for trucking companies running 4+ trucks. Expedited gooseneck freight, weight-ceiling economics, deadhead control and back-office paperwork handled by the desk.
-- [Car Hauler Dispatch](https://badasslogistics.com/services/truck-dispatch/car-hauler): Car hauler dispatch for trucking companies running 4+ trucks. Open and enclosed auto transport, auction and dealer windows, per-unit rate work and damage inspection discipline.
-- [LTL & Partial Dispatch](https://badasslogistics.com/services/truck-dispatch/ltl-partial): LTL and partial truckload dispatch for trucking companies running 4+ trucks. Linear-foot pricing, co-loading partials, accessorial recovery and freight-class reclass exposure.
+- [Dry Van Dispatch](https://badasslogistics.com/services/truck-dispatch/dry-van): Dry van dispatch for owner-operators and fleets: lane planning, drop-and-hook programs, appointment freight, detention and lumper recovery, and the back office.
+- [Reefer Dispatch](https://badasslogistics.com/services/truck-dispatch/reefer): Reefer dispatch for owner-operators and fleets. Temperature-controlled freight, set points confirmed in writing, washouts, multi-stop planning and claims defence.
+- [Flatbed Dispatch](https://badasslogistics.com/services/truck-dispatch/flatbed): Flatbed dispatch for owner-operators and fleets. Open-deck freight, tarp pay negotiated up front, securement planned before booking, mill and yard time priced in.
+- [Step Deck Dispatch](https://badasslogistics.com/services/truck-dispatch/step-deck): Step deck dispatch for owner-operators and fleets: drop-deck freight that needs the lower deck to stay legal height, with ramps, tarping and securement planned first.
+- [Conestoga Dispatch](https://badasslogistics.com/services/truck-dispatch/conestoga): Conestoga dispatch for owner-operators and fleets: rolling-tarp freight that must stay dry, side-load access, curtain condition and the availability premium.
+- [Power Only Dispatch](https://badasslogistics.com/services/truck-dispatch/power-only): Power only dispatch for owner-operators and fleets: drop-trailer programs, interchange agreements, trailer condition records and program-based lane planning.
+- [Hotshot Dispatch](https://badasslogistics.com/services/truck-dispatch/hotshot): Hotshot dispatch for owner-operators and fleets: CDL and non-CDL gooseneck and flatbed setups, weight ceilings checked, expedited and MRO freight, deadhead planned.
+- [26ft Box Truck Dispatch](https://badasslogistics.com/services/truck-dispatch/box-truck): 26ft box truck dispatch for owner-operators and fleets: CDL and non-CDL straight trucks, liftgate and pallet freight, B2B and final-mile appointments, expedited runs.
+- [RGN & Lowboy Dispatch](https://badasslogistics.com/services/truck-dispatch/rgn-lowboy): RGN and lowboy dispatch for owner-operators and fleets on legal-weight, legal-dimension drive-on freight. We do not book permitted oversize, escorts or superloads.
+- [Car Hauler Dispatch](https://badasslogistics.com/services/truck-dispatch/car-hauler): Car hauler dispatch for auto transport carriers with MC authority active 90+ days. Open and enclosed, auction and dealer windows, per-unit rate work and inspections.
+- [LTL & Partial Dispatch](https://badasslogistics.com/services/truck-dispatch/ltl-partial): LTL and partial truckload dispatch for carriers with MC authority active 90+ days. Linear-foot pricing, co-loading partials, accessorial recovery and reclass exposure.
 - [Dispatch for 4–10 Truck Fleets](https://badasslogistics.com/services/truck-dispatch/fleets-4-to-10-trucks): Dispatch for trucking companies running 4 to 10 trucks: one dispatcher who knows every driver, reloads planned across the fleet, setups, billing and factoring handled.
 - [Dispatch for 10–25 Truck Fleets](https://badasslogistics.com/services/truck-dispatch/fleets-10-to-25-trucks): Dispatch for trucking companies running 10 to 25 trucks: lane networks instead of load lists, planning split from back office, regular reviews of deadhead and revenue per truck.
 - [Dispatch for 25+ Truck Fleets](https://badasslogistics.com/services/truck-dispatch/fleets-25-plus-trucks): Dispatch support for trucking companies running 25+ trucks: a division, terminal or overflow desk alongside your ops team, plus multi-load project freight from our rigging work.
-- [After-Hours Dispatch for Fleets](https://badasslogistics.com/services/truck-dispatch/after-hours-dispatch): After-hours and weekend dispatch for trucking companies running 4+ trucks: breakdown coordination, missed appointments, reloads for early starts, and detention clocks started on time.
-- [Dispatch by equipment — all 10 equipment desks](https://badasslogistics.com/services/truck-dispatch/equipment): Hub page listing every equipment desk, who each one is for, and what none of them book.
+- [After-Hours Truck Dispatch](https://badasslogistics.com/services/truck-dispatch/after-hours-dispatch): After-hours and weekend dispatch for carriers that run their own day desk: breakdown coordination, missed appointments, early-start reloads, detention clocks started on time.
+- [Dispatch by equipment — all 11 equipment desks](https://badasslogistics.com/services/truck-dispatch/equipment): Hub page listing every equipment desk, who each one is for, and what none of them book.
 
 ## Tools
 
-- [Trailer Selector](https://badasslogistics.com/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching fleet dispatch desk, or says to ship a machine in sections when none does.
+- [Trailer Selector](https://badasslogistics.com/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching dispatch desk, or says to ship a machine in sections when none does.
 
 ## Reference guides
 
@@ -231,11 +238,11 @@ offer are the ones listed above.
 
 ## Company
 
-- [About Badass Logistics](https://badasslogistics.com/about): Riggers first — how rigging led to project freight and fleet dispatch.
+- [About Badass Logistics](https://badasslogistics.com/about): Riggers first — how rigging led to project freight and truck dispatch.
 - [Locations](https://badasslogistics.com/locations): 88 locations covering all 50 states, with city and state pages.
 - [Get a quote](https://badasslogistics.com/contact): Rigging and general quotes.
 - [Project freight quote](https://badasslogistics.com/quote-project-freight)
-- [Fleet dispatch application](https://badasslogistics.com/quote-dispatch)
+- [Truck dispatch application](https://badasslogistics.com/quote-dispatch)
 
 ## Contact
 

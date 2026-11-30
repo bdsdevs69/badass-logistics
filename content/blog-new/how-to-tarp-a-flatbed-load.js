@@ -3,6 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'loads/tarped-flatbed-load-blue-kenworth.jpg',
   date: '2026-09-22',
+  updated: '2026-11-29',
   title: 'How to Tarp a Flatbed Load: Sequence, Tarps, Claims',
   desc: 'How a flatbed load actually gets tarped — steel, lumber, and hay tarps, corner protection, strap pattern, and how tarping sits on top of securement underneath.',
   dek: 'Tarping is the last step, not a fix for the ones before it. Get the securement underneath wrong and no tarp saves the load.',
@@ -79,7 +80,7 @@ module.exports = {
   </ul>
 </div>
 
-<p>Running flatbed freight that needs to arrive dry and unmarked? Our <a href="../services/truck-dispatch.html">truck dispatch</a> desk books loads to fleets running four or more trucks that tarp correctly the first time, matched through our licensed broker and carrier partners — and on freight that runs the same lane week after week, a <a href="../services/dedicated-lanes.html">dedicated lane</a> keeps the same crew and the same tarp routine on it every trip.</p>
+<p>Running flatbed freight that needs to arrive dry and unmarked? Our <a href="../services/truck-dispatch.html">truck dispatch</a> desk books loads to flatbed owner-operators and fleets that tarp correctly the first time, matched through our licensed broker and carrier partners — and on freight that runs the same lane week after week, a <a href="../services/dedicated-lanes.html">dedicated lane</a> keeps the same crew and the same tarp routine on it every trip.</p>
 `,
   faq: [
     { q: 'How do you tarp a flatbed load?', a: 'Secure the cargo fully first with blocking, bracing, and tie-downs meeting federal cargo securement rules, then set edge protectors at every sharp point, pull the tarp over from the highest point down, anchor the four corners, and work an even bungee or rope pattern from the center toward each end. Check every edge for a gap before the truck leaves the yard.' },

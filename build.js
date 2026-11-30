@@ -233,7 +233,10 @@ function verify() {
       [/is not:[\s\S]{0,200}heavy haul/i, 'the "is not a heavy haul company" disambiguation'],
       [/retired in 2026/i, 'the 2026 retirement notice that overrides stale AI training data'],
       [/not a motor carrier|no operating authority|holds no operating authority/i, 'the motor-carrier disclaimer'],
-      [/4 or more trucks|4 or more power units/i, 'the 4+ truck dispatch qualification'],
+      // Who dispatch is for. Was "4 or more trucks" until Sam changed the
+      // positioning on 2026-11-29: owner-operators from 1 truck up and fleets,
+      // MC authority active 90+ days.
+      [/owner-operators[\s\S]{0,200}MC authority[\s\S]{0,30}active[\s\S]{0,20}90\+ days/i, 'the dispatch qualification (owner-operators and fleets, MC authority active 90+ days)'],
     ]) if (!marker.test(llms)) aiBad.push(`llms.txt lost ${why}`);
 
     // Everything above "## Reference guides" is what we SELL. The guides

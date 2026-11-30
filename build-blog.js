@@ -177,6 +177,7 @@ const POSTS = [
     cat: 'Dispatch',
     hero: 'dispatch-hero.jpg',
     date: '2026-06-09',
+    updated: '2026-11-29',
     title: 'Truck Dispatcher vs Freight Broker: What\'s the Difference?',
     desc: 'Dispatchers and brokers are not the same thing. Who each one works for, what they legally can and cannot do, and which one a trucking company actually needs.',
     dek: 'They both touch loads and rates — but a dispatcher works for you, the carrier. A broker is the middleman. That difference is the whole point.',
@@ -207,7 +208,7 @@ const POSTS = [
 <p>If you run trucks and you want someone <strong>on your side of the table</strong> — keeping your wheels turning, fighting for your rate, and taking the admin off your plate — that is dispatching. If you are a shipper trying to move freight and you want someone to find capacity, that is a broker.</p>
 
 <h2>How we dispatch</h2>
-<p>Our <a href="../services/truck-dispatch.html">dispatch desk</a> works for trucking companies running <strong>4 or more trucks</strong>. You are the client, not the freight: the desk sources loads, negotiates the rate up, and handles the paperwork, 24/7, so your drivers can focus on driving. If you are still dispatching your own fleet, <a href="truck-dispatch-for-small-fleets.html">truck dispatch for small fleets</a> covers when handing it off starts to pay.</p>
+<p>Our <a href="../services/truck-dispatch.html">dispatch desk</a> works for <strong>owner-operators from one truck up, and fleets</strong>, once the carrier\'s MC authority has been active 90+ days. You are the client, not the freight: the desk sources loads, negotiates the rate up, and handles the paperwork, 24/7, so your drivers can focus on driving. If you are still dispatching your own fleet, <a href="truck-dispatch-for-small-fleets.html">truck dispatch for small fleets</a> covers when handing it off starts to pay.</p>
 
 <p><a href="../contact.html">Talk to us about dispatch</a> and we'll keep your trucks loaded and rolling.</p>
 `,
@@ -1043,7 +1044,7 @@ function indexHtml() {
     "@type": "Blog",
     "name": "Badass Logistics Blog",
     "url": `${site.domain}/blog/index.html`,
-    "description": "Field guides on industrial rigging, machinery moving, plant relocation, project freight, and fleet dispatch from Badass Logistics.",
+    "description": "Field guides on industrial rigging, machinery moving, plant relocation, project freight, and truck dispatch from Badass Logistics.",
     "blogPost": POSTS.map(p => ({
       "@type": "BlogPosting",
       "headline": p.title.replace(/&amp;/g, '&'),
@@ -1064,7 +1065,7 @@ function indexHtml() {
 <link rel="canonical" href="${site.domain}/blog/index.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Badass Logistics Blog — Rigging, Machinery Moving &amp; Project Freight Guides">
-<meta property="og:description" content="Field guides on industrial rigging, machinery moving, plant relocation, project freight, and fleet dispatch.">
+<meta property="og:description" content="Field guides on industrial rigging, machinery moving, plant relocation, project freight, and truck dispatch.">
 <meta property="og:url" content="${site.domain}/blog/index.html">
 <meta property="og:image" content="${OG}">
 <meta name="twitter:card" content="summary_large_image">
@@ -1093,7 +1094,7 @@ ${NAV}
   <div class="wrap">
   <span class="section-tag hand">// field notes</span>
   <h1>The <span class="y">Badass</span> Blog</h1>
-  <p class="lead">No fluff — straight answers on rigging, moving machines, plant relocation, crating, project freight, and fleet dispatch from the crew that does this for a living.</p>
+  <p class="lead">No fluff — straight answers on rigging, moving machines, plant relocation, crating, project freight, and truck dispatch from the crew that does this for a living.</p>
 </div></section>
 
 <section><div class="wrap">

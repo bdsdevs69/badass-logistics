@@ -3,6 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'dispatch-agent.jpg',
   date: '2026-09-17',
+  updated: '2026-11-29',
   title: 'Truck Dispatch Services for Small Fleets (4+ Trucks): What to Expect',
   desc: 'What a fleet truck dispatch service does, when outsourcing dispatch makes sense for 4 to 20 trucks, what to ask before signing, and the red flags to avoid.',
   dek: 'A dispatch service built for owner-operators and one built for fleets are different animals. Here is what a fleet should expect and ask.',
@@ -35,7 +36,7 @@ module.exports = {
 <p>For many fleets in the four-to-twenty range, outsourced dispatch covers the hours a single hire can't and brings freight sources that are hard for a small carrier to build alone. Bigger fleets often move dispatch in-house once the volume supports a team.</p>
 
 <h2>Why do some dispatch services only work with fleets?</h2>
-<p>Dispatching one truck and dispatching a fleet are different jobs. With several trucks on the same desk, reloads can be traded between trucks, lanes can be planned instead of chased, and a steady freight source can be kept covered week after week. That's why some services — ours included — set a minimum fleet size. We dispatch trucking companies with at least four power units and don't take owner-operators, because the desk is built around planning lanes across a fleet and covering project freight from our own network.</p>
+<p>Dispatching one truck and dispatching a fleet are different jobs. With several trucks on the same desk, reloads can be traded between trucks, lanes can be planned instead of chased, and a steady freight source can be kept covered week after week. That's why some services set a minimum fleet size. Ours doesn't — we dispatch owner-operators from one truck up as well as fleets, as long as the MC authority has been active for 90+ days — but a fleet on our desk is planned as a fleet, with reloads and lanes worked across every truck rather than one at a time, and covered with project freight from our own network.</p>
 
 <h2>What should you ask a dispatch company before signing?</h2>
 <ol>
@@ -67,19 +68,19 @@ module.exports = {
   </ul>
 </div>
 
-<p>Running four trucks or more? See how our <a href="../services/truck-dispatch.html">truck dispatch for fleets</a> works, or <a href="../quote-dispatch.html">apply for fleet dispatch</a>.</p>
+<p>Running a fleet, or still one truck? See how our <a href="../services/truck-dispatch.html">truck dispatch for owner-operators and fleets</a> works, or <a href="../quote-dispatch.html">apply for dispatch</a>.</p>
 `,
   faq: [
-    { q: 'How many trucks do you need to use a fleet dispatch service?', a: 'It depends on the service. Some take single trucks; fleet-focused services often set a minimum. Badass Logistics dispatches trucking companies with four or more power units.' },
+    { q: 'How many trucks do you need to use a fleet dispatch service?', a: 'It depends on the service. Some take single trucks; fleet-focused services often set a minimum. Badass Logistics dispatches owner-operators from one truck up as well as fleets, as long as the MC authority has been active for 90+ days.' },
     { q: 'Is outsourced dispatch cheaper than hiring a dispatcher?', a: 'For many small fleets it can be, once salary, coverage for nights and days off, and back-office work are counted. It depends on fleet size, freight, and what the service includes.' },
     { q: 'What is forced dispatch?', a: 'When a dispatcher books loads without the carrier\'s approval or penalizes the carrier for declining. Carriers should approve every load.' },
     { q: 'How do truck dispatch services charge?', a: 'Common models are a percentage of load revenue or a flat fee per truck. Always confirm what is included and whether any services are billed separately.' },
     { q: 'Does a dispatcher need broker authority?', a: 'A dispatcher acting only for the carrier is different from a broker arranging freight for shippers. The rules depend on who pays the dispatcher and how they operate, so review FMCSA guidance or get legal advice for your situation.' },
   ],
   related: [
-    { h: 'Truck Dispatch for Fleets', u: '../services/truck-dispatch.html' },
+    { h: 'Truck Dispatch for Owner-Operators & Fleets', u: '../services/truck-dispatch.html' },
     { h: 'Truck Dispatcher vs Freight Broker', u: 'truck-dispatcher-vs-freight-broker.html' },
     { h: 'Dedicated Freight Lanes', u: 'dedicated-freight-lanes-explained.html' },
-    { h: 'Apply for Fleet Dispatch', u: '../quote-dispatch.html' },
+    { h: 'Apply for Dispatch', u: '../quote-dispatch.html' },
   ],
 };

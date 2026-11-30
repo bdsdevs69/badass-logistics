@@ -25,7 +25,16 @@
    may offer oversize, permitted, superload or escort work: that is the
    heavy haul line retired in 2026. The RGN/lowboy page says so out loud.
 
-   Fleets of 4+ power units only. Never owner-operators.
+   WHO IT IS FOR (Sam, 2026-11-29 — replaces "fleets of 4+ only"):
+   owner-operators from 1 truck up, and fleets. The carrier's MC authority
+   must have been active 90+ days. Equipment: semi (dry van, reefer,
+   flatbed, step deck, conestoga, power only), hotshot and 26ft box truck —
+   never cargo or sprinter vans. RGN/lowboy, car hauler and LTL/partial
+   pages stay live but are not promoted.
+   No price, fee or percentage on any page — pricing is the onboarding
+   call. Claims allowed: no setup/upfront fee, 24/7 desk, the carrier
+   approves every load. Never: "no contract", "cancel anytime",
+   guaranteed income/rates/miles, or "our trucks".
 
    RUN: node build.js   (never on its own — see README)
    =========================================================== */
@@ -40,6 +49,7 @@ const PILLAR = path.join(ROOT, 'services', 'truck-dispatch.html');
 const SENTINEL = 'DISPATCH_EQUIP';
 
 const esc = (s) => String(s).replace(/"/g, '&quot;');
+const numberWord = (n) => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen'][n] || String(n);
 const strip = (s) => String(s).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
 // Only link blog guides that are live articles, never redirect stubs —
@@ -62,15 +72,15 @@ const EQUIPMENT = {
   'dry-van': {
     name: 'Dry Van Dispatch',
     short: 'Dry Van',
-    blurb: 'Van fleets running appointment freight — lane density, drop-and-hook programs, and detention billed as it happens.',
-    title: 'Dry Van Dispatch Service for Fleets | Badass Logistics',
-    description: 'Dry van dispatch for trucking companies running 4+ trucks. Lane planning, drop-and-hook programs, appointment freight, detention and lumper recovery, full back office.',
-    tag: 'dry van dispatch — fleets of 4+',
+    blurb: 'Dry vans on appointment freight, one truck or a fleet — lane density, drop-and-hook programs, and detention billed as it happens.',
+    title: 'Dry Van Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Dry van dispatch for owner-operators and fleets: lane planning, drop-and-hook programs, appointment freight, detention and lumper recovery, and the back office.',
+    tag: 'dry van dispatch — 1 truck and up',
     hero: '/assets/img/brokerage-dryvan.jpg',
     annots: ['DROP & HOOK ✓', 'APPT 06:00', 'DETENTION BILLED', 'RELOAD LINED UP'],
-    h1: 'Dry Van Dispatch for <span class="y">Fleets</span>',
-    lead: 'Van freight is a density game. Our desk dispatches van fleets of four trucks and up — planning reloads so a truck empties where the next load is, chasing the drop-trailer programs that keep drivers off docks, and billing detention the day it happens instead of arguing about it a month later.',
-    quick: 'Dry van dispatch is load sourcing, rate negotiation and back-office work for a trucking company running enclosed 53ft trailers. Badass Logistics dispatches van fleets of four or more power units — never owner-operators. You keep your own authority and approve every load; our desk plans lanes, books the freight, and runs the paperwork.',
+    h1: 'Dry Van Dispatch for <span class="y">Owner-Operators &amp; Fleets</span>',
+    lead: 'Van freight is a density game. Our desk dispatches dry vans from a single owner-operator truck to whole fleets — planning reloads so a truck empties where the next load is, chasing the drop-trailer programs that keep drivers off docks, and billing detention the day it happens instead of arguing about it a month later.',
+    quick: 'Dry van dispatch is load sourcing, rate negotiation and back-office work for a trucking company running enclosed 53ft trailers. Badass Logistics dispatches dry van owner-operators and fleets whose MC authority has been active 90+ days. You keep your own authority and approve every load; our desk plans lanes, books the freight, and runs the paperwork.',
     whatH2: 'What dry van fleets actually get dispatched into',
     what: [
       'Dry van is the deepest freight pool in the country and the most competitive, which means the money is almost never in the individual rate — it is in how few empty miles a truck runs between loads. Palletized consumer goods, packaged food and beverage, paper and packaging, and retail DC replenishment make up most of what a van fleet on our desk sees.',
@@ -99,8 +109,8 @@ const EQUIPMENT = {
       'Deadhead to the next pickup, counted into the load and not after it',
     ],
     faq: [
-      ['Do you dispatch dry van fleets?', 'Yes — dry van dispatch for trucking companies running four or more power units under their own authority. We do not dispatch single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
-      ['How many trucks do I need for dry van dispatch?', 'Four power units and up. Van freight rewards planning reloads across several trucks at once, which is exactly what stops working on one or two trucks.'],
+      ['Do you dispatch dry van owner-operators?', 'Yes — one van or a fleet of them, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
+      ['Does dry van dispatch work for a single truck?', 'Yes, with the planning done differently. On one truck the reload has to come out of the market where that truck empties, so the desk books toward strong outbound markets instead of chasing the highest number into a dead one. On a fleet, reloads can also be traded between trucks.'],
       ['Do you handle detention and lumper fees?', 'Yes. Arrival and release times are recorded on every load as they happen, and detention, layover and TONU are billed with the paperwork rather than reconstructed later. Lumper receipts are submitted with the invoice packet.'],
       ['Can you get my fleet into drop-and-hook programs?', 'We chase them where they exist, because they are worth more to a van fleet than a few cents a mile. It depends on the shipper, your trailer count and your setup paperwork being current — which the desk keeps on file for you.'],
       ['Do I keep my own authority?', 'Always. You keep your authority, your insurance and your drivers, and you approve every load before it is booked. No forced dispatch.'],
@@ -112,15 +122,15 @@ const EQUIPMENT = {
   'reefer': {
     name: 'Reefer Dispatch',
     short: 'Reefer',
-    blurb: 'Temperature-controlled fleets — set points on the rate con, download-backed claims defence, and seasonal lane planning.',
-    title: 'Reefer Dispatch Service for Fleets | Badass Logistics',
-    description: 'Reefer dispatch for trucking companies running 4+ trucks. Temperature-controlled freight, set points confirmed in writing, washouts, multi-stop planning and claims defence.',
-    tag: 'reefer dispatch — fleets of 4+',
+    blurb: 'Reefer owner-operators and fleets — set points on the rate con, download-backed claims defence, and seasonal lane planning.',
+    title: 'Reefer Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Reefer dispatch for owner-operators and fleets. Temperature-controlled freight, set points confirmed in writing, washouts, multi-stop planning and claims defence.',
+    tag: 'reefer dispatch — owner-operators &amp; fleets',
     hero: '/assets/img/loads/load-reefer-produce.jpg',
     annots: ['SET POINT 34°F', 'CONTINUOUS ✓', 'PULP TEMP LOGGED', 'WASHOUT PAID'],
-    h1: 'Reefer Dispatch for <span class="y">Temperature-Controlled Fleets</span>',
-    lead: 'Reefer freight pays better than van and punishes mistakes harder. Our desk dispatches temperature-controlled fleets of four trucks and up — set point and run mode confirmed in writing before the truck loads, washouts and multi-stop time priced in, and the download kept so a rejected load is a claim you can win.',
-    quick: 'Reefer dispatch is load sourcing and back-office work for a trucking company running temperature-controlled trailers. Badass Logistics dispatches reefer fleets of four or more power units. Our desk confirms set point and run mode on every rate confirmation, prices washouts and multi-stop time in, and keeps the temperature record that defends a claim.',
+    h1: 'Reefer Dispatch for <span class="y">Owner-Operators &amp; Reefer Fleets</span>',
+    lead: 'Reefer freight pays better than van and punishes mistakes harder. Our desk dispatches temperature-controlled trucks for owner-operators and fleets — set point and run mode confirmed in writing before the truck loads, washouts and multi-stop time priced in, and the download kept so a rejected load is a claim you can win.',
+    quick: 'Reefer dispatch is load sourcing and back-office work for a trucking company running temperature-controlled trailers. Badass Logistics dispatches reefer owner-operators and fleets whose MC authority has been active 90+ days. Our desk confirms set point and run mode on every rate confirmation, prices washouts and multi-stop time in, and keeps the temperature record that defends a claim.',
     whatH2: 'What reefer fleets haul, and why the freight is different',
     what: [
       'Produce, protein, dairy, frozen and ambient-controlled pharma and consumer goods make up most reefer freight. What separates it from van is not the trailer — it is that the cargo can be rejected on arrival for a reason that has nothing to do with whether it arrived on time.',
@@ -149,10 +159,10 @@ const EQUIPMENT = {
       'Rejection exposure on the commodity, and what the receiver\'s tolerance actually is',
     ],
     faq: [
-      ['Do you dispatch reefer fleets?', 'Yes — reefer dispatch for trucking companies running four or more power units under their own authority, never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch reefer owner-operators?', 'Yes — single-truck owner-operators and reefer fleets alike, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
       ['How do you handle temperature claims?', 'By making them defensible before they happen: set point and run mode confirmed on the rate confirmation, pre-cool and pulp-temp steps planned into the pickup, and the unit download preserved with the load file. Most reefer claims are lost on missing paperwork, not on a failed unit.'],
       ['Do you book multi-stop reefer loads?', 'Yes, when the stop pay covers the hours. Each additional stop costs a driver time that comes out of the same clock as the drive, so we price it in rather than treating extra stops as free.'],
-      ['Do you dispatch produce season?', 'Yes. Produce is where reefer lane pricing inverts, and we plan fleet positioning ahead of the turn instead of chasing it after rates have already moved.'],
+      ['Do you dispatch produce season?', 'Yes. Produce is where reefer lane pricing inverts, and we plan where your trucks sit ahead of the turn instead of chasing it after rates have already moved.'],
       ['Do I keep my own authority and insurance?', 'Yes. You keep your authority, your insurance and your drivers, and you approve every load before it is booked.'],
     ],
     siblings: ['dry-van', 'flatbed', 'power-only'],
@@ -162,15 +172,15 @@ const EQUIPMENT = {
   'flatbed': {
     name: 'Flatbed Dispatch',
     short: 'Flatbed',
-    blurb: 'Open-deck fleets — tarp pay negotiated up front, mill and yard queue time priced in, securement planned before booking.',
-    title: 'Flatbed Dispatch Service for Fleets | Badass Logistics',
-    description: 'Flatbed dispatch for trucking companies running 4+ trucks. Open-deck freight, tarp pay negotiated up front, securement planned before booking, mill and yard time priced in.',
-    tag: 'flatbed dispatch — fleets of 4+',
+    blurb: 'Open-deck trucks — tarp pay negotiated up front, mill and yard queue time priced in, securement planned before booking.',
+    title: 'Flatbed Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Flatbed dispatch for owner-operators and fleets. Open-deck freight, tarp pay negotiated up front, securement planned before booking, mill and yard time priced in.',
+    tag: 'flatbed dispatch — 1 truck and up',
     hero: '/assets/img/loads/flatbed-load-securement-yellow-straps.jpg',
     annots: ['TARP PAY ✓', '4 STRAPS + 2 CHAINS', 'MILL QUEUE 3 HRS', 'LOAD SECURED'],
-    h1: 'Flatbed Dispatch for <span class="y">Open-Deck Fleets</span>',
-    lead: 'Flatbed pays for work a van driver never does, and a desk that books it like van freight gives that work away. We dispatch open-deck fleets of four trucks and up — tarp pay negotiated before the load is accepted, securement understood before it is priced, and mill and yard queue time counted as the hours it really costs.',
-    quick: 'Flatbed dispatch is load sourcing and rate work for a trucking company running open-deck trailers. Badass Logistics dispatches flatbed fleets of four or more power units. Our desk negotiates tarp pay up front, prices securement and mill queue time into the rate, and keeps the paperwork so detention on a yard is billed rather than absorbed.',
+    h1: 'Flatbed Dispatch for <span class="y">Open-Deck Carriers</span>',
+    lead: 'Flatbed pays for work a van driver never does, and a desk that books it like van freight gives that work away. We dispatch open-deck trucks for owner-operators and fleets — tarp pay negotiated before the load is accepted, securement understood before it is priced, and mill and yard queue time counted as the hours it really costs.',
+    quick: 'Flatbed dispatch is load sourcing and rate work for a trucking company running open-deck trailers. Badass Logistics dispatches flatbed owner-operators and fleets whose MC authority has been active 90+ days. Our desk negotiates tarp pay up front, prices securement and mill queue time into the rate, and keeps the paperwork so detention on a yard is billed rather than absorbed.',
     whatH2: 'What flatbed fleets haul, and where the margin hides',
     what: [
       'Steel and coil, lumber and building materials, pipe, structural fabrication, machinery and palletized industrial goods make up most open-deck freight. It is the equipment type where the load itself demands labour: strapping, chaining, edge protection, blocking and — on a large share of it — tarping.',
@@ -199,9 +209,9 @@ const EQUIPMENT = {
       'Backhaul depth out of the delivery market for an open-deck truck specifically',
     ],
     faq: [
-      ['Do you dispatch flatbed fleets?', 'Yes — flatbed dispatch for trucking companies running four or more power units under their own authority. We do not dispatch single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch flatbed owner-operators?', 'Yes — one flatbed or a fleet, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
       ['Do you negotiate tarp pay?', 'On every load that needs a tarp. Tarp count and who supplies them go on the rate confirmation before the load is accepted, because tarping is an hour of real work and a rate that ignores it is a rate that charges your driver for it.'],
-      ['Does Badass Logistics haul the freight itself?', 'No. Badass Logistics is an industrial rigging company and holds no operating authority — we own no trucks. Our desk dispatches your fleet, and freight on our own rigging projects moves through our licensed broker and carrier partners.'],
+      ['Does Badass Logistics haul the freight itself?', 'No. Badass Logistics is an industrial rigging company and holds no operating authority — we own no trucks. Our desk dispatches your trucks, and freight on our own rigging projects moves through our licensed broker and carrier partners.'],
       ['Do you dispatch oversize or permitted loads?', 'No. Our desk books legal-weight, legal-dimension open-deck freight. Permitted oversize work, escorts and superloads are outside what we arrange — that service line was retired in 2026.'],
       ['Where does flatbed freight on your desk come from?', 'Direct shippers, vetted brokers and the boards, plus freight generated by our own <a href="/services/rigging">rigging</a> and <a href="/services/project-freight">project freight</a> work — crated machinery and industrial equipment that has to move between plants.'],
     ],
@@ -212,19 +222,19 @@ const EQUIPMENT = {
   'step-deck': {
     name: 'Step Deck Dispatch',
     short: 'Step Deck',
-    blurb: 'Drop-deck fleets — freight that needs the lower deck to stay legal height, booked as ordinary freight.',
-    title: 'Step Deck Dispatch Service for Fleets | Badass Logistics',
-    description: 'Step deck dispatch for trucking companies running 4+ trucks. Drop-deck freight that needs the lower deck to stay legal height, ramps, tarping and securement planned before booking.',
-    tag: 'step deck dispatch — fleets of 4+',
+    blurb: 'Drop-deck trucks — freight that needs the lower deck to stay legal height, booked as ordinary freight.',
+    title: 'Step Deck Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Step deck dispatch for owner-operators and fleets: drop-deck freight that needs the lower deck to stay legal height, with ramps, tarping and securement planned first.',
+    tag: 'step deck dispatch — owner-operators &amp; fleets',
     hero: '/assets/img/loads/step-deck-industrial-air-handlers.jpg',
     annots: ['DECK HEIGHT 3\'6"', 'LEGAL HEIGHT ✓', 'RAMPS ON BOARD', 'NO PERMIT NEEDED'],
-    h1: 'Step Deck Dispatch for <span class="y">Drop-Deck Fleets</span>',
-    lead: 'A step deck exists for one reason: to carry freight that would not clear legal height on a flatbed. Our desk dispatches step deck and drop deck fleets of four trucks and up, and books the freight where that lower deck is the whole point — so the load moves as ordinary legal freight instead of becoming somebody\'s permit problem.',
-    quick: 'Step deck dispatch is load sourcing and rate work for a trucking company running drop-deck trailers. Badass Logistics dispatches step deck fleets of four or more power units. The desk targets freight that genuinely needs the lower deck to stay within legal height, and books it as legal-dimension freight — no oversize or permitted work.',
+    h1: 'Step Deck Dispatch for <span class="y">Drop-Deck Carriers</span>',
+    lead: 'A step deck exists for one reason: to carry freight that would not clear legal height on a flatbed. Our desk dispatches step deck and drop deck trucks for owner-operators and fleets, and books the freight where that lower deck is the whole point — so the load moves as ordinary legal freight instead of becoming somebody\'s permit problem.',
+    quick: 'Step deck dispatch is load sourcing and rate work for a trucking company running drop-deck trailers. Badass Logistics dispatches step deck owner-operators and fleets whose MC authority has been active 90+ days. The desk targets freight that genuinely needs the lower deck to stay within legal height, and books it as legal-dimension freight — no oversize or permitted work.',
     whatH2: 'What a step deck is actually for',
     what: [
       'A step deck drops behind the tractor to a lower main deck, buying roughly three feet of usable load height over a standard flatbed. That is the entire economic argument for the trailer: a machine, a tank or a crated assembly that would sit above legal height on a flatbed rides on a step deck as ordinary freight, with no permit, no route survey and no escort.',
-      'Which means a step deck is worth a premium only when the freight needs the deck height. Booking a step deck onto freight that would have ridden fine on a flatbed is how a drop-deck fleet ends up competing on flatbed rates with a more expensive trailer. Our guide on <a href="/blog/step-deck-vs-drop-deck-trailers">step deck vs drop deck trailers</a> covers where the line sits.',
+      'Which means a step deck is worth a premium only when the freight needs the deck height. Booking a step deck onto freight that would have ridden fine on a flatbed is how a drop-deck carrier ends up competing on flatbed rates with a more expensive trailer. Our guide on <a href="/blog/step-deck-vs-drop-deck-trailers">step deck vs drop deck trailers</a> covers where the line sits.',
     ],
     freightH2: 'Typical step deck freight on the desk',
     freight: [
@@ -236,7 +246,7 @@ const EQUIPMENT = {
     deskH2: 'What our desk does differently on step deck freight',
     desk: [
       { h: 'The deck height is the qualifying question', p: 'Before a step deck load is quoted, we want the freight\'s real loaded height, not the shipper\'s estimate. That single number decides whether the trailer is earning its premium, whether the load is legal, and whether it should be on a step deck at all.' },
-      { h: 'Legal-dimension freight only', p: 'Our desk books loads that move within legal height, width and weight. If a load needs a permit, a route survey or an escort, it is not freight we book — and we say so on the first call rather than putting your fleet in that position.' },
+      { h: 'Legal-dimension freight only', p: 'Our desk books loads that move within legal height, width and weight. If a load needs a permit, a route survey or an escort, it is not freight we book — and we say so on the first call rather than putting your truck in that position.' },
       { h: 'Ramps and loading method settled before pickup', p: 'Drive-on freight needs ramps, a surface that will take them, and a shipper who can actually load. Confirming that up front is the difference between a two-hour pickup and a wasted day.' },
       { h: 'Tarping priced separately from the deck', p: 'A step deck load that also needs tarps is two jobs, and the rate has to carry both. Tarp pay is negotiated on its own rather than folded into a deck-height premium.' },
     ],
@@ -249,7 +259,7 @@ const EQUIPMENT = {
       'How thin drop-deck capacity is in the pickup market that week',
     ],
     faq: [
-      ['Do you dispatch step deck fleets?', 'Yes — step deck and drop deck dispatch for trucking companies running four or more power units under their own authority. Never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch step deck owner-operators?', 'Yes — step deck and drop deck, one truck or a fleet, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
       ['What is the difference between a step deck and a drop deck?', 'In everyday use they are the same trailer — a deck that steps down behind the tractor to gain load height. Our guide on <a href="/blog/step-deck-vs-drop-deck-trailers">step deck vs drop deck trailers</a> covers the terminology and where a double drop is a genuinely different piece of equipment.'],
       ['Do you dispatch oversize or permitted step deck loads?', 'No. The desk books legal-height, legal-width, legal-weight freight. Permits, route surveys, escorts and superloads are outside what we arrange — the heavy haul service line was retired in 2026.'],
       ['How do you keep a step deck from hauling flatbed-rate freight?', 'By qualifying on loaded height before quoting. A step deck earns its premium when the freight needs the deck, and we would rather put a flatbed load on a flatbed than run your more expensive trailer at a flatbed rate.'],
@@ -262,15 +272,15 @@ const EQUIPMENT = {
   'conestoga': {
     name: 'Conestoga Dispatch',
     short: 'Conestoga',
-    blurb: 'Rolling-tarp fleets — freight that has to stay dry and cannot go in a van, without an hour of tarping at each end.',
-    title: 'Conestoga Dispatch Service for Fleets | Badass Logistics',
-    description: 'Conestoga dispatch for trucking companies running 4+ trucks. Rolling-tarp freight that must stay dry, side-load access, curtain condition and availability premium handled by the desk.',
-    tag: 'conestoga dispatch — fleets of 4+',
+    blurb: 'Rolling-tarp trucks — freight that has to stay dry and cannot go in a van, without an hour of tarping at each end.',
+    title: 'Conestoga Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Conestoga dispatch for owner-operators and fleets: rolling-tarp freight that must stay dry, side-load access, curtain condition and the availability premium.',
+    tag: 'conestoga dispatch — 1 truck and up',
     hero: '/assets/img/loads/conestoga-wrapped-equipment-inside-curtain.jpg',
     annots: ['CURTAIN ROLLED BACK', 'NO TARPING ✓', 'SIDE-LOAD ACCESS', 'DRY & COVERED'],
-    h1: 'Conestoga Dispatch for <span class="y">Rolling-Tarp Fleets</span>',
-    lead: 'A Conestoga trades capital cost for driver hours: the load is covered in minutes instead of tarped in an hour. Our desk dispatches Conestoga fleets of four trucks and up onto the freight that actually pays for that trade — machinery, coils and crated equipment that has to stay dry and will not fit in a van.',
-    quick: 'Conestoga dispatch is load sourcing and rate work for a trucking company running rolling-tarp trailers. Badass Logistics dispatches Conestoga fleets of four or more power units. The desk targets freight that must stay dry and cannot go in a dry van, and prices in the side-load access and availability premium the equipment commands.',
+    h1: 'Conestoga Dispatch for <span class="y">Rolling-Tarp Carriers</span>',
+    lead: 'A Conestoga trades capital cost for driver hours: the load is covered in minutes instead of tarped in an hour. Our desk dispatches Conestogas for owner-operators and fleets onto the freight that actually pays for that trade — machinery, coils and crated equipment that has to stay dry and will not fit in a van.',
+    quick: 'Conestoga dispatch is load sourcing and rate work for a trucking company running rolling-tarp trailers. Badass Logistics dispatches Conestoga owner-operators and fleets whose MC authority has been active 90+ days. The desk targets freight that must stay dry and cannot go in a dry van, and prices in the side-load access and availability premium the equipment commands.',
     whatH2: 'Where a Conestoga earns its keep',
     what: [
       'A Conestoga is a flatbed or drop deck with a rolling curtain frame over it. The load gets crane or forklift access from the side, then the curtain rolls closed and the freight is covered — no tarps, no straps thrown over the top in the rain, no hour of physical work at each end.',
@@ -287,7 +297,7 @@ const EQUIPMENT = {
     desk: [
       { h: 'We book the freight that pays for the trailer', p: 'A Conestoga costs more to buy and more to maintain than a flatbed. Running it on freight that would have tarped fine is how that investment stops paying. We target the loads where the curtain is the reason the shipper chose the truck.' },
       { h: 'Side-load access confirmed at both ends', p: 'A Conestoga is loaded from the side. If the receiver has a dock and no yard space to roll the curtain back, the trailer\'s advantage evaporates. We confirm access at pickup and delivery before booking, not on arrival.' },
-      { h: 'Curtain condition treated as a liability question', p: 'Torn curtains and bent bows are expensive, and a load damaged through a compromised curtain is a claim. We keep the fleet\'s equipment condition in the conversation instead of booking around it.' },
+      { h: 'Curtain condition treated as a liability question', p: 'Torn curtains and bent bows are expensive, and a load damaged through a compromised curtain is a claim. We keep your equipment\'s condition in the conversation instead of booking around it.' },
       { h: 'The availability premium negotiated, not assumed', p: 'There are far fewer Conestogas than flatbeds on the road. That scarcity is worth money on the right freight, and it is worth nothing on the wrong freight — the desk\'s job is knowing which load is which.' },
     ],
     rateH2: 'What moves a Conestoga rate',
@@ -299,7 +309,7 @@ const EQUIPMENT = {
       'Backhaul depth for a Conestoga specifically out of the delivery market',
     ],
     faq: [
-      ['Do you dispatch Conestoga fleets?', 'Yes — Conestoga dispatch for trucking companies running four or more power units under their own authority, never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch Conestoga owner-operators?', 'Yes — a single Conestoga or a fleet of them, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
       ['Is a Conestoga worth the premium over a flatbed?', 'On the right freight, yes — it removes roughly an hour of tarping at each end and satisfies shippers who will not accept a tarped load. On freight that would have tarped fine, you are running a more expensive trailer for a flatbed rate, which is what the desk exists to avoid.'],
       ['What if the receiver has no room to roll the curtain back?', 'Then the trailer\'s advantage is gone and the load takes longer than a flatbed would. We confirm side-load access at both ends before booking rather than finding out when the driver arrives.'],
       ['Do you dispatch oversize or permitted Conestoga loads?', 'No. The desk books legal-dimension, legal-weight freight only. Permitted oversize work and escorts are outside what we arrange.'],
@@ -312,15 +322,15 @@ const EQUIPMENT = {
   'rgn-lowboy': {
     name: 'RGN &amp; Lowboy Dispatch',
     short: 'RGN / Lowboy',
-    blurb: 'Well-deck fleets running legal-weight, legal-dimension freight. Permitted oversize work is not something this desk books.',
+    blurb: 'Well-deck trucks running legal-weight, legal-dimension freight. Permitted oversize work is not something this desk books.',
     title: 'RGN &amp; Lowboy Dispatch for Fleets | Badass Logistics',
-    description: 'RGN and lowboy dispatch for trucking companies running 4+ trucks — legal-weight, legal-dimension drive-on freight. We do not book permitted oversize, escorts or superloads.',
-    tag: 'rgn &amp; lowboy dispatch — fleets of 4+',
+    description: 'RGN and lowboy dispatch for owner-operators and fleets on legal-weight, legal-dimension drive-on freight. We do not book permitted oversize, escorts or superloads.',
+    tag: 'rgn &amp; lowboy dispatch — legal freight only',
     hero: '/assets/img/loads/load-lowboy-warehouse.jpg',
     annots: ['LEGAL WEIGHT ONLY', 'DRIVE-ON ✓', 'GOOSENECK DETACHED', 'NO PERMIT WORK'],
-    h1: 'RGN &amp; Lowboy Dispatch for <span class="y">Well-Deck Fleets</span>',
-    lead: 'An RGN drops its gooseneck so equipment drives straight onto the well. Our desk dispatches RGN and lowboy fleets of four trucks and up on legal-weight, legal-dimension freight. Read the next paragraph before you call: permitted oversize work is deliberately not part of this.',
-    quick: 'RGN and lowboy dispatch is load sourcing and rate work for a trucking company running removable-gooseneck or fixed-neck well-deck trailers. Badass Logistics dispatches these fleets on legal-weight, legal-dimension freight only. We do not book permitted oversize loads, superloads or escorted moves — that service line was retired in 2026.',
+    h1: 'RGN &amp; Lowboy Dispatch for <span class="y">Well-Deck Carriers</span>',
+    lead: 'An RGN drops its gooseneck so equipment drives straight onto the well. Our desk dispatches RGN and lowboy trucks for owner-operators and fleets on legal-weight, legal-dimension freight. Read the next paragraph before you call: permitted oversize work is deliberately not part of this.',
+    quick: 'RGN and lowboy dispatch is load sourcing and rate work for a trucking company running removable-gooseneck or fixed-neck well-deck trailers. Badass Logistics dispatches these trucks, for carriers whose MC authority has been active 90+ days, on legal-weight, legal-dimension freight only. We do not book permitted oversize loads, superloads or escorted moves — that service line was retired in 2026.',
     whatH2: 'What this desk books, and what it does not',
     what: [
       'Say the limit first, because it decides whether we are any use to you. Our desk books <strong>legal-weight, legal-dimension</strong> freight on RGN and lowboy equipment. We do not source, price or book permitted oversize loads, superloads, escorted moves or anything requiring a route survey. Badass Logistics retired its heavy haul line in 2026 and we are not quietly running it through the dispatch desk.',
@@ -349,7 +359,7 @@ const EQUIPMENT = {
       'How thin well-deck capacity is out of the pickup market that week',
     ],
     faq: [
-      ['Do you dispatch RGN and lowboy fleets?', 'Yes — for trucking companies running four or more power units under their own authority, on legal-weight, legal-dimension freight only. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch RGN and lowboy trucks?', 'Yes — for owner-operators and fleets running under their own authority, active for 90+ days, on legal-weight, legal-dimension freight only. <a href="/quote-dispatch">Apply for dispatch →</a>'],
       ['Do you book permitted oversize loads or superloads?', 'No. Our desk books legal-weight, legal-dimension freight. Permits, route surveys, escorts and superloads are outside what we arrange. Badass Logistics retired its heavy haul service line in 2026 and does not run it through the dispatch desk.'],
       ['Why dispatch RGN fleets at all if you will not book permit work?', 'Because a large share of well-deck freight is legal. Equipment that is tall but not overweight moves on an RGN precisely so it does not need a permit, and that freight still has to be found, priced and papered. We cover that side of your board.'],
       ['Does Badass Logistics own trucks or haul the freight?', 'No. Badass Logistics is an industrial rigging company, holds no operating authority and owns no trucks. Freight on our own rigging projects moves through our licensed broker and carrier partners.'],
@@ -362,15 +372,15 @@ const EQUIPMENT = {
   'power-only': {
     name: 'Power Only Dispatch',
     short: 'Power Only',
-    blurb: 'Tractor-only fleets pulling shipper and 3PL trailer pools — interchange terms and trailer condition handled up front.',
-    title: 'Power Only Dispatch Service for Fleets | Badass Logistics',
-    description: 'Power only dispatch for trucking companies running 4+ tractors. Drop-trailer programs, interchange agreements, trailer condition documentation and program-based lane planning.',
-    tag: 'power only dispatch — fleets of 4+',
+    blurb: 'Tractor-only owner-operators and fleets pulling shipper and 3PL trailer pools — interchange terms and trailer condition handled up front.',
+    title: 'Power Only Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Power only dispatch for owner-operators and fleets: drop-trailer programs, interchange agreements, trailer condition records and program-based lane planning.',
+    tag: 'power only dispatch — owner-operators &amp; fleets',
     hero: '/assets/img/brokerage-truck.jpg',
     annots: ['NO TRAILER CAPITAL', 'INTERCHANGE ON FILE', 'PRE-HOOK PHOTOS ✓', 'PROGRAM FREIGHT'],
-    h1: 'Power Only Dispatch for <span class="y">Tractor Fleets</span>',
-    lead: 'Power only lets a fleet grow tractors without buying trailers. Our desk dispatches power-only fleets of four trucks and up into shipper and 3PL trailer programs — with the interchange terms read before you sign and the trailer\'s condition documented before your driver pulls it.',
-    quick: 'Power only dispatch is load sourcing for a trucking company running tractors that pull trailers owned by the shipper, broker or 3PL. Badass Logistics dispatches power-only fleets of four or more power units, reviews trailer interchange terms before a program starts, and builds the condition record that protects you on a trailer you do not own.',
+    h1: 'Power Only Dispatch for <span class="y">Owner-Operators &amp; Tractor Fleets</span>',
+    lead: 'Power only lets a carrier run tractors without buying trailers — one owner-operator tractor, or a fleet growing faster than its trailer pool. Our desk dispatches power-only tractors into shipper and 3PL trailer programs — with the interchange terms read before you sign and the trailer\'s condition documented before your driver pulls it.',
+    quick: 'Power only dispatch is load sourcing for a trucking company running tractors that pull trailers owned by the shipper, broker or 3PL. Badass Logistics dispatches power-only owner-operators and fleets whose MC authority has been active 90+ days, reviews trailer interchange terms before a program starts, and builds the condition record that protects you on a trailer you do not own.',
     whatH2: 'How power only actually works for a fleet',
     what: [
       'In a power-only arrangement your tractor shows up, hooks a loaded trailer that belongs to someone else, and delivers it. No trailer purchase, no trailer maintenance, no trailer sitting empty depreciating — which is why a growing fleet can add revenue-earning tractors far faster on power only than on any other equipment type.',
@@ -396,10 +406,10 @@ const EQUIPMENT = {
       'Interchange terms, and how much equipment liability lands on your fleet',
       'Trailer availability and yard turn time at the hook point',
       'Length of haul, and whether the return is a loaded trailer or a bobtail',
-      'Whether the program guarantees weekly volume or just offers access',
+      'Whether the program commits to weekly volume or just offers access',
     ],
     faq: [
-      ['Do you dispatch power only fleets?', 'Yes — power only dispatch for trucking companies running four or more tractors under their own authority. Never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch power only owner-operators?', 'Yes — a single tractor or a fleet, under your own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch?type=semi">Apply for dispatch →</a>'],
       ['Do I need my own trailers for power only?', 'No — that is the point of it. Your tractors pull trailers owned by the shipper, broker or 3PL, which is how a fleet adds earning tractors without adding trailer capital.'],
       ['Who is liable if a trailer I do not own is damaged?', 'It depends entirely on the trailer interchange agreement, which is why we read it before a program starts and tell you what it puts on your fleet. We also build a condition record at every hook so a pre-existing defect does not become your claim.'],
       ['Is power only worth it compared to running my own trailers?', 'It depends on whether you can keep the tractors loaded. Power only removes trailer capital and maintenance but ties you to someone else\'s equipment and programs. A fleet with steady program volume usually comes out ahead; a fleet hooking one-off spot trailers usually does not.'],
@@ -412,19 +422,20 @@ const EQUIPMENT = {
   'hotshot': {
     name: 'Hotshot Dispatch',
     short: 'Hotshot',
-    blurb: 'Class 3–5 gooseneck fleets on expedited freight — where the weight ceiling helps you and where it costs you.',
-    title: 'Hotshot Dispatch Service for Fleets | Badass Logistics',
-    description: 'Hotshot dispatch for trucking companies running 4+ trucks. Expedited gooseneck freight, weight-ceiling economics, deadhead control and back-office paperwork handled by the desk.',
-    tag: 'hotshot dispatch — fleets of 4+',
+    blurb: 'Hotshot owner-operators and fleets on expedited freight — CDL or non-CDL, booked inside the weight ceiling your rig actually has.',
+    title: 'Hotshot Dispatch for Owner-Operators &amp; Fleets | Badass Logistics',
+    description: 'Hotshot dispatch for owner-operators and fleets: CDL and non-CDL gooseneck and flatbed setups, weight ceilings checked, expedited and MRO freight, deadhead planned.',
+    tag: 'hotshot dispatch — owner-operators welcome',
     hero: '/assets/img/loads/gooseneck-flatbed-industrial-tanks.jpg',
     annots: ['EXPEDITED', 'GOOSENECK 40\'', 'DIRECT RUN ✓', 'WEIGHT CEILING'],
-    h1: 'Hotshot Dispatch for <span class="y">Expedite Fleets</span>',
-    lead: 'Hotshot wins on speed and loses on weight. Our desk dispatches hotshot fleets of four trucks and up — targeting the expedited and MRO freight where a gooseneck beats a tractor-trailer on time and cost, and turning down the loads where it quietly does not.',
-    quick: 'Hotshot dispatch is load sourcing and rate work for a trucking company running class 3 to 5 trucks with gooseneck or flatbed trailers. Badass Logistics dispatches hotshot fleets of four or more trucks — never single-truck owner-operators. The desk targets expedited and smaller industrial freight where a hotshot genuinely beats a full-size truck.',
+    h1: 'Hotshot Dispatch for <span class="y">Owner-Operators &amp; Fleets</span>',
+    lead: 'Hotshot wins on speed and loses on weight — and most hotshot rigs are run by the person who owns them. Our desk dispatches hotshot owner-operators from one truck up, and hotshot fleets: targeting the expedited and MRO freight where a gooseneck beats a tractor-trailer on time and cost, booking inside your rig\'s real weight rating, and turning down the loads where a hotshot quietly does not win.',
+    quick: 'Hotshot dispatch is load sourcing and rate work for a carrier running a class 3 to 5 pickup or medium-duty truck with a gooseneck or flatbed trailer. Badass Logistics dispatches hotshot owner-operators and fleets whose MC authority has been active 90+ days, CDL and non-CDL setups alike. The desk targets expedited and smaller industrial freight where a hotshot genuinely beats a full-size truck, and books inside your combination\'s weight rating.',
     whatH2: 'Where a hotshot wins, and where it does not',
     what: [
-      'A hotshot is a medium-duty truck pulling a gooseneck or flatbed trailer. It runs direct, it can leave now, and it carries far less than a tractor-trailer. That combination is worth a premium on urgent freight — a down machine\'s replacement part, a rush fabrication, equipment a plant is waiting on — and worth nothing on freight that could have waited two days on a regular truck.',
-      'The weight ceiling is the honest limit. Above a certain payload a hotshot is simply the wrong tool and a flatbed will do the job cheaper, so a desk that books a hotshot on heavy freight is burning the fleet\'s advantage. Knowing where that line sits, load by load, is most of the job.',
+      'A hotshot is a pickup or medium-duty truck pulling a gooseneck or flatbed trailer. It runs direct, it can leave now, and it carries far less than a tractor-trailer. That combination is worth a premium on urgent freight — a down machine\'s replacement part, a rush fabrication, equipment a plant is waiting on — and worth nothing on freight that could have waited two days on a regular truck.',
+      'Whether your setup is CDL or non-CDL sets the ceiling. A truck and trailer rated under 26,001 lb combined can generally run without a CDL, which caps payload hard: once the truck, the gooseneck, the straps and the driver are counted, what is left to sell is modest. A CDL combination rated above that line can carry far more, but brings CDL licensing and the drug-and-alcohol testing program with it. The desk books inside whichever one you run, which is why we ask for your truck and trailer ratings, not just the deck length.',
+      'Above a certain payload a hotshot is simply the wrong tool and a flatbed will do the job cheaper, so a desk that books a hotshot on heavy freight is burning the operator\'s advantage. Knowing where that line sits, load by load, is most of the job.',
     ],
     freightH2: 'Typical hotshot freight on the desk',
     freight: [
@@ -436,41 +447,92 @@ const EQUIPMENT = {
     deskH2: 'What our desk does differently on hotshot freight',
     desk: [
       { h: 'We price urgency, not miles', p: 'Expedited freight is bought on time, and a hotshot rate that is calculated from mileage alone leaves the premium on the table. The question is what the delay costs the customer, not what the lane usually pays.' },
-      { h: 'The weight ceiling is checked honestly', p: 'If a load is heavy enough that a flatbed does it better, we say so. Putting heavy freight on a hotshot to fill the truck is how an expedite fleet ends up doing flatbed work at flatbed margins in a truck that was never built for it.' },
+      { h: 'The weight ceiling is checked honestly', p: 'If a load is heavy enough that a flatbed does it better, or heavy enough to push a non-CDL rig past its rating, we say so. Putting heavy freight on a hotshot to fill the deck is how an operator ends up doing flatbed work at flatbed margins in a truck that was never built for it.' },
       { h: 'Deadhead controlled hard', p: 'A hotshot carries less, so empty miles hurt proportionally more. We plan the return or the next run at the same time as the outbound rather than treating the trip home as an afterthought.' },
       { h: 'Hours planned around a direct run', p: 'The selling point of expedite is that it does not stop. That only works if the driver has the hours to finish, so availability gets checked before the commitment is made, not after.' },
     ],
     rateH2: 'What moves a hotshot rate',
     rates: [
       'Urgency — what the delay is actually costing the customer',
-      'Payload against the truck\'s legal ceiling, and whether a flatbed would do it cheaper',
+      'Payload against your combination\'s rating, CDL or non-CDL, and whether a flatbed would do it cheaper',
       'Deadhead to the pickup and the odds of anything loading out of the delivery market',
       'Whether the run is direct or can take a second stop',
       'Securement and tarping, where the freight needs either',
     ],
     faq: [
-      ['Do you dispatch hotshot fleets?', 'Yes — hotshot dispatch for trucking companies running four or more trucks under their own authority. We do not dispatch single-truck owner-operators, which rules out a large share of the hotshot market.'],
-      ['Can a single-truck hotshot operator use your desk?', 'No. The desk is built around fleets of four or more, because planning reloads across several trucks is what makes the economics work. If you are building toward a fleet, tell us where you are headed and we will tell you honestly whether the timing works.'],
+      ['Do you dispatch hotshot owner-operators?', 'Yes — from a single truck up, and hotshot fleets too, as long as your MC authority has been active for 90+ days. You keep your authority and insurance and approve every load. <a href="/quote-dispatch?type=hotshot">Apply for dispatch →</a>'],
+      ['Do you dispatch non-CDL hotshots?', 'Yes. CDL and non-CDL setups are both dispatched; the difference is the weight ceiling the desk books against. A non-CDL combination has much less payload to sell, so the freight has to be lighter and load selection tighter. Give us your truck and trailer ratings on the application.'],
       ['When is a hotshot the wrong truck for the load?', 'When the freight is heavy enough that a flatbed carries it cheaper, or when it is not actually urgent. A hotshot sells speed and access, not capacity, and booking it on heavy non-urgent freight wastes both.'],
       ['Do you handle the paperwork and invoicing?', 'Yes — carrier packets, rate confirmations, BOLs and PODs collected, invoice packets built and factoring submissions sent, the same as on any other equipment on the desk.'],
-      ['Do I keep my own authority?', 'Yes. Your authority, your insurance, your drivers, and you approve every load before it is booked.'],
+      ['Do I keep my own authority?', 'Yes. Your authority, your insurance, your truck, and you approve every load before it is booked. No forced dispatch.'],
     ],
-    siblings: ['flatbed', 'ltl-partial', 'step-deck'],
+    siblings: ['flatbed', 'box-truck', 'step-deck'],
     guides: [['truck-dispatch-for-small-fleets', 'Truck Dispatch for Small Fleets'], ['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?']],
+  },
+
+  'box-truck': {
+    name: '26ft Box Truck Dispatch',
+    short: 'Box Truck',
+    blurb: '26ft straight trucks — liftgate and pallet freight, delivery appointments, and deadhead kept in check on short runs.',
+    title: '26ft Box Truck Dispatch for Owner-Operators | Badass Logistics',
+    description: '26ft box truck dispatch for owner-operators and fleets: CDL and non-CDL straight trucks, liftgate and pallet freight, B2B and final-mile appointments, expedited runs.',
+    tag: '26ft box truck dispatch — 1 truck and up',
+    hero: '/assets/img/loads/blocking-bracing-dunnage-box-truck.jpg',
+    annots: ['LIFTGATE ✓', 'PALLET JACK ON BOARD', 'APPT 08:00–10:00', 'UNDER 26,001 LB GVWR'],
+    h1: '26ft Box Truck Dispatch for <span class="y">Owner-Operators &amp; Fleets</span>',
+    lead: 'A 26ft box truck lives on different freight from a semi: pallets off a liftgate, delivery windows measured in hours, and runs short enough that one empty leg can eat the day. Our desk dispatches box trucks from a single owner-operator truck up — booking against your truck\'s real payload, liftgate and CDL status, and lining up the next pickup before the last stop is unloaded.',
+    quick: '26ft box truck dispatch is load sourcing, rate work and back-office support for a carrier running straight trucks with an enclosed cargo box, usually with a liftgate. Badass Logistics dispatches box trucks for owner-operators and fleets whose MC authority has been active 90+ days. The desk books against your truck\'s actual payload, liftgate and CDL status, works B2B, final-mile and expedited freight, and you approve every load before it is booked.',
+    whatH2: 'What a 26ft box truck is actually built for',
+    what: [
+      'A 26ft box truck is a straight truck: the cargo box sits on the same chassis as the cab, so there is no trailer to drop, no fifth wheel, and a turning circle that fits alleys, downtown docks and job sites a 53ft trailer cannot reach. Most run with a hydraulic liftgate, which is what lets one driver deliver pallets to a receiver that has no dock at all.',
+      'Two numbers decide what a box truck can book. The first is CDL status, which comes from the gross vehicle weight rating, not the box length: a truck rated under 26,001 lb can generally be driven without a CDL, and one rated at or above it needs a Class B driver. The second is payload — the rating minus what the truck weighs empty with its liftgate — which on a 26ft box is usually far less than the box could hold by volume. Floor space is commonly around 10 to 12 standard pallets, depending on interior length and how the pallets are turned, and dense freight runs out of payload long before it runs out of floor.',
+    ],
+    freightH2: 'Typical box truck freight on the desk',
+    freight: [
+      ['b2b', 'B2B pallet freight', 'Palletized goods between warehouses, distributors and businesses, off the liftgate where the receiver has no dock.'],
+      ['final mile', 'Final-mile &amp; residential', 'Furniture, appliances and retail goods delivered to a home or job site, usually inside a booked time window.'],
+      ['expedite', 'Expedited shipments', 'Freight too urgent to wait on an LTL network and too small for a semi — loaded once and driven direct.'],
+      ['dedicated', 'Dedicated local &amp; regional routes', 'Recurring runs for one shipper or distributor, often paid by the hour or by the route instead of by the load.'],
+    ],
+    deskH2: 'What our desk does differently on box truck freight',
+    desk: [
+      { h: 'Booked against payload, not just floor space', p: 'Before a load is quoted we want the weight, not only the pallet count. A box can be full and legal, or half full and over its rating, depending on the freight. We keep your truck\'s rating and empty weight on file and check every load against them.' },
+      { h: 'Liftgate, pallet jack and dock confirmed before booking', p: 'Can the receiver take the freight at a dock, or does it come off the liftgate? Is there a pallet jack on the truck, and is the liftgate rated for the heaviest pallet? Does the driver bring it inside? Those answers decide whether a stop is quick or eats the afternoon, so they get settled on the rate confirmation rather than at the door.' },
+      { h: 'Appointment windows planned as a route', p: 'B2B receivers and residential customers both book windows, and a box truck often runs several in a day. We sequence the stops so every window can actually be met, and price extra stops, inside delivery and waiting time rather than treating them as free.' },
+      { h: 'Hourly, per-load and dedicated work compared honestly', p: 'Some box truck work pays per load, some by the hour, some by the route on a dedicated contract, and each suits a different truck and driver. We lay out what the work actually involves — hours, stops, waiting and the run back to base — so you can compare one offer against another before you accept it.' },
+      { h: 'Deadhead counted on every short run', p: 'On local and regional work the empty miles are a large share of the day: a short paid run with a long empty leg back is a different load from the same run with a reload waiting at the delivery. We count the deadhead into the load before it is booked and look for the next pickup near the last drop.' },
+    ],
+    rateH2: 'What moves a box truck rate',
+    rates: [
+      'Weight against your truck\'s payload, not just how many pallets fit',
+      'Liftgate delivery, inside delivery, and whether a pallet jack is needed at the stop',
+      'Number of stops and how tight each appointment window is',
+      'Hourly, per-load or dedicated-route pay, and what each one leaves out',
+      'Deadhead to the pickup and back toward base on short runs',
+    ],
+    faq: [
+      ['Do you dispatch 26ft box trucks for owner-operators?', 'Yes — from a single truck up, and box truck fleets too, as long as your MC authority has been active for 90+ days. You keep your authority and insurance and approve every load. <a href="/quote-dispatch?type=box-truck">Apply for dispatch →</a>'],
+      ['Do I need a CDL to run a 26ft box truck?', 'It depends on the truck\'s gross vehicle weight rating, not its length. A truck rated under 26,001 lb can generally be driven without a CDL, unless the load requires hazmat placards; at 26,001 lb or above it needs a Class B CDL. Tell us which yours is — it changes which freight the desk can book.'],
+      ['How many pallets fit in a 26ft box truck?', 'Commonly around 10 to 12 standard pallets on the floor, depending on the box\'s interior length and how the pallets are turned. Weight is usually the tighter limit — a box can run out of payload before it runs out of floor — so the desk books against both.'],
+      ['Is box truck work paid per load or by the hour?', 'Both exist. Spot freight is usually paid per load; dedicated local and final-mile routes are often paid by the hour or by the route. We lay out what each one involves so you can compare them. Pricing for the desk itself is discussed on the onboarding call, and there is no setup or upfront fee.'],
+      ['Do you dispatch cargo vans or sprinter vans?', 'No. The desk dispatches 26ft box trucks, hotshots and semis. Cargo vans and sprinter vans are not equipment we dispatch.'],
+    ],
+    siblings: ['hotshot', 'dry-van', 'ltl-partial'],
+    guides: [['ltl-vs-ftl-freight', 'LTL vs FTL Freight'], ['blocking-bracing-and-dunnage-explained', 'Blocking, Bracing and Dunnage Explained']],
   },
 
   'car-hauler': {
     name: 'Car Hauler Dispatch',
     short: 'Car Hauler',
-    blurb: 'Auto transport fleets — per-unit economics, auction windows, and the damage inspection that decides every claim.',
+    blurb: 'Auto transport carriers — per-unit economics, auction windows, and the damage inspection that decides every claim.',
     title: 'Car Hauler Dispatch Service for Fleets | Badass Logistics',
-    description: 'Car hauler dispatch for trucking companies running 4+ trucks. Open and enclosed auto transport, auction and dealer windows, per-unit rate work and damage inspection discipline.',
-    tag: 'car hauler dispatch — fleets of 4+',
+    description: 'Car hauler dispatch for auto transport carriers with MC authority active 90+ days. Open and enclosed, auction and dealer windows, per-unit rate work and inspections.',
+    tag: 'car hauler dispatch — auto transport carriers',
     hero: '/assets/img/brokerage-freight.jpg',
     annots: ['9 UNITS LOADED', 'INSPECTION SIGNED', 'AUCTION TUE', 'ENCLOSED ✓'],
     h1: 'Car Hauler Dispatch for <span class="y">Auto Transport Fleets</span>',
-    lead: 'Car hauling is priced per unit and lost per claim. Our desk dispatches auto transport fleets of four trucks and up — filling the deck against auction and dealer windows, and holding the line on the inspection discipline that decides who pays when a car arrives with a scratch.',
-    quick: 'Car hauler dispatch is load sourcing and rate work for a trucking company running open or enclosed auto transport equipment. Badass Logistics dispatches car hauling fleets of four or more power units. The desk builds full decks against auction and dealer schedules and enforces the condition-report discipline that protects the fleet on damage claims.',
+    lead: 'Car hauling is priced per unit and lost per claim. Our desk dispatches auto transport carriers — filling the deck against auction and dealer windows, and holding the line on the inspection discipline that decides who pays when a car arrives with a scratch.',
+    quick: 'Car hauler dispatch is load sourcing and rate work for a trucking company running open or enclosed auto transport equipment. Badass Logistics dispatches car hauling carriers whose MC authority has been active 90+ days. The desk builds full decks against auction and dealer schedules and enforces the condition-report discipline that protects the fleet on damage claims.',
     whatH2: 'Why car hauling is priced differently from everything else',
     what: [
       'Every other equipment type on this desk is priced per load. Car hauling is priced per unit, which means a truck running with two empty slots is losing money on a load that still looks like a load. Filling the deck, and filling it with units that route together, is the whole job.',
@@ -499,7 +561,7 @@ const EQUIPMENT = {
       'Route sequencing, and how many separate delivery points the deck carries',
     ],
     faq: [
-      ['Do you dispatch car hauler fleets?', 'Yes — car hauler dispatch for auto transport companies running four or more power units under their own authority. Never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch car haulers?', 'Yes — for auto transport carriers running under their own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch">Apply for dispatch →</a>'],
       ['How is car hauling priced compared to other freight?', 'Per unit rather than per load, which changes the whole planning problem. A deck running with empty slots loses money on a trip that still looks like a full load, so the desk\'s job is filling and sequencing the deck, not just finding freight.'],
       ['Do you handle damage claims?', 'We handle the discipline that decides them: photographed, signed condition reports at load and delivery on every unit, kept with the load file. Most car-hauling damage disputes are settled by whichever side has the better record.'],
       ['Can you dispatch enclosed auto transport?', 'Yes. Enclosed work is a different rate structure and a different customer — high-value, specialty and classic units where the trailer is part of what the customer is buying.'],
@@ -512,15 +574,15 @@ const EQUIPMENT = {
   'ltl-partial': {
     name: 'LTL &amp; Partial Dispatch',
     short: 'LTL / Partial',
-    blurb: 'Partial truckload fleets — linear feet, co-loading two or three partials into one truck, and reclass exposure.',
+    blurb: 'Partial truckload carriers — linear feet, co-loading two or three partials into one truck, and reclass exposure.',
     title: 'LTL &amp; Partial Truckload Dispatch for Fleets | Badass Logistics',
-    description: 'LTL and partial truckload dispatch for trucking companies running 4+ trucks. Linear-foot pricing, co-loading partials, accessorial recovery and freight-class reclass exposure.',
-    tag: 'ltl &amp; partial dispatch — fleets of 4+',
+    description: 'LTL and partial truckload dispatch for carriers with MC authority active 90+ days. Linear-foot pricing, co-loading partials, accessorial recovery and reclass exposure.',
+    tag: 'ltl &amp; partial dispatch — volume carriers',
     hero: '/assets/img/loads/load-pallet-racking.jpg',
     annots: ['14 LINEAR FT', 'CO-LOADED x2', 'CLASS 70', 'ACCESSORIALS BILLED'],
     h1: 'LTL &amp; Partial Dispatch for <span class="y">Volume Fleets</span>',
-    lead: 'Partial truckload is the freight that is too big for LTL and too small for a truck — and it is the only equipment type where a dispatcher can make a load pay twice. We dispatch partial and volume fleets of four trucks and up, pricing by linear feet and co-loading where the freight and the route allow.',
-    quick: 'LTL and partial truckload dispatch is load sourcing for a trucking company hauling shipments that fill part of a trailer. Badass Logistics dispatches partial fleets of four or more power units. The desk prices by linear feet rather than by mile, co-loads compatible partials into one truck where routing allows, and pursues accessorials that otherwise go unbilled.',
+    lead: 'Partial truckload is the freight that is too big for LTL and too small for a truck — and it is the only equipment type where a dispatcher can make a load pay twice. We dispatch partial and volume carriers, pricing by linear feet and co-loading where the freight and the route allow.',
+    quick: 'LTL and partial truckload dispatch is load sourcing for a trucking company hauling shipments that fill part of a trailer. Badass Logistics dispatches partial and volume carriers whose MC authority has been active 90+ days. The desk prices by linear feet rather than by mile, co-loads compatible partials into one truck where routing allows, and pursues accessorials that otherwise go unbilled.',
     whatH2: 'Why partials are a different pricing problem',
     what: [
       'A partial is typically six to eighteen pallets: too much freight to hand to an LTL carrier without the cost climbing past a truckload rate, too little to justify one. The shipper picks partial truckload because it avoids the terminal network — the freight is loaded once and delivered once, with none of the handling that generates LTL damage.',
@@ -549,7 +611,7 @@ const EQUIPMENT = {
       'Number of stops, and how far each one sits off the through route',
     ],
     faq: [
-      ['Do you dispatch partial truckload fleets?', 'Yes — LTL and partial truckload dispatch for trucking companies running four or more power units under their own authority. Never single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you dispatch partial truckload carriers?', 'Yes — LTL and partial truckload dispatch for carriers running under their own authority, as long as it has been active for 90+ days. <a href="/quote-dispatch">Apply for dispatch →</a>'],
       ['What is the difference between LTL and partial truckload?', 'LTL moves through a terminal network and gets handled several times; partial truckload is loaded once and delivered once on a truck that is carrying other freight alongside it. Our guide on <a href="/blog/ltl-vs-ftl-freight">LTL vs FTL freight</a> covers where each one makes sense.'],
       ['How does co-loading work?', 'Two or more compatible partials that route together share one truck. It is the biggest margin lever in this freight, and it only happens if the desk is looking for the second shipment while the first is still being quoted.'],
       ['Who pays if the freight class is wrong?', 'The carrier usually eats it unless the discrepancy is documented, which is why we confirm dimensions and density before quoting rather than accepting the shipper\'s class on faith.'],
@@ -560,15 +622,18 @@ const EQUIPMENT = {
   },
 };
 
-const ORDER = ['dry-van', 'reefer', 'flatbed', 'step-deck', 'conestoga', 'rgn-lowboy', 'power-only', 'hotshot', 'car-hauler', 'ltl-partial'];
+const ORDER = ['dry-van', 'reefer', 'flatbed', 'step-deck', 'conestoga', 'power-only', 'hotshot', 'box-truck', 'rgn-lowboy', 'car-hauler', 'ltl-partial'];
 
 // ---------- FLEET MODEL (2026-09-27, seo/schedule.md run 2) ----------
 // Same template as EQUIPMENT, cut by how big the fleet is instead of what it
 // pulls. Each size breaks dispatch in a different place, and the `desk` block
 // is written to that break — if two of these could swap desks, one should go.
-// Never geo. Never under four power units. The 4-10 page is the service
-// counterpart to /blog/truck-dispatch-for-small-fleets (a buyer's guide) and
-// links to it rather than re-answering "what should I ask".
+// Never geo. These pages describe how the desk works at each fleet size;
+// they are NOT a minimum — owner-operators from 1 truck up are dispatched
+// too (2026-11-29), so no page here may say smaller carriers are refused.
+// The 4-10 page is the service counterpart to
+// /blog/truck-dispatch-for-small-fleets (a buyer's guide) and links to it
+// rather than re-answering "what should I ask".
 const FLEET = {
   'fleets-4-to-10-trucks': {
     name: 'Dispatch for 4–10 Truck Fleets',
@@ -578,7 +643,7 @@ const FLEET = {
     description: 'Dispatch for trucking companies running 4 to 10 trucks: one dispatcher who knows every driver, reloads planned across the fleet, setups, billing and factoring handled.',
     tag: 'fleet dispatch — 4 to 10 power units',
     hero: '/assets/img/dispatch-truck.jpg',
-    annots: ['MIN. 4 POWER UNITS', 'ONE DISPATCHER', 'OWNER OFF THE BOARD', 'YOU APPROVE LOADS'],
+    annots: ['4–10 TRUCKS', 'ONE DISPATCHER', 'OWNER OFF THE BOARD', 'YOU APPROVE LOADS'],
     h1: 'Dispatch for <span class="y">4–10 Truck</span> Fleets',
     lead: 'At four to ten trucks, the owner is usually still the dispatcher — booking loads at night after running the business all day. Our desk takes that job over: one dispatcher who knows every truck and every driver, reloads planned across the whole fleet, and the setups, rate cons and billing handled so the owner can run the company instead of the load board.',
     quick: 'Dispatch for a 4–10 truck fleet is load sourcing, reload planning and back-office work for a trucking company that has outgrown the owner booking every load. Badass Logistics assigns one dispatcher to the fleet, plans freight across all of its trucks, and handles carrier setups, rate confirmations, check calls and invoice packets. You keep your authority and approve every load.',
@@ -598,7 +663,7 @@ const FLEET = {
     desk: [
       { h: 'Lanes chosen for the next load, not just this one', p: 'With a handful of trucks, one bad reload market costs a meaningful share of the week. The desk books against where each truck will empty and what freight is there, and will pass on a high number into a market the truck cannot get out of.' },
       { h: 'Home time planned into the week, not squeezed in after', p: 'Small fleets live and die on keeping good drivers. Home time is scheduled when the week is planned, and loads are chosen to land drivers home on the day they were promised.' },
-      { h: 'Freight sources a small carrier cannot reach alone', p: 'Our own rigging and project work generates loads, and those go first to fleets on our desk alongside direct shippers and vetted brokers. A four-truck carrier rarely gets in front of that freight on its own.' },
+      { h: 'Freight sources a small carrier cannot reach alone', p: 'Our own rigging and project work generates loads, and those go first to trucks on our desk alongside direct shippers and vetted brokers. A four-truck carrier rarely gets in front of that freight on its own.' },
       { h: 'The owner stays in charge', p: 'Every load is sent for approval before it is booked. The desk makes the plan; the owner makes the call. No forced dispatch, and no truck put on a lane you have said no to.' },
     ],
     rateH2: 'What the onboarding call covers for a 4–10 truck fleet',
@@ -610,7 +675,7 @@ const FLEET = {
       'Where the fleet is headed: holding at this size, or building toward the next',
     ],
     faq: [
-      ['Is four trucks really enough for fleet dispatch?', 'Yes — four power units is our floor, because that is where reloads can be planned across trucks and dispatch starts working as a system. We do not dispatch single-truck owner-operators. <a href="/quote-dispatch">Apply for fleet dispatch →</a>'],
+      ['Do you only dispatch fleets of four or more?', 'No. We dispatch owner-operators from one truck up as well as fleets. This page covers how the desk works once you are running four to ten trucks — the size where reloads start being planned across trucks and the owner usually needs to get off the board. <a href="/quote-dispatch">Apply for dispatch →</a>'],
       ['Will I get the same dispatcher every day?', 'At this size, yes. One dispatcher runs the fleet so that drivers, equipment and home-time commitments are known, with desk cover when that dispatcher is off.'],
       ['Do I still approve every load?', 'Always. Each load is sent to you before it is booked. You keep your authority, your insurance and your drivers.'],
       ['Can you handle billing and factoring paperwork?', 'Yes. BOLs and PODs are collected, invoice packets are built, and submissions go to your factoring company or directly to the broker, depending on how you run cash.'],
@@ -724,17 +789,17 @@ const FLEET = {
   },
 
   'after-hours-dispatch': {
-    name: 'After-Hours Dispatch for Fleets',
+    name: 'After-Hours Truck Dispatch',
     short: 'After-Hours Desk',
-    blurb: 'Nights, weekends and holidays covered for fleets with a daytime desk — breakdowns, missed appointments and early reloads handled as they happen.',
-    title: 'After-Hours Truck Dispatch for Fleets | Badass Logistics',
-    description: 'After-hours and weekend dispatch for trucking companies running 4+ trucks: breakdown coordination, missed appointments, reloads for early starts, and detention clocks started on time.',
-    tag: 'after-hours dispatch — fleets of 4+',
+    blurb: 'Nights, weekends and holidays covered for carriers with a daytime desk — breakdowns, missed appointments and early reloads handled as they happen.',
+    title: 'After-Hours Truck Dispatch for Carriers | Badass Logistics',
+    description: 'After-hours and weekend dispatch for carriers that run their own day desk: breakdown coordination, missed appointments, early-start reloads, detention clocks started on time.',
+    tag: 'after-hours dispatch — nights, weekends, holidays',
     hero: '/assets/img/dispatch-hero.jpg',
-    annots: ['NIGHTS & WEEKENDS', 'YOUR DAY DESK STAYS', 'HANDOFF AT 07:00', 'MIN. 4 POWER UNITS'],
-    h1: 'After-Hours Dispatch for <span class="y">Fleets</span>',
-    lead: 'Trucks do not stop at 5pm, and neither do the problems: a receiver that will not unload, a truck down on the shoulder, a reload that has to be booked tonight for a 4am start. Our after-hours desk covers nights, weekends and holidays for fleets that already run their own day desk — and hands everything back in the morning.',
-    quick: 'After-hours dispatch is night, weekend and holiday coverage for a trucking company that dispatches its own trucks during the day. Badass Logistics answers driver calls, coordinates breakdowns with your maintenance contacts, handles missed and rescheduled appointments, starts detention clocks, books approved reloads for early starts, and hands a written summary back to your day desk. Fleets of four or more power units.',
+    annots: ['NIGHTS & WEEKENDS', 'YOUR DAY DESK STAYS', 'HANDOFF AT 07:00', '24/7 DESK'],
+    h1: 'After-Hours <span class="y">Truck Dispatch</span>',
+    lead: 'Trucks do not stop at 5pm, and neither do the problems: a receiver that will not unload, a truck down on the shoulder, a reload that has to be booked tonight for a 4am start. Our after-hours desk covers nights, weekends and holidays for carriers that already run their own day desk — and hands everything back in the morning.',
+    quick: 'After-hours dispatch is night, weekend and holiday coverage for a trucking company that dispatches its own trucks during the day. Badass Logistics answers driver calls, coordinates breakdowns with your maintenance contacts, handles missed and rescheduled appointments, starts detention clocks, books approved reloads for early starts, and hands a written summary back to your day desk. Available to owner-operators and fleets whose MC authority has been active 90+ days.',
     whatH2: 'What actually happens after the office closes',
     what: [
       'Most of what goes wrong on a load goes wrong outside office hours. Receivers turn trucks away at night, appointments slip, weather closes a pass, a driver runs out of hours short of the consignee, a truck breaks down. When nobody answers the phone, the driver makes the call alone — or waits until morning, and the detention clock that should have started at 11pm starts at 8am instead.',
@@ -760,14 +825,14 @@ const FLEET = {
       'What the desk may approve on its own, and what waits for you',
       'Your roadside, maintenance and on-call contacts',
       'Which systems the desk works in, and how the morning handoff arrives',
-      'Fleet size and equipment — four power units minimum',
+      'How many trucks you run, and what equipment',
     ],
     faq: [
-      ['Do you only cover after hours, or the whole day?', 'Either. Fleets with their own day desk use after-hours coverage only; fleets without one use the full desk. See <a href="/services/truck-dispatch">fleet dispatch</a>.'],
+      ['Do you only cover after hours, or the whole day?', 'Either. Carriers with their own day desk use after-hours coverage only; carriers without one use the full 24/7 desk. See <a href="/services/truck-dispatch">truck dispatch</a>.'],
       ['Can the after-hours desk book loads?', 'Within the rules you set — rate floors, lanes, customers. Anything outside them waits for your approval.'],
       ['Do you handle breakdowns?', 'We coordinate them: call your roadside and maintenance contacts, update the broker and receiver, and re-plan the load. Repairs and vendor choice stay with you.'],
       ['How does my day team know what happened overnight?', 'A written handoff every morning covering each call, decision and open issue.'],
-      ['Do you do after-hours dispatch for owner-operators?', 'No. Four power units is the floor for every desk we run.'],
+      ['Do you do after-hours dispatch for owner-operators?', 'Yes. If you book your own freight during the day and only need nights and weekends covered, say so on the onboarding call; otherwise the full <a href="/services/truck-dispatch">24/7 dispatch desk</a> covers the truck around the clock. Either way, your MC authority needs to have been active for 90+ days.'],
     ],
     siblings: ['fleets-4-to-10-trucks', 'fleets-10-to-25-trucks', 'fleets-25-plus-trucks'],
     guides: [['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?'], ['truck-dispatcher-vs-freight-broker', 'Truck Dispatcher vs Freight Broker']],
@@ -805,7 +870,7 @@ const ctaBand = (h2, p) => `
 <section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap prose" style="text-align:center;">
   <h2>${h2}</h2>
   <p>${p}</p>
-  <div class="cta-row" style="margin-top:22px;justify-content:center;"><a class="btn" href="/quote-dispatch">Apply for Fleet Dispatch</a> <a class="btn btn-ghost" href="tel:${PHONE_HREF}">${PHONE}</a></div>
+  <div class="cta-row" style="margin-top:22px;justify-content:center;"><a class="btn" href="/quote-dispatch">Apply for Dispatch</a> <a class="btn btn-ghost" href="tel:${PHONE_HREF}">${PHONE}</a></div>
 </div></section>`;
 
 // ---------- equipment page ----------
@@ -822,7 +887,7 @@ function equipmentPage(slug, e, kind = 'equipment') {
     name: strip(e.name),
     provider: { '@type': 'Organization', '@id': `${DOMAIN}/#organization`, name: 'Badass Logistics', telephone: '+1-307-284-1332', url: `${DOMAIN}/` },
     areaServed: { '@type': 'Country', name: 'United States' },
-    audience: { '@type': 'BusinessAudience', name: 'Trucking companies operating 4 or more power units' },
+    audience: { '@type': 'BusinessAudience', name: 'Owner-operators and trucking companies with MC authority active 90+ days' },
     description: strip(e.quick),
     url,
   };
@@ -859,7 +924,7 @@ ${header()}
   <span class="section-tag hand">// ${e.tag}</span>
   <h1>${e.h1}</h1>
   <p class="lead">${e.lead}</p>
-  <div class="cta-row" style="margin-top:24px;"><a class="btn" href="/quote-dispatch">Apply for Fleet Dispatch</a></div>
+  <div class="cta-row" style="margin-top:24px;"><a class="btn" href="/quote-dispatch">Apply for Dispatch</a></div>
 </div>
   ${(e.annots || []).slice(0, 4).map((a, i) => `<span class="annot hand ${i === 0 ? 'tag warn ' : ''}${['a1', 'a4', 'a3', 'a6'][i]}">${a}</span>`).join('\n  ')}
 </section>
@@ -880,7 +945,7 @@ ${header()}
 
 <section class="notes-bg">
   <span class="bgnote" style="top:10%;right:5%;transform:rotate(-4deg)">YOU APPROVE EVERY LOAD</span>
-  <span class="bgnote" style="bottom:12%;left:4%;transform:rotate(4deg)">MIN. 4 POWER UNITS</span>
+  <span class="bgnote" style="bottom:12%;left:4%;transform:rotate(4deg)">MC ACTIVE 90+ DAYS</span>
   <div class="wrap prose">
   <span class="section-tag hand">the desk</span>
   <h2>${e.deskH2}</h2>
@@ -892,16 +957,16 @@ ${header()}
   <div class="wrap prose">
   <span class="section-tag hand">${isFleet ? 'getting started' : 'rate work'}</span>
   <h2>${e.rateH2}</h2>
-  <p>${isFleet ? 'Pricing is set on the onboarding call once we know the fleet — no number before that. These are the things the call works through:' : `Every load is negotiated against the lane and the work the freight actually takes. These are the factors the desk argues from — no rate sheet, and no number quoted before we know your fleet:`}</p>
+  <p>${isFleet ? 'Pricing is set on the onboarding call once we know the fleet — no number before that, and no setup or upfront fee. These are the things the call works through:' : `Every load is negotiated against the lane and the work the freight actually takes. These are the factors the desk argues from — no rate sheet, and no number quoted before we know your truck:`}</p>
   <ul class="checklist" style="margin-bottom:18px;">${e.rates.map(r => `<li><span>${r}</span></li>`).join('')}</ul>
 </div></section>
 
 <section><div class="wrap prose">
   <span class="section-tag hand">how this works</span>
   <h2>What stays yours</h2>
-  <p>You keep your operating authority, your insurance and your drivers. You approve every load before it is booked — no forced dispatch. Hiring, maintenance, and your safety and compliance program stay in-house; the desk plugs into your company rather than replacing it.</p>
-  <p>Badass Logistics is an industrial <a href="/services/rigging">rigging</a> company first, which is where the freight advantage comes from: our own projects generate loads that need covering, and <a href="/services/project-freight">project freight</a> between sites moves through our licensed broker and carrier partners. Badass holds no operating authority and owns no trucks — your fleet hauls the freight, our desk finds and papers it.</p>
-  <p>See the full <a href="/services/truck-dispatch">fleet dispatch service</a>, browse <a href="${HUB_URL}">dispatch by equipment type</a>, or see how the desk works for ${FLEET_ORDER.filter(f => f !== slug).map(f => `<a href="/services/truck-dispatch/${f}">${FLEET[f].short.toLowerCase().replace('desk', 'coverage')}</a>`).join(', ')}.</p>
+  <p>You keep your operating authority, your insurance and your drivers — whether that is one truck you drive yourself or a fleet. You approve every load before it is booked — no forced dispatch. Driving or hiring, maintenance, and your safety and compliance program stay with you; the desk plugs into your company rather than replacing it. There is no setup or upfront fee, and the desk runs 24/7.</p>
+  <p>Badass Logistics is an industrial <a href="/services/rigging">rigging</a> company first, which is where the freight advantage comes from: our own projects generate loads that need covering, and <a href="/services/project-freight">project freight</a> between sites moves through our licensed broker and carrier partners. Badass holds no operating authority and owns no trucks — your trucks haul the freight, our desk finds and papers it.</p>
+  <p>See the full <a href="/services/truck-dispatch">truck dispatch service</a>, browse <a href="${HUB_URL}">dispatch by equipment type</a>, or see how the desk works for ${FLEET_ORDER.filter(f => f !== slug).map(f => `<a href="/services/truck-dispatch/${f}">${FLEET[f].short.toLowerCase().replace('desk', 'coverage')}</a>`).join(', ')}.</p>
 </div></section>
 
 <section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap">
@@ -909,7 +974,7 @@ ${header()}
   <h2 class="section-title">${isFleet ? 'How the desk works at other sizes' : 'Dispatch for other equipment'}</h2>
   <div class="grid-services" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:22px;">
     ${siblings.map(s => `<a class="svc-card" href="/services/truck-dispatch/${s}"><div class="num">// dispatch</div><h3>${POOL[s].short}</h3><p>${POOL[s].blurb}</p><span class="more">${strip(POOL[s].name)} →</span></a>`).join('\n    ')}${isFleet ? `
-    <a class="svc-card" href="${HUB_URL}"><div class="num">// dispatch</div><h3>By Equipment</h3><p>Van, reefer, flatbed, step deck, Conestoga and more — what the desk does with each.</p><span class="more">Dispatch by equipment →</span></a>` : ''}
+    <a class="svc-card" href="${HUB_URL}"><div class="num">// dispatch</div><h3>By Equipment</h3><p>Van, reefer, flatbed, hotshot, 26ft box truck and more — what the desk does with each.</p><span class="more">Dispatch by equipment →</span></a>` : ''}
   </div>
 </div></section>
 ${guides.length ? `
@@ -926,7 +991,7 @@ ${guides.length ? `
   <h2>${isFleet ? strip(e.name) : `${strip(e.short)} dispatch`} FAQ</h2>
   ${e.faq.map(([q, a]) => `<h3>${q}</h3>\n  <p>${a}</p>`).join('\n  ')}
 </div></section>
-${ctaBand(isFleet ? e.cta : `Running four ${strip(e.short).toLowerCase()} trucks or more?`, 'Tell us your fleet, your equipment and the lanes you want to run. We\'ll set up an onboarding call and get your trucks covered.')}
+${ctaBand(isFleet ? e.cta : `${strip(e.short)} — one truck or a fleet?`, 'Tell us how many trucks you run, your equipment, how long your MC authority has been active, and the lanes you want. We\'ll set up an onboarding call and get you covered.')}
 
 ${footer(rel)}
 </body>
@@ -942,7 +1007,12 @@ function hubPage() {
   assertImg(hero, 'equipment');
 
   const title = 'Truck Dispatch by Equipment Type | Badass Logistics';
-  const description = 'Dispatch desks for van, reefer, flatbed, step deck, Conestoga, RGN, power only, hotshot, car hauler and partial fleets — trucking companies running 4+ trucks.';
+  const description = 'Dispatch desks by equipment for owner-operators and fleets — dry van, reefer, flatbed, step deck, Conestoga, power only, hotshot, 26ft box truck and more.';
+  // Plain-English list of every desk, in ORDER, so the copy can never drift
+  // from the pages that actually exist.
+  const LIST_NAMES = { 'dry-van': 'dry van', 'step-deck': 'step deck', conestoga: 'Conestoga', 'power-only': 'power only', 'box-truck': '26ft box truck', 'rgn-lowboy': 'RGN and lowboy', 'ltl-partial': 'LTL and partial truckload' };
+  const equipList = ORDER.map(s => LIST_NAMES[s] || strip(EQUIPMENT[s].short).toLowerCase()).map((n, i, a) => (i === a.length - 1 ? `and ${n}` : n)).join(', ');
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
   const itemList = {
     '@context': 'https://schema.org', '@type': 'ItemList',
@@ -958,8 +1028,8 @@ function hubPage() {
     ],
   };
   const faq = [
-    ['Which equipment types do you dispatch?', 'Dry van, reefer, flatbed, step deck, Conestoga, RGN and lowboy, power only, hotshot, car hauler, and LTL and partial truckload — for trucking companies running four or more power units.'],
-    ['Do you dispatch owner-operators?', 'No. The desk is built around fleets of four power units and up, because planning reloads across several trucks at once is what makes dispatch work as a system rather than as load-finding.'],
+    ['Which equipment types do you dispatch?', `${cap(equipList)} — for owner-operators and fleets whose MC authority has been active 90+ days. We do not dispatch cargo vans or sprinter vans.`],
+    ['Do you dispatch owner-operators?', 'Yes. The desk dispatches owner-operators from one truck up as well as fleets. What we require is your own MC authority, active for at least 90 days, with insurance we can keep on file.'],
     ['Do you dispatch in my city or state?', 'Dispatch is not a local service and we do not run city dispatch pages. Your fleet runs wherever the freight goes; the desk works nationally and plans lanes around where your trucks actually are.'],
     ['Do you book oversize or permitted loads?', 'No. Every desk here books legal-weight, legal-dimension freight. Permits, route surveys, escorts and superloads are outside what we arrange — that service line was retired in 2026.'],
     ['Does Badass Logistics own trucks?', 'No. Badass Logistics is an industrial rigging company that holds no operating authority and owns no trucks. Our rigging and project work generates freight, which moves through our licensed broker and carrier partners — and the dispatch desk covers fleets that own their own equipment.'],
@@ -980,25 +1050,25 @@ ${header()}
 <div class="wrap breadcrumb"><a href="/">Home</a> / <a href="/services/truck-dispatch">Truck Dispatch</a> / Equipment</div>
 
 <section class="page-hero photo" style="background-image:url('${hero}')"><div class="wrap">
-  <span class="section-tag hand">// dispatch by equipment — fleets of 4+</span>
+  <span class="section-tag hand">// dispatch by equipment — owner-operators &amp; fleets</span>
   <h1>Truck Dispatch by <span class="y">Equipment Type</span></h1>
-  <p class="lead">A van dispatcher and a flatbed dispatcher are not doing the same job. Pick the equipment your fleet runs and see what our desk actually does with it — the freight it targets, the rate factors it argues from, and the work it takes off your office.</p>
-  <div class="cta-row" style="margin-top:24px;"><a class="btn" href="/quote-dispatch">Apply for Fleet Dispatch</a></div>
+  <p class="lead">A van dispatcher and a flatbed dispatcher are not doing the same job. Pick the equipment you run — one truck or a fleet — and see what our desk actually does with it — the freight it targets, the rate factors it argues from, and the work it takes off your office.</p>
+  <div class="cta-row" style="margin-top:24px;"><a class="btn" href="/quote-dispatch">Apply for Dispatch</a></div>
 </div>
-  <span class="annot hand tag warn a1">MIN. 4 POWER UNITS</span>
+  <span class="annot hand tag warn a1">MC ACTIVE 90+ DAYS</span>
   <span class="annot hand a4">NO FORCED DISPATCH</span>
   <span class="annot hand a3">YOU KEEP YOUR AUTHORITY</span>
 </section>
 
 <section><div class="wrap prose">
-  <div class="answer-box"><p><strong>Quick answer:</strong> Badass Logistics dispatches trucking companies running four or more power units across ten equipment types — dry van, reefer, flatbed, step deck, Conestoga, RGN and lowboy, power only, hotshot, car hauler, and LTL and partial truckload. Every desk books legal-weight, legal-dimension freight, you keep your own authority, and you approve every load before it is booked.</p></div>
+  <div class="answer-box"><p><strong>Quick answer:</strong> Badass Logistics dispatches owner-operators from one truck up and fleets, across ${numberWord(ORDER.length)} equipment desks — ${equipList}. Your MC authority needs to have been active 90+ days. Every desk books legal-weight, legal-dimension freight, you keep your own authority, and you approve every load before it is booked.</p></div>
   <h2>Why equipment decides how a fleet gets dispatched</h2>
   <p>The equipment a fleet runs changes what a dispatcher has to know before a load is ever booked. A reefer load lives or dies on a set point written into the rate confirmation. A flatbed load has an hour of tarping in it that somebody is paying for, whether or not the rate says so. A partial is sold by the linear foot. A car hauler is sold by the unit. Treating all of that as "find a load, book a load" is how fleets end up with revenue that looks fine and margin that does not.</p>
   <p>So the desk is organised by equipment, not by geography. Dispatch is not a local service — your trucks run wherever the freight goes — and we deliberately do not publish city dispatch pages, because a page promising dispatch in one metro would be telling a fleet owner something untrue about how their business works.</p>
 </div></section>
 
 <section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap">
-  <span class="section-tag hand">ten desks</span>
+  <span class="section-tag hand">${numberWord(ORDER.length)} desks</span>
   <h2 class="section-title">Dispatch by equipment</h2>
   <p class="section-intro">Each one covers what the freight is, what our desk does differently with it, and what moves the rate.</p>
   <div class="grid-services" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px;">
@@ -1019,7 +1089,7 @@ ${header()}
   <span class="section-tag hand">the limit, stated plainly</span>
   <h2>What this desk does not book</h2>
   <p>No permitted oversize loads, no superloads, no escorted moves, no route surveys. Badass Logistics retired its heavy haul service line in 2026 and does not run it through the dispatch desk instead. Every equipment desk above books legal-weight, legal-dimension freight.</p>
-  <p>No owner-operators either. Four power units is the floor, because dispatch stops being planning and starts being load-finding below it. And no city or state dispatch pages — see the <a href="/services/truck-dispatch">fleet dispatch service</a> for how the desk actually works across a fleet.</p>
+  <p>No cargo vans or sprinter vans, and no authorities under 90 days old — many brokers and shippers will not set up a carrier that new, so the desk starts once the authority has history. And no city or state dispatch pages — see the <a href="/services/truck-dispatch">truck dispatch service</a> for how the desk actually works, for one truck or a fleet.</p>
 </div></section>
 
 <section><div class="wrap prose">
@@ -1027,7 +1097,7 @@ ${header()}
   <h2>Dispatch by equipment FAQ</h2>
   ${faq.map(([q, a]) => `<h3>${q}</h3>\n  <p>${a}</p>`).join('\n  ')}
 </div></section>
-${ctaBand('Running four trucks or more?', 'Tell us your fleet size, your equipment and your home base. We\'ll set up an onboarding call and get your trucks covered.')}
+${ctaBand('One truck or a fleet?', 'Tell us how many trucks you run, your equipment, how long your MC authority has been active, and your home base. We\'ll set up an onboarding call and get you covered.')}
 
 ${footer(rel)}
 </body>

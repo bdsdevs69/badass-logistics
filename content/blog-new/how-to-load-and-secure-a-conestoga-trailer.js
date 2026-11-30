@@ -3,6 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'loads/conestoga-interior-load-securement-strap.jpg',
   date: '2026-09-21',
+  updated: '2026-11-29',
   title: 'Conestoga Trailer Loading and Securement: A Fleet Guide',
   desc: 'How a Conestoga curtain system works, the loading sequence, and how securement inside it differs from an open flatbed — written for fleets that run them.',
   dek: 'The curtain keeps the weather off. It does not secure the load, and it is not a tie-down point. Here is what actually changes on a Conestoga.',
@@ -76,7 +77,7 @@ module.exports = {
   </ul>
 </div>
 
-<p>Running flatbed, step deck, reefer, or Conestoga equipment across four or more trucks? Our <a href="../services/truck-dispatch.html">truck dispatch</a> desk books freight matched to the trailer, not just the lane, through our licensed broker and carrier partners. And when Conestoga capacity needs to run the same route on the same schedule for weeks rather than one load at a time, that's what a <a href="../services/dedicated-lanes.html">dedicated lane</a> is built for.</p>
+<p>Running flatbed, step deck, reefer, or Conestoga equipment — one truck or a fleet? Our <a href="../services/truck-dispatch.html">truck dispatch</a> desk books freight matched to the trailer, not just the lane, through our licensed broker and carrier partners. And when Conestoga capacity needs to run the same route on the same schedule for weeks rather than one load at a time, that's what a <a href="../services/dedicated-lanes.html">dedicated lane</a> is built for.</p>
 `,
   faq: [
     { q: 'What is a Conestoga trailer?', a: 'A flatbed, step deck, or double-drop fitted with a rolling curtain on a track-mounted bow frame that slides open from either end. It loads like an open flatbed and closes to protect the load from weather, but the curtain and bows are not part of the trailer\'s cargo securement system.' },

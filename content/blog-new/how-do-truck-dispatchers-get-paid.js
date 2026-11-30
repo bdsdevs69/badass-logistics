@@ -3,6 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'dispatch-agent.jpg',
   date: '2026-09-17',
+  updated: '2026-11-29',
   title: 'How Do Truck Dispatchers Get Paid? Pricing Models Explained for Fleets',
   desc: 'How truck dispatch services get paid — percentage of gross, flat per-truck fees, and hybrid models — plus what the fee should include and red flags.',
   dek: 'Before you sign with a dispatch service, know exactly how they make money, what the fee covers, and who else might be paying them.',
@@ -66,7 +67,7 @@ module.exports = {
   </ul>
 </div>
 
-<p>Running four trucks or more? See our <a href="../services/truck-dispatch.html">truck dispatch services for trucking companies</a> — pricing is set on an onboarding call based on your fleet.</p>
+<p>Running one truck or a fleet? See our <a href="../services/truck-dispatch.html">truck dispatch for owner-operators and fleets</a> — there is no setup or upfront fee, and pricing is discussed on an onboarding call once we know your trucks.</p>
 `,
   faq: [
     { q: 'How do truck dispatchers get paid?', a: 'Independent dispatch services are usually paid by the carrier, commonly as a percentage of each load\'s gross revenue, a flat weekly fee per truck, or a hybrid of the two.' },
@@ -78,6 +79,6 @@ module.exports = {
     { h: 'Truck Dispatch for Trucking Companies', u: '../services/truck-dispatch.html' },
     { h: 'Truck Dispatch for Small Fleets', u: 'truck-dispatch-for-small-fleets.html' },
     { h: 'Truck Dispatcher vs Freight Broker', u: 'truck-dispatcher-vs-freight-broker.html' },
-    { h: 'Apply for Fleet Dispatch', u: '../quote-dispatch.html' },
+    { h: 'Apply for Dispatch', u: '../quote-dispatch.html' },
   ],
 };
