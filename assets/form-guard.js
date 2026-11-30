@@ -17,15 +17,17 @@
 // unreachable cannot cost a real enquiry.
 (function () {
   var ENDPOINT = 'https://formsubmit.co/' + ['info', 'badasslogistics.com'].join('@');
-  var PORTAL = 'https://badass-ops-production.up.railway.app/api/leads';
-  // Second delivery path. The beacon above is a cross-origin request to a
-  // domain that is not this site, and content blockers do block those — the
-  // enquiry still emails but the portal never hears about it. FormSubmit
-  // calls this from its own server instead, so it survives anything
-  // happening in the visitor's browser. FormSubmit publishes no signature,
-  // so the unguessable URL is the only credential; it is assembled here at
-  // submit time rather than sitting in the page HTML.
-  var HOOK = 'https://badass-ops-production.up.railway.app/api/fs/' + '6783f8097652275e550b81051741546e';
+  var PORTAL = 'https://ops.badasslogistics.com/api/leads';
+  // Second delivery path. The beacon above now goes to a subdomain of this
+  // site, so it is same-site and content blockers leave it alone — that is
+  // the whole reason the portal was moved off its railway.app host. It is
+  // still a request made by the visitor's browser though, so it dies with a
+  // closed tab or a dropped connection. FormSubmit calls this from its own
+  // server instead, so it survives anything happening in that browser.
+  // FormSubmit publishes no signature, so the unguessable URL is the only
+  // credential; it is assembled here at submit time rather than sitting in
+  // the page HTML.
+  var HOOK = 'https://ops.badasslogistics.com/api/fs/' + '6783f8097652275e550b81051741546e';
   var MIN_MS = 3000;
   var opened = Date.now();
 
