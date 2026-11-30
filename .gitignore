@@ -15,3 +15,6 @@ ads/upload.csv
 ads/upload-negatives.csv
 ads/upload-settings.csv
 ads/shared-negatives.txt
+
+# Ads audit working files — contain spend, CPA and keyword data. Never publish.
+ads/audit-*/
