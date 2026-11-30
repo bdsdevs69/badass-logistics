@@ -799,7 +799,7 @@ const FLEET = {
     annots: ['NIGHTS & WEEKENDS', 'YOUR DAY DESK STAYS', 'HANDOFF AT 07:00', '24/7 DESK'],
     h1: 'After-Hours <span class="y">Truck Dispatch</span>',
     lead: 'Trucks do not stop at 5pm, and neither do the problems: a receiver that will not unload, a truck down on the shoulder, a reload that has to be booked tonight for a 4am start. Our after-hours desk covers nights, weekends and holidays for carriers that already run their own day desk — and hands everything back in the morning.',
-    quick: 'After-hours dispatch is night, weekend and holiday coverage for a trucking company that dispatches its own trucks during the day. Badass Logistics answers driver calls, coordinates breakdowns with your maintenance contacts, handles missed and rescheduled appointments, starts detention clocks, books approved reloads for early starts, and hands a written summary back to your day desk. Available to owner-operators and fleets whose MC authority has been active 90+ days.',
+    quick: 'After-hours dispatch is night, weekend and holiday coverage for a trucking company that dispatches its own trucks during the day. Badass Logistics answers driver calls, coordinates breakdowns with your maintenance contacts, handles missed and rescheduled appointments, starts detention clocks, books approved reloads for early starts, and hands a written summary back to your day desk. Available to carriers whose MC authority has been active 90+ days.',
     whatH2: 'What actually happens after the office closes',
     what: [
       'Most of what goes wrong on a load goes wrong outside office hours. Receivers turn trucks away at night, appointments slip, weather closes a pass, a driver runs out of hours short of the consignee, a truck breaks down. When nobody answers the phone, the driver makes the call alone — or waits until morning, and the detention clock that should have started at 11pm starts at 8am instead.',
@@ -832,7 +832,7 @@ const FLEET = {
       ['Can the after-hours desk book loads?', 'Within the rules you set — rate floors, lanes, customers. Anything outside them waits for your approval.'],
       ['Do you handle breakdowns?', 'We coordinate them: call your roadside and maintenance contacts, update the broker and receiver, and re-plan the load. Repairs and vendor choice stay with you.'],
       ['How does my day team know what happened overnight?', 'A written handoff every morning covering each call, decision and open issue.'],
-      ['Do you do after-hours dispatch for owner-operators?', 'Yes. If you book your own freight during the day and only need nights and weekends covered, say so on the onboarding call; otherwise the full <a href="/services/truck-dispatch">24/7 dispatch desk</a> covers the truck around the clock. Either way, your MC authority needs to have been active for 90+ days.'],
+      ['Is after-hours coverage for owner-operators?', 'Owner-operators are covered by the full <a href="/services/truck-dispatch">24/7 dispatch desk</a>, which runs the truck around the clock. This after-hours desk is built for carriers that already run their own daytime dispatch. Either way, your MC authority needs to have been active for 90+ days.'],
     ],
     siblings: ['fleets-4-to-10-trucks', 'fleets-10-to-25-trucks', 'fleets-25-plus-trucks'],
     guides: [['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?'], ['truck-dispatcher-vs-freight-broker', 'Truck Dispatcher vs Freight Broker']],
