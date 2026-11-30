@@ -18,3 +18,7 @@ ads/shared-negatives.txt
 
 # Ads audit working files — contain spend, CPA and keyword data. Never publish.
 ads/audit-*/
+
+# The Google Ads blueprint moved to the private bdsdevs69/badass-ops repo (2026-11-29):
+# GitHub Pages serves every committed file, so keywords, bids and CPA were public.
+ads/
