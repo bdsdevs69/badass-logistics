@@ -13,6 +13,23 @@ module.exports = {
 
 <p>What takes the week is everything attached to it: a receiver tank, an aftercooler, a dryer, filters, condensate drains and a couple hundred feet of hard pipe feeding the plant. Compressed air is a utility, and moving a utility means the plant is down until it comes back. The jobs that go badly are almost never the ones where the compressor got damaged — they are the ones where the compressor landed fine and nothing else was planned.</p>
 
+<h2>Air compressor relocation checklist</h2>
+<p>This is the order a compressor move runs in. The manufacturer's manual governs every step; this is the sequence, not a replacement for it. For the wider move around it, see the <a href="plant-relocation-checklist.html">plant relocation checklist</a>.</p>
+<ol>
+  <li><strong>Lock out and tag out.</strong> Isolate and lock the electrical supply through a licensed electrician before anything is touched.</li>
+  <li><strong>Depressurize the whole system.</strong> Compressor, receiver, dryer, filters and distribution piping, verified at zero rather than read off a gauge.</li>
+  <li><strong>Drain condensate and oil per the manufacturer.</strong> Separator or sump, receiver bottom, dryer, filter bowls and drop legs. Record the oil type and dispose of condensate properly.</li>
+  <li><strong>Disconnect the utilities.</strong> Air piping, electrical and control wiring, and cooling water on a water-cooled package. Photograph and label everything first.</li>
+  <li><strong>Cap every opening.</strong> Ports, pipe ends and nozzles are capped as they open so dirt and moisture stay out.</li>
+  <li><strong>Handle dryers and receivers separately.</strong> Secure or remove them as their own items; they are not lifted with the compressor package.</li>
+  <li><strong>Rig from the designated lift points.</strong> Skid fork pockets or lifting lugs only, never the cooler, panel or piping.</li>
+  <li><strong>Transport upright and secured.</strong> Blocked and strapped on the skid frame, tanks secured against rolling or tipping.</li>
+  <li><strong>Set on the pad and level.</strong> Isolation pads, ventilation clearance and service access as the manufacturer specifies.</li>
+  <li><strong>Reconnect.</strong> Supported piping with a flexible connector at the machine, power, controls and cooling water.</li>
+  <li><strong>Leak test.</strong> Bring the system up to pressure and check the joints before the plant depends on it.</li>
+  <li><strong>Commission per the OEM.</strong> Verify motor rotation, oil level and drains, then run it up in the manufacturer's sequence.</li>
+</ol>
+
 <h2>What kind of compressor are you moving?</h2>
 <ul>
   <li><strong>Rotary screw.</strong> The common industrial unit. Oil-flooded or oil-free, air- or water-cooled, packaged on a skid with its own cooler, separator and controls. Mid-range units run a few thousand pounds; large ones several times that.</li>
@@ -88,8 +105,8 @@ module.exports = {
 <p>Moving a compressor room, or a whole utility package with its dryers and tanks? That is <a href="../services/machinery-moving.html">machinery moving</a> with the same handling discipline as <a href="../services/hvac-chiller-rigging.html">chiller and HVAC rigging</a>, and transport between sites is arranged through our licensed broker and carrier partners. Send the equipment list and the room layout and we will build the plan — <a href="../contact.html">start here</a>.</p>
 `,
   faq: [
+    { q: 'What is the air compressor relocation checklist?', a: 'Lock out the power, depressurize the whole system and verify zero, drain condensate and oil per the manufacturer, disconnect the air piping, electrical and cooling water, and cap every opening. Secure or remove the dryer and receiver separately, rig the package from its designated lift points, and transport it upright and strapped. At the new site, set it on the pad, level it, reconnect, leak test, and commission it per the manufacturer, including a motor rotation check. The full sequence is in the checklist above, and the wider move is covered in the <a href="plant-relocation-checklist.html">plant relocation checklist</a>.' },
     { q: 'What has to be done before an air compressor can be moved?', a: 'Depressurize the entire system — the compressor, the receiver, the dryer, the filter housings and the distribution piping — and verify it at zero rather than trusting a gauge, because a receiver holds a large amount of stored energy. Then lock out the power through a licensed electrician, drain the separator oil and the condensate, drain the water side on a water-cooled package, and cut and cap the air piping.' },
-    { q: 'Do you have to drain the oil out of a compressor before moving it?', a: 'On any real move, yes. The separator or sump holds a meaningful volume, and a package that is tilted on a fork, a ramp or a dock plate with oil in it will put some of it on the floor. Drain it, cap the ports and record the oil type so the same specification goes back in. Condensate in the receiver, dryer and filter bowls is drained at the same time and disposed of properly.' },
     { q: 'Where can you lift a packaged compressor?', a: 'On the skid frame, at the manufacturer’s designated fork pockets or lifting lugs, with a spreader if it is slung so the enclosure is not squeezed. The frame is the only structural part. The cooler and its piping, the interconnecting pipe, the control cabinet, the enclosure panels and the motor or air-end eyebolts are not lifting points for the whole package. Panels usually come off first to protect them and expose the lift points.' },
     { q: 'How much ventilation does a compressor room need?', a: 'Enough to supply cool, clean inlet air and carry away nearly all of the energy the compressor consumes, which it rejects as heat. The manufacturer publishes minimum clearances and airflow figures and those are the layout requirement, not a guideline. A package in a closed corner with no discharge path runs hot, trips on high temperature in summer and degrades its oil. Inlet air also has to be away from dust, fumes and anything corrosive.' },
     { q: 'Does an air compressor need a special foundation?', a: 'A packaged rotary screw usually does not — a flat, level slab that can carry the weight, with the manufacturer’s vibration isolation pads, is normally enough, plus whatever anchoring keeps it from walking. Centrifugal and reciprocating machines are different: they typically need a designed foundation, grouting, and coupling alignment checked cold and re-verified once the machine has run up to temperature.' },

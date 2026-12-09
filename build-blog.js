@@ -286,40 +286,54 @@ const POSTS = [
     date: '2026-06-10',
     title: 'What Is Drayage? Container Trucking From Port to Door, Explained',
     desc: 'Drayage is the short-haul truck move that gets shipping containers from ports and rail ramps to warehouses. How it works, what per diem and demurrage really mean, and how to avoid the fees.',
-    dek: 'Your container crossed the ocean for cheap. The last 40 miles is where the fees hide — and where drayage saves or costs you thousands.',
+    dek: 'Your container crossed the ocean. The last stretch, from the port or rail ramp to your dock, is where the clocks and fees live.',
+    tldr: 'Drayage is the short-haul trucking of a shipping container between a port or rail ramp and a nearby warehouse, yard, or door, usually within about 50 miles. A credentialed driver picks the loaded container up on a chassis inside the free-time window, delivers it, and returns the empty. It is the first or last leg of an ocean or intermodal shipment.',
+    keywords: 'what is drayage, how does drayage work, what is a drayage trucker, drayage process, what is drayage in trucking, container drayage, port drayage, drayage shipping',
     body: `
-<p><strong>Drayage</strong> is the short-haul trucking that moves shipping containers between a port or rail ramp and a nearby warehouse, yard, or doorstep. It's the shortest leg of an international shipment and routinely the most operationally painful — because it's where ocean schedules, terminal appointments, chassis availability, and free-time clocks all collide.</p>
+<p><strong>Drayage is the short-haul trucking of a shipping container between a port or rail ramp and a nearby warehouse, yard, or doorstep</strong>, typically within about 50 miles. It is the leg that connects ocean or rail freight to the final delivery point, and it is where vessel schedules, terminal appointments, chassis availability, and free-time clocks all meet. Drayage freight moves through our licensed broker and carrier partners.</p>
 
-<h2>How a drayage move works</h2>
-<p>Drayage is the short-haul truck move that picks up your shipping container from a port terminal or rail ramp and delivers it to your warehouse — usually within about 50 miles. A credentialed driver with a TWIC card and a terminal appointment picks the box up on a chassis inside the port's free-time window, then either live-unloads at your dock or drops the container for a later pickup. The critical variable is not the truck rate; it is whether the box moves before free time expires. Miss that window and demurrage charges from the terminal and per-diem charges from the ocean carrier start stacking up for every container, every day. Step by step, it looks like this:</p>
-<ul>
-  <li><strong>Your container discharges</strong> from the vessel (or arrives at the rail ramp) and the terminal makes it available for pickup.</li>
-  <li><strong>The clock starts.</strong> Terminals give a few free days ("free time") before storage charges — <strong>demurrage</strong> — begin accruing daily.</li>
-  <li><strong>A drayage driver with port credentials</strong> (TWIC card, terminal appointments, UIIA interchange agreement) picks up the box on a chassis.</li>
-  <li><strong>The container is delivered</strong> to your dock — either live-unloaded while the driver waits, or dropped and picked up later.</li>
-  <li><strong>The empty goes back.</strong> Keep the container or chassis past the rental free time and <strong>per diem / detention</strong> charges stack daily until it's returned.</li>
-</ul>
+<h2>How does drayage work, step by step?</h2>
+<ol>
+  <li><strong>Pickup at the port or rail ramp.</strong> The container discharges from the vessel (or is lifted off a train) and the terminal releases it for pickup. The driver needs port credentials such as a TWIC card, a terminal appointment, and an interchange agreement to enter.</li>
+  <li><strong>Chassis.</strong> A container rides on a chassis, a wheeled frame. The chassis has to be sourced from a pool or provider and be where the box is. A mismatch causes a chassis split, which is an extra trip.</li>
+  <li><strong>The free-time clock runs.</strong> The ocean carrier or terminal allows a few free days before <strong>demurrage</strong> starts accruing on a container still inside the terminal. A separate window for <strong>per diem</strong> (detention) applies once the container or chassis is out of the terminal.</li>
+  <li><strong>Delivery.</strong> The driver either live-unloads at your dock while waiting, or drops the loaded container (or a drop chassis) for unloading later.</li>
+  <li><strong>Empty return.</strong> The empty container goes back to the designated terminal or depot, usually with another appointment. Returning it late keeps the per diem clock running.</li>
+</ol>
 
 <div class="keyfacts">
-  <h3>The fee glossary that saves you money</h3>
-  <p><strong>Demurrage:</strong> the terminal charging you for the container sitting at the port past free time.<br>
-  <strong>Per diem (detention):</strong> the ocean carrier charging you for keeping their container/chassis out too long.<br>
-  <strong>Chassis split:</strong> an extra trip because the chassis wasn't where the container was.<br>
-  Demurrage and per diem are charged per container, per day — and they compound fast over a weekend.</p>
-  <p class="hand" style="font-size:13px;opacity:.7;margin-top:8px;">Last reviewed June 2026</p>
+  <h3>The fee glossary</h3>
+  <p><strong>Demurrage:</strong> the charge for a container sitting inside the terminal past free time (billed by the ocean carrier or the terminal, depending on the port).<br>
+  <strong>Per diem (detention):</strong> the ocean carrier charging for keeping its container or chassis out too long.<br>
+  <strong>Chassis split:</strong> an extra trip because the chassis was not where the container was.<br>
+  These are charged per container, per day, and they compound over a weekend.</p>
+  <p class="hand" style="font-size:13px;opacity:.7;margin-top:8px;">Last reviewed December 2026</p>
 </div>
 
-<h2>Why drayage goes wrong</h2>
-<p>Almost every drayage horror story is a timing story: the container discharged Friday, free time ran out Tuesday, nobody had an appointment until Thursday. A good drayage operation watches vessel ETAs, books terminal appointments before the box hits the ground, secures the chassis, and lines up your dock door — so the container moves inside free time and the fee clocks never start.</p>
+<h2>What are the types of drayage?</h2>
+<ul>
+  <li><strong>Port (container) drayage:</strong> marine terminal to a warehouse, yard, or rail ramp, and the empty back.</li>
+  <li><strong>Rail or intermodal drayage:</strong> between an intermodal rail ramp and the shipper or receiver, the first or last mile of a rail move.</li>
+  <li><strong>Cross-town (inter-terminal) drayage:</strong> container moves between terminals, depots, or yards in the same metro, for example to reposition a box.</li>
+  <li><strong>Door-to-door drayage:</strong> a container moved from a shipper's dock to a consignee's dock, often a pickup of a loaded export box and delivery of an import box.</li>
+</ul>
 
-<h2>Drayage + everything after it</h2>
-<p>A container rarely ends its journey at the first warehouse. We handle the dray, the <a href="ltl-vs-ftl-freight.html">LTL/FTL distribution</a> after deconsolidation, and — when what's inside the box is a machine — the <a href="../services/rigging.html">rigging</a> to take it off the floor and set it in place. Port cities like <a href="../locations/houston-tx.html">Houston</a>, <a href="../locations/charleston-sc.html">Charleston</a>, <a href="../locations/norfolk-va.html">Norfolk</a>, and <a href="../locations/los-angeles-ca.html">Los Angeles</a> are exactly where our drayage and heavy work overlap.</p>
+<h2>What does a drayage trucker or carrier do?</h2>
+<p>A drayage trucker is a driver or carrier authorized to move containers in and out of port and rail terminals. The job is more than driving: they hold terminal credentials, book appointments, pick up and return the right container on the right chassis, keep an eye on free-time deadlines, and handle live unloads or drops at the customer's dock. It differs from ordinary over-the-road trucking because of the credentials, the chassis, and the interchange paperwork. See <a href="../services/container-to-warehouse.html">container to warehouse</a> for how we coordinate that leg through licensed broker and carrier partners.</p>
 
-<p>Got boxes hitting a port? <a href="../contact.html">send us the ETA and the delivery address</a> — we'll keep the clocks at zero.</p>
+<h2>Why does drayage go wrong?</h2>
+<p>Almost every drayage problem is a timing problem: the container discharged Friday, free time ran out Tuesday, and nobody had an appointment until Thursday. Good drayage watches vessel ETAs, books terminal appointments before the box is available, secures the chassis, and lines up a dock door so the box moves inside free time.</p>
+
+<h2>Drayage and what comes after it</h2>
+<p>A container rarely ends its journey at the first warehouse. After the dray comes <a href="ltl-vs-ftl-freight.html">LTL or FTL distribution</a> following deconsolidation, and when what is inside the box is a machine, the <a href="../services/rigging.html">rigging</a> to take it off the floor and set it in place. Port cities like <a href="../locations/houston-tx.html">Houston</a>, <a href="../locations/charleston-sc.html">Charleston</a>, <a href="../locations/norfolk-va.html">Norfolk</a>, and <a href="../locations/los-angeles-ca.html">Los Angeles</a> are where drayage and machinery handling often overlap.</p>
+
+<p>Got a container arriving? <a href="../contact.html">Send the ETA and the delivery address</a> and we will plan the move around the free-time clocks.</p>
 `,
     faq: [
       { q: 'What is the difference between drayage and trucking?', a: 'Drayage is a specialized subset of trucking: short-haul container moves to and from ports and rail ramps, requiring port credentials (TWIC), terminal appointments, interchange agreements, and chassis management that ordinary OTR trucking doesn\'t involve.' },
-      { q: 'What is the difference between demurrage and per diem?', a: 'Demurrage is charged by the terminal for the container sitting at the port past free time. Per diem (detention) is charged by the ocean carrier for keeping the container or chassis out past its return window. Both accrue daily.' },
+      { q: 'What is the difference between demurrage and per diem?', a: 'Demurrage is charged for a container sitting inside the terminal past free time, billed by the ocean carrier or the terminal depending on the port. Per diem (detention) is charged for keeping the container or chassis out of the terminal past its return window. Both accrue daily.' },
+      { q: 'What is a drayage trucker?', a: 'A driver or carrier authorized to move shipping containers in and out of port and rail terminals. They hold terminal credentials such as a TWIC card, book appointments, handle the chassis, and deliver and return the container within the free-time windows.' },
+      { q: 'What are the types of drayage?', a: 'Port drayage, rail or intermodal drayage, cross-town (inter-terminal) drayage, and door-to-door drayage.' },
       { q: 'How much does drayage cost?', a: 'The truck move itself is priced by distance, port, and whether it\'s a live unload or a drop. The real budget risk is the fee side — demurrage, per diem, and chassis charges — which good scheduling avoids entirely.' },
     ],
     related: [
@@ -656,10 +670,10 @@ const POSTS = [
     cat: 'Plant Relocation',
     hero: 'loads/gooseneck-flatbed-industrial-tanks.jpg',
     date: '2026-07-02',
-    title: 'Plant Relocation Checklist: What a Quote Needs to Cover',
+    title: 'Plant Relocation Checklist: Quote Scope and Process Plant Moves',
     desc: 'The plant relocation checklist: what a comparable relocation quote must include, what to have ready before you ask for one, and how a process plant move differs from a discrete-manufacturing move.',
     dek: 'A relocation quote is only as good as what the estimator was given. Here is the checklist — including what the quote itself has to cover.',
-    tldr: 'A comparable plant relocation quote needs the same inputs from every bidder: a full asset list with weights, dimensions and utilities, exit and receiving-site access, the required production restart date, and a clear scope split on disconnect and reconnect. Have that survey done before you request one. A process plant — piping, tanks, skidded equipment, live utilities — needs a shutdown-sequenced plan a discrete-manufacturing quote does not.',
+    tldr: 'A plant relocation checklist has two parts: what a quote needs to cover, and the steps of the move itself (survey, sequence, disconnect, rig and transport, set and recommission). A comparable plant relocation quote needs the same inputs from every bidder: a full asset list with weights, dimensions and utilities, exit and receiving-site access, the required production restart date, and a clear scope split on disconnect and reconnect. Have that survey done before you request one. A process plant — piping, tanks, skidded equipment, live utilities — needs a shutdown-sequenced plan a discrete-manufacturing quote does not.',
     keywords: 'plant relocation quote, process plant relocation, manufacturing location checklist, plant relocation, factory move, facility relocation, machinery moving, industrial move, production line move',
     howto: {
       name: 'How to Relocate a Plant',
@@ -683,13 +697,16 @@ const POSTS = [
 <p>Two quotes for the same relocation are only comparable if they were built on the same inputs and cover the same scope. At minimum, a quote worth comparing states:</p>
 <ul>
   <li><strong>The asset list it priced against</strong> — how many machines, their weights and dimensions, and whether that came from a real survey or an estimate from a floor plan.</li>
-  <li><strong>What's in scope and what isn't.</strong> Rigging and transport only, or does the number also cover disconnect, reconnect, leveling, and recommissioning? A cheaper quote that excludes reconnection is not actually cheaper.</li>
+  <li><strong>What's in scope and what isn't.</strong> Rigging and transport only, or does the number also cover disconnect, reconnect, leveling, and recommissioning? A quote that excludes reconnection leaves that work with you, so compare scope line by line, not just the headline number.</li>
   <li><strong>The access and site conditions it assumes</strong> — exit path at the old site, receiving-dock and floor-loading conditions at the new one, and whether a crane pick is assumed anywhere in the route.</li>
   <li><strong>The production restart date it's built around.</strong> A quote that doesn't reference your downtime window wasn't built as a sequencing plan — it was priced as a generic haul.</li>
   <li><strong>Who is responsible for OEM disconnect and reconnect</strong> on equipment where that has to be a manufacturer or authorized technician, and how that work is coordinated against the freight and rigging schedule.</li>
   <li><strong>The trailer and equipment assumptions</strong> behind the number — flatbed or step-deck for heavy iron, enclosed air-ride for anything precision, and how many loads that implies.</li>
 </ul>
 <p>If a quote is silent on any of these, it isn't wrong — it's incomplete, and an incomplete quote can't be weighed fairly against one that spells all of it out.</p>
+
+<h2>What does a plant relocation quote need from you to be accurate?</h2>
+<p>A quote is built from scope inputs, not guesses. The estimator needs the asset list (weights, footprints, utilities), both floor plans, access measurements at the old and new site, the restart date, who owns disconnect and reconnect, and whether the destination is ready. Our <a href="../rigging-cost-estimator.html">rigging scope estimator</a> walks through these inputs, and <a href="how-long-does-a-plant-relocation-take.html">how long a plant relocation takes</a> explains how they drive the schedule.</p>
 
 <h2>What should you have ready before requesting a quote?</h2>
 <p>The single biggest driver of quote accuracy is whether the requesting company can hand over a real survey instead of a guess. Before asking for a number, have on hand:</p>
@@ -733,12 +750,14 @@ const POSTS = [
 <p>At the new site, machines are rigged into place, set on their pads, and <strong>leveled to spec</strong>, then reconnected to utilities and recommissioned in production order. The goal the whole way through: the line comes back up on schedule, not "eventually."</p>
 
 <h2>How is a process plant relocation different from a discrete-manufacturing move?</h2>
+<p><strong>Process plant relocation</strong> means moving a facility built around continuous flow, where the piping, vessels, utilities, and validation matter as much as the machines. The points below cover each.</p>
 <p>The checklist above applies to both, but a <strong>process plant</strong> — chemical, food, pharma, or any facility built around continuous flow through piping, tanks, and skidded process units — adds work at almost every step that a discrete-manufacturing plant moving individual machines and workstations doesn't carry:</p>
 <ul>
   <li><strong>Piping is part of the asset list, not just the machines.</strong> Process piping has to be tagged, matched to isometric drawings, drained, and often cut and flanged at defined points rather than simply unbolted. Reconnection depends on those tags matching the drawings at the new site — mislabeled piping is one of the most common causes of a slow restart.</li>
   <li><strong>Tanks and vessels have to be drained and purged before they move</strong>, and depending on what they held, that can mean a cleaning or inerting step that a discrete-manufacturing move never encounters. This has to be scheduled into the sequence, not treated as a disconnect formality.</li>
   <li><strong>Skidded process equipment moves as a unit.</strong> Skid-mounted packages — reactors, pumps, heat exchangers, control panels on a common frame — are rigged and shipped as an assembly to preserve the alignment between components. Breaking a skid apart to move it piece by piece usually costs more in re-commissioning than it saves in transport.</li>
   <li><strong>Utility tie-ins go beyond power.</strong> A discrete-manufacturing quote is mostly about electrical and maybe compressed air. A process plant quote has to account for steam, process gas, chemical feed lines, and instrumentation air — utilities that plant engineering, not just facilities staff, has to sign off on at both ends.</li>
+  <li><strong>Validation and restart.</strong> After reconnection, piping is leak and pressure tested, instruments are checked, and the system is commissioned or re-qualified to the plant's own procedures before production resumes. Regulated industries should plan for that validation work in the schedule.</li>
   <li><strong>Sequencing is built around a shutdown or turnaround window</strong>, not just off-hours. Process lines are often interdependent in ways a row of standalone machines isn't — one unit down can mean the whole line is down — so the survey has to map those dependencies before the sequence is set, and the receiving site's utility tie-ins need to be live and tested before startup, not just its floor space ready.</li>
 </ul>
 <p>A quote that doesn't distinguish between these two kinds of facilities is a sign the estimator priced the move as generic rigging and haul rather than as the plant it actually is.</p>

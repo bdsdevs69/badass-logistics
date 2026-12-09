@@ -3,18 +3,18 @@ module.exports = {
   cat: 'Rigging',
   hero: 'loads/load-lowboy-warehouse.jpg',
   date: '2026-09-24',
-  title: 'Moving Machinery Through a Tight Plant: Pre-Move Checklist',
+  title: 'Machinery Moving Checklist for Industrial Plants: Tight Access',
   desc: 'A pre-move checklist for moving machinery through a tight industrial plant: doorway clearance, floor loading, headroom, and when a wall opening beats a teardown.',
   dek: 'The machine almost never has to get smaller. The building has to get out of its own way for a few hours, and that is a rigging problem, not a demolition one.',
-  tldr: 'Most machinery moves are decided by the tightest doorway, turn, or ceiling on the route, not by weight. Before move day, run the checklist: survey door clearances, column spacing, floor load rating, drain covers, and overhead obstructions; handle disconnects, lockout, drain-down, and anchor removal; stage floor protection; sequence around production; get the rigging plan signed off; then re-level and align once the machine is set.',
+  tldr: 'The machinery moving checklist for an industrial plant: survey and measurements, floor loading, route and door clearances, utilities disconnect, rigging method, protection, sequencing, then reinstall and leveling. The tightest doorway, turn, or ceiling on the route usually decides the move, not the weight.',
   keywords: 'machinery moving checklist for industrial plants, moving machinery through a doorway, low headroom rigging, tight access machine move, machinery move tight clearance, wall opening vs disassembly, rigging through narrow corridor, pre-move checklist machinery',
   body: `
 <p>Ask a rigger what actually stops a machine from moving and the answer is almost never the weight. Cranes and gantries handle weight all day. What stops a move is a door four inches narrower than the crate, a corridor that turns before the machine can straighten out, a ceiling that will not clear a picked load, or a floor that was never built to carry anything on wheels. The machine is usually fine. The building is the obstacle, and the building is what the rigging plan has to solve for.</p>
 
 <p>This is the problem that actually defines most plant jobs, more than tonnage does. A ten-thousand-pound machine through a clean, wide route is a Tuesday. A three-thousand-pound machine through a nineteen-seventies office corridor with a ninety-degree turn and a drop ceiling is the job that needs a plan written before anyone touches a wrench.</p>
 
-<h2>What is the pre-move checklist for moving machinery through an industrial plant?</h2>
-<p>For a plant or facilities manager, the checklist below is what gets confirmed before a crew is booked — most of it answered by walking the route in person, not by reading the floor plan. This is the version scoped to one machine moving through a constrained building; a <a href="plant-relocation-checklist.html">whole-plant relocation</a> runs a longer sequence across every asset in the facility.</p>
+<h2>What is the machinery moving checklist for an industrial plant?</h2>
+<p>Short answer: measure the route, check the floor, disconnect utilities, pick the rigging method, protect the building, sequence around production, then reinstall and level. For a plant or facilities manager, the checklist below is what gets confirmed before a crew is booked — most of it answered by walking the route in person, not by reading the floor plan. This is the version scoped to one machine moving through a constrained building; a <a href="plant-relocation-checklist.html">whole-plant relocation</a> runs a longer sequence across every asset in the facility. The measurements in step one are the same ones a <a href="what-is-a-machinery-move-survey.html">machinery move survey</a> records, and once the method is chosen, the <a href="../rigging-cost-estimator.html">rigging scope estimator</a> helps scope the job before you request a quote.</p>
 <ol>
   <li><strong>Route survey — door clearances.</strong> Measure every doorway, frame, and closer on the path as it actually stands, not as the drawing shows it. Note which frames and trim can come out to buy back an inch or two.</li>
   <li><strong>Route survey — column spacing.</strong> Confirm the gap between structural columns at every point the load has to pass between them, not just at the obvious pinch points.</li>
@@ -26,8 +26,9 @@ module.exports = {
   <li><strong>Anchor removal.</strong> Pull anchor bolts and break any grout connection at the base, and decide in advance whether the old footprint needs patching.</li>
   <li><strong>Floor protection.</strong> Stage steel plate or timber mat along any section of the route where the floor's rated capacity does not match the concentrated load the move will put on it.</li>
   <li><strong>Sequencing around production.</strong> Decide what has to keep running, what shuts down first, and in what order lines come back, so the move idles no more of the plant than it has to.</li>
+  <li><strong>Rigging method.</strong> Choose skates, jacking and skidding, or a gantry or crane lift based on the tightest point on the route, not the weight alone.</li>
   <li><strong>Rigging plan sign-off.</strong> Get the route, the lift or skate method, and the floor protection plan reviewed and signed off before move day — not worked out with a crew already standing in the aisle.</li>
-  <li><strong>Post-set leveling and alignment.</strong> Once the machine lands on its new footprint, re-level and realign it to the builder's spec before production resumes — see <a href="machine-leveling-and-alignment.html">machine leveling and alignment</a> for that process in full.</li>
+  <li><strong>Reinstall, leveling and alignment.</strong> Once the machine lands on its new footprint, re-level and realign it to the builder's spec before production resumes — see <a href="machine-leveling-and-alignment.html">machine leveling and alignment</a> for that process in full.</li>
 </ol>
 <p>Everything on that list is covered in more depth below — the checklist is the scope, the rest of this page is why each line is on it.</p>
 
