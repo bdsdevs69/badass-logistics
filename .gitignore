@@ -22,3 +22,16 @@ ads/audit-*/
 # The Google Ads blueprint moved to the private bdsdevs69/badass-ops repo (2026-11-29):
 # GitHub Pages serves every committed file, so keywords, bids and CPA were public.
 ads/
+
+# Private SEO working notes (2026-12-09). GitHub Pages serves every committed
+# file, so these were readable at badasslogistics.com/seo/... They stay on disk
+# in the working checkout for the scheduled SEO runs; NEVER `git add -f` them.
+# Backup copy lives in the private bdsdevs69/badass-ops repo (seo-notes/).
+seo/log.md
+seo/schedule.md
+seo/routine.md
+seo/content-queue.json
+seo/geo-architecture-plan.md
+cluster-plan.json
+credit-relay.gs
+data/wave3-research/
