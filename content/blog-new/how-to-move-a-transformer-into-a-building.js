@@ -3,12 +3,21 @@ module.exports = {
   cat: 'Machinery Moving',
   hero: 'loads/load-flatbed-electrical.jpg',
   date: '2026-09-21',
-  title: 'How to Move a Transformer Into a Building',
-  desc: 'Rigging a transformer into an electrical room: access survey, steel-plate skidding, temporary steel over trenches, pulling the old unit, and handling the oil.',
+  title: 'How to Move a Transformer: Pad-Mount, Substation and Into a Building',
+  desc: 'How to move a transformer safely: pad-mount, substation and indoor units, with the survey, steel-plate skidding and oil handling for moving one into a building.',
   dek: 'The truck stops at the loading dock. Getting the unit from there to the pad in the electrical room is a separate job, with its own steel, its own oil plan, and its own way to go wrong.',
-  tldr: 'Moving a transformer into a building means rigging it from the dock to its pad through doors and floors never built to carry that point load. The unit is stripped down to clear openings and skidded on steel plate spanning weak floor sections or trenches. On a replacement, the old unit is drained and de-energized first, then rigged out on the same route, with the oil its own separate task.',
+  tldr: 'To move a transformer, confirm its weight, transport drawing and route, then match the method to the unit. Pad-mount and substation units are set by crane or gantry onto the pad. An indoor unit is stripped down and skidded on steel plate over weak floors, with the oil handled as a separate task (dry-type units have no oil to drain). Road freight between sites moves through our licensed broker and carrier partners.',
   keywords: 'transformer moving company, indoor transformer rigging, transformer replacement, moving a transformer into an electrical room, transformer skidding, temporary steel transformer move',
   body: `
+<h2>How do you move a transformer safely?</h2>
+<p>Whatever the unit, the same sequence applies. Confirm the weight and dimensions from the nameplate and transport drawing, survey the route and the set point, check what the ground or floor will carry, de-energize and drain under the facility's electrical authority, then lift or skid the unit with the rigging matched to its weight and centre of gravity. The unit stays upright, is tied down by its designed lifting and jacking points only, and is never lifted by bushings, radiators or piping.</p>
+<ul>
+  <li><strong>Pad-mount transformers:</strong> usually lifted by a crane or hydraulic gantry straight from the delivery vehicle onto the concrete pad, with the pad's level, cable entry and clearances checked first. Access for the crane and the swing radius are the constraints.</li>
+  <li><strong>Substation power transformers:</strong> set by crane or gantry onto the foundation, then jacked and skidded the last few feet into alignment. They commonly travel drained and under a dry-air or nitrogen blanket, so the oil work is separate. Related gear is covered in <a href="switchgear-and-substation-equipment-moving.html">switchgear and substation equipment moving</a>.</li>
+  <li><strong>Between sites:</strong> the road leg moves through our licensed broker and carrier partners, with the unit secured and blocked for the trip.</li>
+  <li><strong>Into a building:</strong> the rest of this page, because the last leg from the dock to the pad is where most plans fail.</li>
+</ul>
+
 <p>Shipping a transformer gets it to the site. It does not get it into the electrical room. That last leg — off the trailer, through the building, onto the pad — is a different problem with a different set of failure points, and it is the one that gets underestimated because it looks like the short part of the job.</p>
 
 <p>A truck deck, a loading dock, and open ground outside are built for weight. A second-floor electrical room, a corridor over a cable vault, or a basement switchgear room usually is not. The building was designed around the transformer that is already sitting on the pad, installed once with a crane or a temporary opening that has long since been closed in. Getting a new one in — or the old one out — means rigging through a structure that was finished around the equipment, not for moving it.</p>

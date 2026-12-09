@@ -137,6 +137,7 @@ ${dispatchLines()}
 
 ## Tools
 
+- [Rigging Cost Estimator](${DOMAIN}/rigging-cost-estimator): Free 7-question tool — what you are moving, weight, pieces, access, distance, extra scope and timing — that shows the likely rigging method, complexity and the factors that drive the price of a rigging or machinery move, then sends it to a rigger for a quote. Badass does not publish a price list: every job is priced from its route and scope.
 - [Trailer Selector](${DOMAIN}/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching dispatch desk, or says to ship a machine in sections when none does.
 
 ## Reference guides

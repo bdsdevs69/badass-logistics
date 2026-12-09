@@ -4,7 +4,7 @@ module.exports = {
   hero: 'dispatch-agent.jpg',
   date: '2026-09-17',
   updated: '2026-11-29',
-  title: 'Truck Dispatch Services for Small Fleets (4+ Trucks): What to Expect',
+  title: 'Truck Dispatch for Owner-Operators and Small Fleets: What to Expect',
   desc: 'What a fleet truck dispatch service does, when outsourcing dispatch makes sense for 4 to 20 trucks, what to ask before signing, and the red flags to avoid.',
   dek: 'A dispatch service built for owner-operators and one built for fleets are different animals. Here is what a fleet should expect and ask.',
   tldr: 'A fleet dispatch service finds and books freight, plans reloads across trucks, negotiates rates, and runs the back office — carrier setups, rate confirmations, check calls, detention claims, and billing paperwork. For fleets of roughly 4 to 20 trucks, outsourcing can cost less than building an in-house desk and bring freight sources a small carrier can\'t reach alone. Before signing, ask about forced dispatch, where freight comes from, exactly what back-office work is included, how pricing works, and how to exit the contract.',

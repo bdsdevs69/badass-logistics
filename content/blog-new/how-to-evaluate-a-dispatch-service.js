@@ -5,7 +5,7 @@ module.exports = {
   date: '2026-10-19',
   updated: '2026-11-29',
   title: 'How to Evaluate a Truck Dispatch Service for Your Fleet',
-  desc: 'How to vet a truck dispatch service for a fleet of 4+ trucks — how to spot a real desk, check freight sourcing, and set reporting before you sign.',
+  desc: 'How to vet a truck dispatch service, from one owner-operator truck to a fleet — how to spot a real desk, check freight sourcing, and set reporting before you sign.',
   dek: 'A sales call tells you what a dispatch service wants you to believe. Here is how to find out what the desk actually does once your trucks are on it.',
   tldr: 'Evaluate a truck dispatch service by looking past the pitch to the desk itself: how many dispatchers cover your trucks, who backs them up nights and weekends, where freight comes from beyond load boards, and what reporting you get on rates, deadhead, and detention. A real fleet desk has named coverage and numbers it can show you every week — not just a phone that answers once and goes quiet.',
   keywords: 'how to choose a truck dispatch service, dispatch service questions, evaluating a dispatcher, vetting a truck dispatch service, fleet dispatch due diligence',

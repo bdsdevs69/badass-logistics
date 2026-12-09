@@ -114,6 +114,7 @@ superloads, no escorted moves. Dispatch is never offered by city or state.
 
 ## Tools
 
+- [Rigging Cost Estimator](https://badasslogistics.com/rigging-cost-estimator): Free 7-question tool — what you are moving, weight, pieces, access, distance, extra scope and timing — that shows the likely rigging method, complexity and the factors that drive the price of a rigging or machinery move, then sends it to a rigger for a quote. Badass does not publish a price list: every job is priced from its route and scope.
 - [Trailer Selector](https://badasslogistics.com/trailer-selector): Free interactive tool — enter a load's height, width, length, and weight and it suggests which deck (flatbed, step deck, Conestoga, RGN, double drop) carries it inside standard U.S. legal size, linked to the matching dispatch desk, or says to ship a machine in sections when none does.
 
 ## Reference guides
@@ -129,7 +130,8 @@ offer are the ones listed above.
 
 ### Guides: Rigging
 
-- [Crane Rental vs Rigging Company: When Do You Need Each One?](https://badasslogistics.com/blog/crane-rental-vs-rigging-company): When you need a rigging company vs just a crane rental, what each scope covers, and which companies offer both under one contract.
+- [Rigging Company vs Crane Rental: When Do You Need Which?](https://badasslogistics.com/blog/crane-rental-vs-rigging-company): When you need a rigging company vs just a crane rental, what each scope covers, and which companies offer both under one contract.
+- [Critical Lift Plan Requirements: What the Written Plan Holds](https://badasslogistics.com/blog/critical-lift-plan-requirements): What a critical lift plan must contain: load weight and CG, rigging, crane capacity at radius, ground bearing, exclusion zone, site drawings and sign-off.
 - [Floor Loading for Machinery: Point Loads vs. Distributed](https://badasslogistics.com/blog/floor-loading-for-machinery): How riggers check floor load capacity: point loads vs distributed loads, slab and subgrade, mat and plate spreading, mezzanine limits, and engineer sign-off.
 - [Forklift vs Crane for Loading a Machine: How to Choose](https://badasslogistics.com/blog/forklift-vs-crane-for-machine-loading): A forklift works until load-center derating eats its capacity. Here is how to tell whether your machine is a forklift load-out or a crane pick, and why.
 - [How to Calculate Rigging Capacity: Sling Angle, D/d, WLL](https://badasslogistics.com/blog/how-to-calculate-rigging-capacity): How to calculate rigging capacity: the sling angle tension multiplier, D/d ratio, shackle and hook ratings, and why the weakest part sets the whole limit.
@@ -172,7 +174,7 @@ offer are the ones listed above.
 - [How to Move a Robotic Work Cell](https://badasslogistics.com/blog/how-to-move-a-robotic-work-cell): How to move a robotic work cell: arm vs. controller, mastering loss, fencing and light curtains, end effectors, and the re-teach every move needs.
 - [How to Move a Stamping Press: Rigging a Mechanical Press](https://badasslogistics.com/blog/how-to-move-a-stamping-press): How to move a stamping press: flywheel and crown weight, splitting the die, freeing a pit-mounted press, bolster handling, and foundation bolts on reinstall.
 - [How to Move a Surface Grinder Without Losing Tenths](https://badasslogistics.com/blog/how-to-move-a-surface-grinder): How to move a surface grinder: protecting the ways and spindle, why racking wrecks a grinder faster than a mill, and re-leveling to tenths at the new site.
-- [How to Move a Transformer Into a Building](https://badasslogistics.com/blog/how-to-move-a-transformer-into-a-building): Rigging a transformer into an electrical room: access survey, steel-plate skidding, temporary steel over trenches, pulling the old unit, and handling the oil.
+- [How to Move a Transformer: Pad-Mount, Substation and Into a Building](https://badasslogistics.com/blog/how-to-move-a-transformer-into-a-building): How to move a transformer safely: pad-mount, substation and indoor units, with the survey, steel-plate skidding and oil handling for moving one into a building.
 - [How to Move a UPS or Battery Plant: Hazmat and Rigging](https://badasslogistics.com/blog/how-to-move-a-ups-or-battery-plant): Moving a UPS or battery plant: hazmat classification by chemistry, module-by-module teardown, DC bus disconnection, and load-bank testing after reassembly.
 - [How to Move an Abrasive Waterjet Cutter](https://badasslogistics.com/blog/how-to-move-a-waterjet-cutter): Moving a waterjet cutter: draining and clearing the catch tank of garnet, rigging the intensifier pump separately, plumbing, and re-leveling the table.
 - [How to Move a Wire or Sinker EDM Machine](https://badasslogistics.com/blog/how-to-move-an-edm-machine): How to move an EDM machine: draining dielectric fluid, handling the filtration unit, protecting the wire path, and resetting level on reinstall.
@@ -183,13 +185,16 @@ offer are the ones listed above.
 - [Generator Rigging: How to Move a Standby or Industrial Generator](https://badasslogistics.com/blog/how-to-ship-a-generator): Generator rigging in order: skid lift points, draining fuel and fluids, disconnects, enclosure protection, setting the pad, anchoring, and alignment before startup.
 - [Machine Foundations and Grouting: Anchors, Grout, Cure Time](https://badasslogistics.com/blog/machine-foundations-and-grouting): How machine foundations get built: isolated vs rigid mounting, anchor bolt types, epoxy vs cementitious grout, cure time, and the leveling sequence after that.
 - [Switchgear and Substation Equipment Moving](https://badasslogistics.com/blog/switchgear-and-substation-equipment-moving): Moving switchgear and substation equipment: shipping splits, bus alignment, anchoring tolerance, keeping gear dry, and working safely around energized lineups.
+- [Vibration Isolators vs Grouted Anchors for Machines](https://badasslogistics.com/blog/vibration-isolators-vs-grouted-anchors): Vibration isolators or grouted anchor bolts under a machine: what each does to leveling, vibration and future moves, and which one the builder spec calls for.
 
 ### Guides: Plant Relocation
 
+- [How Long Does a Plant Relocation Take? Phases Explained](https://badasslogistics.com/blog/how-long-does-a-plant-relocation-take): A plant relocation runs in five phases: survey, teardown, transport, reinstall, recommissioning. Here is what stretches each one, food plants included.
 - [How to Choose a Plant Relocation Contractor](https://badasslogistics.com/blog/how-to-choose-a-plant-relocation-contractor): What separates plant relocation contractors: track record, who owns what between OEM, millwright and rigger, and the questions worth asking before you sign.
 - [In-House Team or Relocation Contractor: How to Decide](https://badasslogistics.com/blog/in-house-team-vs-relocation-contractor): What a maintenance team can genuinely move itself, where the line sits, and what it actually costs when a job crosses that line without a contractor.
 - [Plant Relocation Checklist: What a Quote Needs to Cover](https://badasslogistics.com/blog/plant-relocation-checklist): The plant relocation checklist: what a comparable relocation quote must include, what to have ready before you ask for one, and how a process plant move differs from a discrete-manufacturing move.
 - [Single-Source Plant Relocation Explained](https://badasslogistics.com/blog/single-source-plant-relocation-explained): What 
+- [Large Plant Relocation: Crew Count, Lifts and Freight Cadence](https://badasslogistics.com/blog/what-separates-plant-relocation-companies-on-large-moves): On a large multi-line plant move the gap between contractors is throughput: concurrent crews, lift plans per week, millwright capacity and freight cadence.
 
 ### Guides: Project Freight
 
@@ -214,12 +219,14 @@ offer are the ones listed above.
 
 ### Guides: Dispatch
 
+- [Dedicated Lanes vs Spot Freight: What a Fleet Is Trading](https://badasslogistics.com/blog/dedicated-lanes-vs-spot-freight): Dedicated lanes trade spot upside for predictable weekly miles. How a carrier weighs the two, what earns dedicated freight, and how a lane actually gets built.
 - [How Do Truck Dispatchers Get Paid? Pricing Models Explained for Fleets](https://badasslogistics.com/blog/how-do-truck-dispatchers-get-paid): How truck dispatch services get paid — percentage of gross, flat per-truck fees, and hybrid models — plus what the fee should include and red flags.
-- [How to Evaluate a Truck Dispatch Service for Your Fleet](https://badasslogistics.com/blog/how-to-evaluate-a-dispatch-service): How to vet a truck dispatch service for a fleet of 4+ trucks — how to spot a real desk, check freight sourcing, and set reporting before you sign.
+- [How to Evaluate a Truck Dispatch Service for Your Fleet](https://badasslogistics.com/blog/how-to-evaluate-a-dispatch-service): How to vet a truck dispatch service, from one owner-operator truck to a fleet — how to spot a real desk, check freight sourcing, and set reporting before you sign.
 - [Conestoga Trailer Loading and Securement: A Fleet Guide](https://badasslogistics.com/blog/how-to-load-and-secure-a-conestoga-trailer): How a Conestoga curtain system works, the loading sequence, and how securement inside it differs from an open flatbed — written for fleets that run them.
 - [How to Tarp a Flatbed Load: Sequence, Tarps, Claims](https://badasslogistics.com/blog/how-to-tarp-a-flatbed-load): How a flatbed load actually gets tarped — steel, lumber, and hay tarps, corner protection, strap pattern, and how tarping sits on top of securement underneath.
-- [Step Deck vs Drop Deck Trailers: Same Trailer, Explained](https://badasslogistics.com/blog/step-deck-vs-drop-deck-trailers): Step deck and drop deck are the same trailer under two regional names. Deck heights, legal load heights, ground clearance, and when to run a lowboy instead.
-- [Truck Dispatch Services for Small Fleets (4+ Trucks): What to Expect](https://badasslogistics.com/blog/truck-dispatch-for-small-fleets): What a fleet truck dispatch service does, when outsourcing dispatch makes sense for 4 to 20 trucks, what to ask before signing, and the red flags to avoid.
+- [Scaling a Trucking Fleet From 1 Truck to 10 and Beyond](https://badasslogistics.com/blog/scaling-a-fleet-past-ten-trucks): Where dispatch, compliance and cash flow break as a trucking fleet grows from one truck to ten, and what has to change at each step before it does.
+- [What Is a Step Deck (Drop Deck) Trailer? Same Trailer, Two Names](https://badasslogistics.com/blog/step-deck-vs-drop-deck-trailers): Step deck and drop deck are the same trailer under two regional names. Deck heights, legal load heights, ground clearance, and when to run a lowboy instead.
+- [Truck Dispatch for Owner-Operators and Small Fleets: What to Expect](https://badasslogistics.com/blog/truck-dispatch-for-small-fleets): What a fleet truck dispatch service does, when outsourcing dispatch makes sense for 4 to 20 trucks, what to ask before signing, and the red flags to avoid.
 - [Truck Dispatcher vs Freight Broker: What's the Difference?](https://badasslogistics.com/blog/truck-dispatcher-vs-freight-broker): Dispatchers and brokers are not the same thing. Who each one works for, what they legally can and cannot do, and which one a trucking company actually needs.
 
 ### Guides: Medical Rigging
