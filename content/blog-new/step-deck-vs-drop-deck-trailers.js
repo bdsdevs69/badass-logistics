@@ -3,12 +3,12 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'loads/load-lowboy-warehouse.jpg',
   date: '2026-09-21',
-  updated: '2026-09-27',
+  updated: '2026-12-09',
   title: 'What Is a Step Deck (Drop Deck) Trailer? Same Trailer, Two Names',
   desc: 'Step deck and drop deck are the same trailer under two regional names. Deck heights, legal load heights, ground clearance, and when to run a lowboy instead.',
   dek: 'Two names, one trailer — and a set of deck-height numbers that decide how tall a load can run and still stay inside standard legal height limits.',
   tldr: 'A step deck, also called a drop deck or "stepdeck," is a flatbed with a short raised deck over the gooseneck and a longer lower deck behind it. Same trailer, different names. The lower deck sits about 34–42 inches high against roughly 5 feet on a flat top, so a load can run about 1.5 to 2 feet taller under a 13′06" height limit.',
-  keywords: 'step deck vs drop deck, drop deck vs step deck, what is a step deck trailer, what is a drop deck trailer, what is a step deck truck, what is a stepdeck, step deck trailer dimensions, ground clearance of a step deck trailer, how tall is a step deck trailer, step deck vs lowboy, what is a double drop trailer, what is a drop trailer, drop deck vs flat top trailer',
+  keywords: 'step deck vs drop deck, drop deck vs step deck, what is a step deck trailer, what is a drop deck trailer, what is a step deck truck, what is a stepdeck, step deck trailer dimensions, ground clearance of a step deck trailer, how tall is a step deck trailer, step deck vs lowboy, what is a double drop trailer, what is a drop trailer, drop deck vs flat top trailer, step deck vs flatbed',
   body: `
 <div class="keyfacts">
   <h3>Short answer</h3>
@@ -28,7 +28,7 @@ module.exports = {
 <p>None, for nearly every practical purpose. Step deck and drop deck describe the same trailer — a two-tier flatbed with a raised front deck and a dropped rear deck. Which name a desk or a load board uses comes down to habit and region more than anything on the spec sheet. A fleet running one is running the other. If a shipper's spec sheet says "drop deck required" and the truck on the yard is tagged step deck, that's not a mismatch to sort out — it's the same trailer.</p>
 <p>Where people do draw a line, it's a design detail, not a different trailer class: some builders use "step deck" for a design with a shorter, steeper drop right behind the neck, and "drop deck" for one where the deck lowers more gradually. That distinction shows up in a spec sheet, never in how a dispatcher should route freight. Book by deck height and deck length, not by which of the two names is on the load.</p>
 
-<h2>Drop deck vs flat top (flatbed) — what is the difference?</h2>
+<h2>Step deck vs flatbed (drop deck vs flat top): what is the difference?</h2>
 <p>A flat top is a standard flatbed: one level deck, about 5 feet off the ground, with no step. A drop deck has two levels and a lower rear deck at roughly 34–42 inches. In practice:</p>
 <ul>
   <li><strong>Cargo height:</strong> on the common 13′06" height limit, a flat top leaves about 8′06" for cargo and a drop deck about 10 feet.</li>

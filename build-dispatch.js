@@ -4,8 +4,11 @@
 
    Builds /services/truck-dispatch/<equipment> for each entry in
    EQUIPMENT, /services/truck-dispatch/<fleet-model> for each entry in
-   FLEET (4-10, 10-25, 25+ trucks, after-hours), plus the hub at /services/truck-dispatch/equipment, then
-   fills the DISPATCH_EQUIP sentinel on the truck-dispatch pillar.
+   FLEET (owner-operators 1-3, 4-10, 10-25, 25+ trucks, after-hours),
+   /services/truck-dispatch/<decision> for each entry in DECIDE (service vs
+   in-house, cost factors, dispatcher vs brokers, factoring), plus the hub at
+   /services/truck-dispatch/equipment, then fills the DISPATCH_EQUIP sentinel
+   on the truck-dispatch pillar.
 
    WHY EQUIPMENT AND NEVER GEO:
    /services/dispatching is a redirect stub sitting at position 5.7 — the
@@ -635,6 +638,66 @@ const ORDER = ['dry-van', 'reefer', 'flatbed', 'step-deck', 'conestoga', 'power-
 // /blog/truck-dispatch-for-small-fleets (a buyer's guide) and links to it
 // rather than re-answering "what should I ask".
 const FLEET = {
+  // 2026-12-09: the 1–3 truck cut. Sam opened dispatch to owner-operators
+  // on 2026-11-29 and the fleet-size set started at four, so the single-truck
+  // buyer had no page of their own. This is that page, not a minimum.
+  'owner-operators': {
+    name: 'Truck Dispatch for Owner-Operators (1–3 Trucks)',
+    short: 'Owner-Operators',
+    faqH2: 'Owner-operator dispatch',
+    blurb: 'One truck you drive yourself, or two or three — a dispatcher who knows the truck, books toward home, and runs the paperwork while you drive.',
+    title: 'Truck Dispatch for Owner-Operators (1–3 Trucks) | Badass Logistics',
+    description: 'Truck dispatch for owner-operators running 1 to 3 trucks: loads booked toward reload markets and home time, rate cons checked, paperwork and invoicing handled. MC active 90+ days.',
+    tag: 'owner-operator dispatch — 1 to 3 trucks',
+    hero: '/assets/img/dispatch-truck.jpg',
+    annots: ['1–3 TRUCKS', 'YOU DRIVE, WE BOOK', 'HOME FRIDAY ✓', 'YOU APPROVE LOADS'],
+    h1: 'Truck Dispatch for <span class="y">Owner-Operators</span> (1–3 Trucks)',
+    lead: 'When you run one truck, you are the driver, the dispatcher, the billing department and the person arguing about detention — usually all on the same day. Our desk takes the dispatching and the paperwork off your hands: loads found and negotiated, reloads lined up before you empty, home time planned into the week, and every load sent to you for a yes or no before it is booked.',
+    quick: 'Truck dispatch for owner-operators is load sourcing, rate negotiation and back-office work for a carrier running one to three trucks under its own authority. Badass Logistics dispatches owner-operators whose MC authority has been active 90+ days, on semis (dry van, reefer, flatbed, step deck, Conestoga, power only), hotshots and 26ft box trucks. You keep your authority and insurance and approve every load; the desk finds the freight, checks the rate confirmation and runs the paperwork.',
+    whatH2: 'What a dispatcher actually does for a single truck',
+    what: [
+      'On one truck, every empty mile and every lost hour comes straight out of the owner\'s pocket — there is no second truck to make up for a bad week. So the job is not just finding a load that pays. It is finding the load that leaves the truck somewhere with freight going out, at a time the driver still has hours to run it, on a lane the owner has said yes to. Then doing it again before that load delivers.',
+      'Around that sits the work an owner-operator usually does at night: broker setups, reading rate confirmations, check calls, chasing detention and lumper receipts, building invoice packets and sending them to the factoring company or the broker. That is the part of the job the desk takes over completely, so the hours you are not driving are actually yours. If you are still weighing whether to hire anyone at all, our guide to <a href="/blog/how-to-evaluate-a-dispatch-service">evaluating a dispatch service</a> covers what to ask first.',
+    ],
+    freightTag: 'what the truck gets',
+    freightH2: 'What an owner-operator gets on the desk',
+    freight: [
+      ['your dispatcher', 'A dispatcher who knows your truck', 'Equipment, weight ratings, lanes you run, lanes you refuse and the days you need to be home — on file, not re-explained every call.'],
+      ['reloads', 'The next load before this one delivers', 'Reloads planned out of the market where the truck empties, so the week is a route rather than a string of one-off loads.'],
+      ['rate cons', 'Rate confirmations read before you sign', 'Detention terms, TONU, lumper handling, appointment times and accessorials checked on every rate con, with anything unusual flagged.'],
+      ['paperwork', 'Setups, billing and factoring packets', 'Carrier packets kept current, BOLs and PODs collected, invoice packets built and sent so you get paid without a weekend of paperwork.'],
+    ],
+    deskH2: 'How the desk works with an owner-operator',
+    desk: [
+      { h: 'You get the load, then you decide', p: 'Every load comes to you with pickup and delivery details, the rate, the miles including deadhead, and anything about the freight worth knowing. You say yes or no. No forced dispatch, and no load booked on a lane you have told us you will not run.' },
+      { h: 'We work around the fact that you are driving', p: 'A dispatcher who expects an owner-operator to answer the phone at seventy miles an hour does not understand the job. The desk sends details in writing, keeps calls for when you are stopped, and handles the broker, the shipper and the receiver so you only hear about what needs your decision.' },
+      { h: 'Home time goes into the plan first', p: 'The day you need to be home is booked into the week before any freight is, and loads are chosen to land you near home on that day — not squeezed in after a load that took you the wrong way.' },
+      { h: 'Hours of service planned, not hoped for', p: 'A load that cannot legally be delivered on time with the hours you have left is not a good load, whatever it pays. Pickup and delivery windows get checked against your available hours before the load is offered to you.' },
+      { h: 'Two or three trucks, one plan', p: 'Once you add a second or third truck, the desk plans them together — trading reloads between trucks where it helps, and keeping each driver\'s home time and lanes straight. When you grow past three, see <a href="/services/truck-dispatch/fleets-4-to-10-trucks">dispatch for 4–10 truck fleets</a>.' },
+    ],
+    rateTag: 'requirements',
+    rateH2: 'What you need to get started',
+    rateIntro: 'There is no truck-count minimum. These are the things the desk does need — and pricing is set on the onboarding call once we know your truck, with no setup or upfront fee:',
+    rates: [
+      'Your own MC authority, active for at least 90 days — many brokers and shippers will not set up a newer carrier',
+      'Active insurance, your authority letter and a W-9 the desk can keep on file for setups',
+      'A semi (dry van, reefer, flatbed, step deck, Conestoga or power only), a hotshot, or a 26ft box truck',
+      'Your truck and trailer ratings, so the desk books inside your real payload — CDL or non-CDL',
+      'The lanes you will run, the ones you will not, and the days you need to be home',
+    ],
+    faq: [
+      ['Do you dispatch a single owner-operator truck?', 'Yes. One truck you drive yourself is exactly who this page is for, and two or three trucks too. The requirement is your own MC authority, active for 90+ days. <a href="/quote-dispatch">Apply for dispatch →</a>'],
+      ['Do you dispatch cargo vans or sprinter vans?', 'No. The desk dispatches semis, hotshots and 26ft box trucks. Cargo vans and sprinter vans are not equipment we dispatch.'],
+      ['My authority is newer than 90 days. Can I still apply?', 'Tell us the date your authority was granted and we will tell you when the timing works. We start at 90 days because many brokers and shippers will not set up a carrier with less history, and we would rather say that on the first call than spend your first months chasing declined setups.'],
+      ['I am leased onto another carrier. Can you dispatch me?', 'The desk dispatches carriers running under their own authority. If you are leased on, your loads are booked under that carrier\'s authority and its dispatch arrangements — talk to us once you have your own MC.'],
+      ['Do I have to take every load you find?', 'No. You approve every load before it is booked, and you can turn any load down. The desk will tell you why it thinks a load is a good fit, but the decision is yours.'],
+      ['Can you work with my factoring company?', 'Yes. The desk builds the invoice packet — rate con, BOL, POD, lumper receipts — and sends it to whichever factoring company you use, or straight to the broker if you do not factor. See <a href="/services/truck-dispatch/dispatch-and-factoring">truck dispatch and freight factoring</a>.'],
+    ],
+    siblings: ['fleets-4-to-10-trucks', 'hotshot', 'box-truck'],
+    guides: [['truck-dispatch-for-small-fleets', 'Truck Dispatch for Owner-Operators and Small Fleets'], ['how-to-evaluate-a-dispatch-service', 'How to Evaluate a Truck Dispatch Service'], ['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?']],
+    cta: 'Running one to three trucks?',
+  },
+
   'fleets-4-to-10-trucks': {
     name: 'Dispatch for 4–10 Truck Fleets',
     short: '4–10 Trucks',
@@ -675,13 +738,13 @@ const FLEET = {
       'Where the fleet is headed: holding at this size, or building toward the next',
     ],
     faq: [
-      ['Do you only dispatch fleets of four or more?', 'No. We dispatch owner-operators from one truck up as well as fleets. This page covers how the desk works once you are running four to ten trucks — the size where reloads start being planned across trucks and the owner usually needs to get off the board. <a href="/quote-dispatch">Apply for dispatch →</a>'],
+      ['Do you only dispatch fleets of four or more?', 'No. We dispatch <a href="/services/truck-dispatch/owner-operators">owner-operators from one truck up</a> as well as fleets. This page covers how the desk works once you are running four to ten trucks — the size where reloads start being planned across trucks and the owner usually needs to get off the board. <a href="/quote-dispatch">Apply for dispatch →</a>'],
       ['Will I get the same dispatcher every day?', 'At this size, yes. One dispatcher runs the fleet so that drivers, equipment and home-time commitments are known, with desk cover when that dispatcher is off.'],
       ['Do I still approve every load?', 'Always. Each load is sent to you before it is booked. You keep your authority, your insurance and your drivers.'],
       ['Can you handle billing and factoring paperwork?', 'Yes. BOLs and PODs are collected, invoice packets are built, and submissions go to your factoring company or directly to the broker, depending on how you run cash.'],
       ['What if we are growing past ten trucks?', 'Tell us on the onboarding call. The desk scales with the fleet, and the way it plans changes as the fleet grows — see <a href="/services/truck-dispatch/fleets-10-to-25-trucks">dispatch for 10–25 truck fleets</a>.'],
     ],
-    siblings: ['fleets-10-to-25-trucks', 'after-hours-dispatch'],
+    siblings: ['owner-operators', 'fleets-10-to-25-trucks', 'after-hours-dispatch'],
     guides: [['truck-dispatch-for-small-fleets', 'Truck Dispatch for Small Fleets'], ['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?']],
     cta: 'Running four to ten trucks?',
   },
@@ -832,14 +895,265 @@ const FLEET = {
       ['Can the after-hours desk book loads?', 'Within the rules you set — rate floors, lanes, customers. Anything outside them waits for your approval.'],
       ['Do you handle breakdowns?', 'We coordinate them: call your roadside and maintenance contacts, update the broker and receiver, and re-plan the load. Repairs and vendor choice stay with you.'],
       ['How does my day team know what happened overnight?', 'A written handoff every morning covering each call, decision and open issue.'],
-      ['Is after-hours coverage for owner-operators?', 'Owner-operators are covered by the full <a href="/services/truck-dispatch">24/7 dispatch desk</a>, which runs the truck around the clock. This after-hours desk is built for carriers that already run their own daytime dispatch. Either way, your MC authority needs to have been active for 90+ days.'],
+      ['Is after-hours coverage for owner-operators?', 'Owner-operators are covered by the full 24/7 dispatch desk, which runs the truck around the clock — see <a href="/services/truck-dispatch/owner-operators">dispatch for owner-operators</a>. This after-hours desk is built for carriers that already run their own daytime dispatch. Either way, your MC authority needs to have been active for 90+ days.'],
     ],
     siblings: ['fleets-4-to-10-trucks', 'fleets-10-to-25-trucks', 'fleets-25-plus-trucks'],
     guides: [['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?'], ['truck-dispatcher-vs-freight-broker', 'Truck Dispatcher vs Freight Broker']],
     cta: 'Need nights and weekends covered?',
   },
 };
-const FLEET_ORDER = ['fleets-4-to-10-trucks', 'fleets-10-to-25-trucks', 'fleets-25-plus-trucks', 'after-hours-dispatch'];
+const FLEET_ORDER = ['owner-operators', 'fleets-4-to-10-trucks', 'fleets-10-to-25-trucks', 'fleets-25-plus-trucks', 'after-hours-dispatch'];
+
+// ---------- DECISION PAGES (2026-12-09) ----------
+// The questions a carrier asks BEFORE signing with any dispatch service.
+// Same template again; the `desk` block is the part written to each
+// decision. Never geo, never a city page.
+// HARD RULES for this block, stricter than the rest of the file: no
+// price, fee, percentage, dollar figure or fee range anywhere — not even
+// "industry typical". The cost page lists FACTORS only. The factoring page
+// names no factoring company and recommends none. The broker page states
+// how each side is paid in general terms only.
+const DECIDE = {
+  'dispatcher-vs-in-house': {
+    name: 'Dispatch Service vs an In-House Dispatcher',
+    short: 'Service vs In-House',
+    linkText: 'dispatch service vs an in-house dispatcher',
+    faqH2: 'Dispatch service vs in-house',
+    blurb: 'When an outside desk makes sense and when a hire does — by fleet size, coverage hours, freight sources and how much control you want.',
+    title: 'Dispatch Service vs an In-House Dispatcher | Badass Logistics',
+    description: 'Dispatch service or in-house dispatcher? How the choice changes by fleet size, coverage hours, freight sources and control — and when a mix of both works.',
+    tag: 'dispatch decisions — service or hire',
+    hero: '/assets/img/dispatch-agent.jpg',
+    annots: ['HIRE OR OUTSOURCE?', 'NIGHTS & WEEKENDS', 'WHO OWNS THE PLAN', 'YOU APPROVE LOADS'],
+    h1: 'Dispatch Service vs an <span class="y">In-House Dispatcher</span>',
+    lead: 'Every trucking company that stops dispatching its own trucks faces the same fork: hire a dispatcher onto the payroll, or hand the work to an outside desk. Neither answer is right for everyone. It turns on how many trucks you run, which hours need covering, where your freight comes from, and how much of the day-to-day you want to control yourself.',
+    quick: 'An in-house dispatcher is an employee who books freight only for your trucks, under your direct management. A dispatch service is an outside desk that books freight for your trucks under your authority, alongside other carriers. A service usually fits owner-operators and small fleets, and anyone who needs nights and weekends covered without hiring for them; an in-house dispatcher fits a larger fleet with steady freight and someone to manage the role. Many fleets past ten trucks run both.',
+    whatH2: 'What you are actually choosing between',
+    what: [
+      'Both options do the same core work: find and negotiate freight, plan reloads, handle broker setups and rate confirmations, run check calls, and keep the paperwork moving. The difference is who employs the person doing it, how many trucks share their attention, and who covers the hours they are not working.',
+      'An in-house dispatcher works only on your trucks, sits inside your company and follows your instructions directly. You recruit, train, manage and pay them, and when they are sick, on holiday or asleep, the desk is empty unless you hire again. A dispatch service brings a desk that is already staffed and already set up with brokers and shippers, and it covers hours a single employee cannot — but your trucks are one of the carriers on that desk, and you manage the relationship rather than the person.',
+    ],
+    freightTag: 'the four questions',
+    freightH2: 'The four things that decide it',
+    freight: [
+      ['fleet size', 'How many trucks you run', 'At one to three trucks a full-time hire rarely has enough work; past twenty-five, most fleets already have an operations team.'],
+      ['coverage', 'Which hours need a person', 'Trucks run nights, weekends and holidays. One employee covers one shift; a desk can cover all of them.'],
+      ['freight sources', 'Where the loads come from', 'A new hire starts with your contacts and the boards; an established desk brings broker setups and freight sources with it.'],
+      ['control', 'How close you want to the plan', 'An employee takes direction minute to minute; a service works to the approval rules you set, and you approve every load.'],
+    ],
+    deskTag: 'by fleet size',
+    deskH2: 'How the answer changes with fleet size',
+    desk: [
+      { h: 'One to three trucks: a service, or the owner', p: 'At this size there is rarely a full day of dispatching to give an employee, so the real choice is between the owner doing it at night and an outside desk doing it all day. A service is built for exactly this — see <a href="/services/truck-dispatch/owner-operators">dispatch for owner-operators</a>.' },
+      { h: 'Four to ten trucks: where the owner runs out of hours', p: 'This is the size where the owner-as-dispatcher model breaks and a hire starts to look tempting. A single in-house dispatcher can work here, but leaves nights and holidays uncovered; a service covers the whole week without adding payroll. See <a href="/services/truck-dispatch/fleets-4-to-10-trucks">dispatch for 4–10 truck fleets</a>.' },
+      { h: 'Ten to twenty-five trucks: often both', p: 'Fleets here commonly keep one dispatcher they trust and hand the desk a group of trucks, the back office, or the after-hours shift so their own person can plan full-time. See <a href="/services/truck-dispatch/fleets-10-to-25-trucks">dispatch for 10–25 truck fleets</a>.' },
+      { h: 'Twenty-five trucks and up: in-house first, desk for the gaps', p: 'A larger fleet usually needs its own operations team. An outside desk earns its place on the parts that are hard to staff — a new terminal, a new equipment type, overflow after growth, or <a href="/services/truck-dispatch/after-hours-dispatch">nights and weekends</a>. See <a href="/services/truck-dispatch/fleets-25-plus-trucks">dispatch for 25+ truck fleets</a>.' },
+    ],
+    rateTag: 'side by side',
+    rateH2: 'In-house dispatcher vs dispatch service, point by point',
+    rateIntro: 'No option wins on every line. These are the trade-offs worth putting on paper before you decide:',
+    rates: [
+      '<strong>Attention:</strong> an employee works only your trucks; a service splits a desk across carriers and has to earn your trucks\' share of it',
+      '<strong>Coverage:</strong> one employee covers one shift and takes holidays; a staffed desk covers nights, weekends and holidays',
+      '<strong>Ramp-up:</strong> a new hire has to be recruited, trained and set up with brokers; a service starts with setups and freight sources already in place',
+      '<strong>Management:</strong> an employee needs managing, reviewing and replacing when they leave; a service is managed through approval rules and regular reviews',
+      '<strong>Knowledge:</strong> an in-house dispatcher builds knowledge that stays in your company; with a service, ask how lanes, contacts and notes are handed back if you ever leave',
+      '<strong>Cost shape:</strong> a salary is fixed whether trucks run or not; a service is usually tied to the loads it books — compare the two on the onboarding call, not on a rate sheet',
+    ],
+    faq: [
+      ['Is a dispatch service cheaper than hiring a dispatcher?', 'It depends on fleet size, the hours you need covered and how much of the back office you hand over. A salary is a fixed cost; a service is usually tied to the loads it books. Compare the total cost of each against the coverage you actually get — our page on <a href="/services/truck-dispatch/what-drives-dispatch-cost">what drives the cost of truck dispatch</a> lists the factors.'],
+      ['Can a dispatch service work alongside my in-house dispatcher?', 'Yes. The desk can take a group of trucks, the back office, or the after-hours shift while your dispatcher keeps the rest. The split is agreed on the onboarding call.'],
+      ['Will I lose control of my trucks with an outside service?', 'Not with ours. You keep your authority, insurance and drivers, and you approve every load before it is booked. You also set the lanes, customers and rules the desk works to.'],
+      ['What should I ask before choosing either option?', 'Who covers nights and weekends, where the freight comes from beyond the load boards, how loads are approved, how detention and claims are handled, and what happens to lanes and contacts if the arrangement ends. Our guide to <a href="/blog/how-to-evaluate-a-dispatch-service">evaluating a dispatch service</a> goes deeper.'],
+      ['Do you dispatch owner-operators as well as fleets?', 'Yes — owner-operators from one truck up and fleets of any size, as long as the MC authority has been active for 90+ days. <a href="/quote-dispatch">Apply for dispatch →</a>'],
+    ],
+    siblings: ['what-drives-dispatch-cost', 'dispatch-vs-freight-broker', 'owner-operators'],
+    guides: [['truck-dispatch-for-small-fleets', 'Truck Dispatch for Owner-Operators and Small Fleets'], ['how-to-evaluate-a-dispatch-service', 'How to Evaluate a Truck Dispatch Service']],
+    cta: 'Weighing a hire against a desk?',
+  },
+
+  'what-drives-dispatch-cost': {
+    name: 'What Drives the Cost of Truck Dispatch',
+    short: 'What Drives Cost',
+    linkText: 'what drives the cost of dispatch',
+    faqH2: 'Dispatch cost',
+    blurb: 'The factors behind any dispatch quote — equipment, lanes, services included, paperwork, coverage hours and contract terms.',
+    title: 'What Drives the Cost of Truck Dispatch | Badass Logistics',
+    description: 'What drives the cost of truck dispatch: equipment, lanes, which services are included, paperwork, coverage hours and contract terms — the factors to compare quotes on.',
+    tag: 'dispatch decisions — the cost factors',
+    hero: '/assets/img/dispatch-hero.jpg',
+    annots: ['NO RATE SHEET', 'WHAT IS INCLUDED?', 'READ THE TERMS', 'NO SETUP FEE'],
+    h1: 'What Drives the Cost of <span class="y">Truck Dispatch</span>',
+    lead: 'Two dispatch quotes can look alike and buy completely different amounts of work. One covers load booking and nothing else; another includes setups, billing, factoring submissions, detention claims and a desk that answers at 2am. This page does not quote a number. It sets out the factors that move the cost of dispatch, so you can compare any two offers on what they actually include.',
+    quick: 'The cost of truck dispatch is driven by the equipment you run, the lanes and freight it chases, which services are included beyond booking loads, how much paperwork the desk takes on, the hours it covers, and the contract terms around the fee. Badass Logistics sets pricing on the onboarding call once it knows your trucks and how much of the back office you want handled; there is no setup or upfront fee, and you approve every load.',
+    whatH2: 'Why a dispatch quote means nothing on its own',
+    what: [
+      'Dispatch is not one product. At the thin end it is someone finding loads on a board and sending you the rate confirmation. At the full end it is a desk that plans lanes, negotiates every load, keeps your carrier packet current, chases detention and TONU with timestamps, builds invoice packets, submits to your factoring company and covers the truck around the clock. Both get called dispatch, and both get quoted as if they were the same thing.',
+      'So the useful question is never "what does dispatch cost?" in the abstract. It is "what work am I buying, on what equipment and lanes, during which hours, and on what terms?" The factors below are the ones that change the answer. Our guide on <a href="/blog/how-do-truck-dispatchers-get-paid">how truck dispatchers get paid</a> explains the common ways dispatch fees are structured.',
+    ],
+    freightTag: 'the factors',
+    freightH2: 'The six factors behind any dispatch price',
+    freight: [
+      ['equipment', 'What you run', 'A flatbed load with tarping and securement, a reefer load with a set point, and a box truck route with liftgate stops each take different work to book well.'],
+      ['lanes', 'Where you run', 'Regional work with steady reloads takes less sourcing than long-haul into thin markets, where the desk has to plan the way back out.'],
+      ['scope', 'What is included', 'Load booking only, or setups, check calls, detention claims, billing and factoring submissions as well.'],
+      ['terms', 'How the fee is set', 'How it is calculated, when it is charged, what length of commitment comes with it, and how either side ends it.'],
+    ],
+    deskTag: 'factor by factor',
+    deskH2: 'How each factor moves the work, and the cost',
+    desk: [
+      { h: 'Equipment', p: 'Some equipment simply takes more dispatcher time per load. Open-deck freight needs tarp pay and securement worked out before it is booked; reefer needs set point and run mode confirmed in writing; hotshot and box truck work is booked against a tight payload ceiling. More planning per load is more work for the desk. See <a href="/services/truck-dispatch/equipment">dispatch by equipment type</a> for what each one involves.' },
+      { h: 'Lanes and freight sources', p: 'A truck that runs a dense regional loop needs far less sourcing than one running long-haul into markets with little outbound freight. Freight from repeat shippers and dedicated lanes is less work to keep moving than a fresh load off the board every day. Ask any service where its freight actually comes from.' },
+      { h: 'Services included', p: 'This is the biggest swing between quotes. Find out whether broker and shipper setups, rate confirmation review, check calls, detention and TONU claims, invoicing and factoring submissions are included, charged separately, or not done at all. A cheaper-looking quote that leaves the back office with you is not cheaper if you end up doing that work at night.' },
+      { h: 'Paperwork load', p: 'Every load generates paperwork: the carrier packet, the rate confirmation, the BOL, the POD, lumper receipts, the invoice. A desk that collects and files all of it, and chases what is missing, is doing measurably more than one that sends you a rate con and leaves the rest to you.' },
+      { h: 'Coverage hours', p: 'Business-hours dispatch and a desk that answers nights, weekends and holidays are different services. Breakdowns, refused loads and early reloads happen outside office hours, and someone has to be there for them. Ask exactly which hours are covered — and by a person, not a voicemail.' },
+      { h: 'Contract terms', p: 'Read how the fee is calculated and on what, whether it applies to loads you find yourself, whether there is a setup or upfront charge, how long the agreement runs and how either side ends it. Terms decide the real cost as much as the headline does. Badass charges no setup or upfront fee.' },
+    ],
+    rateTag: 'before you compare quotes',
+    rateH2: 'Questions to put to any dispatch service',
+    rateIntro: 'Ask every service the same questions and compare the answers line by line — not the headline figure:',
+    rates: [
+      'Which tasks are included, and which are extra or not done at all?',
+      'How is the fee calculated, on what, and when is it charged?',
+      'Does the fee apply to loads I find myself or book with my own customers?',
+      'Is there any setup, onboarding or upfront charge?',
+      'Which hours does a person answer — nights, weekends, holidays?',
+      'How long does the agreement run, and how does either side end it?',
+    ],
+    faq: [
+      ['How much does truck dispatch cost?', 'It depends on the factors on this page — equipment, lanes, the services included, the paperwork, the hours covered and the contract terms. We do not publish a rate sheet; pricing is set on the onboarding call once we know your trucks and how much of the back office you want handled.'],
+      ['Do you charge a setup or upfront fee?', 'No. There is no setup fee and nothing to pay up front.'],
+      ['Why will you not publish a price?', 'Because a published number would describe a service you may not be buying. A single hotshot running regional freight with its own billing and a reefer fleet that wants the full back office and a 24/7 desk are different amounts of work, and an honest price has to reflect which one you are.'],
+      ['Is the cheapest dispatch service the better deal?', 'Only if it does the same work. Compare what each quote includes — setups, claims, billing, factoring submissions, coverage hours — and the contract terms around it. A low headline that leaves the back office with you is not the cheaper option.'],
+      ['How do dispatchers usually get paid?', 'Usually by the carrier, through a fee agreed in the dispatch contract. The common structures are covered in our guide on <a href="/blog/how-do-truck-dispatchers-get-paid">how truck dispatchers get paid</a>. A dispatcher works for the carrier; see <a href="/services/truck-dispatch/dispatch-vs-freight-broker">using a dispatcher or booking with brokers yourself</a> for how that differs from a broker.'],
+    ],
+    siblings: ['dispatcher-vs-in-house', 'dispatch-and-factoring', 'owner-operators'],
+    guides: [['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?'], ['how-to-evaluate-a-dispatch-service', 'How to Evaluate a Truck Dispatch Service']],
+    cta: 'Want a quote built on your trucks?',
+  },
+
+  'dispatch-vs-freight-broker': {
+    // Framed as the CARRIER'S buying decision ("use a dispatcher, or book
+    // loads with brokers yourself?"), NOT the general "what is the
+    // difference" explainer — /blog/truck-dispatcher-vs-freight-broker owns
+    // that query and this page links to it instead of competing for it.
+    name: 'Use a Dispatcher, or Book With Brokers Yourself?',
+    short: 'Dispatcher or Brokers?',
+    linkText: 'a dispatcher, or booking with brokers yourself',
+    faqH2: 'Dispatcher or brokers',
+    blurb: 'For a carrier: when booking direct with brokers works, when a dispatcher on your side pays off, and the authority line to check.',
+    title: 'Dispatcher or Book With Brokers Yourself? A Carrier\'s Decision | Badass Logistics',
+    description: 'Should your trucks use a dispatcher or book loads with freight brokers yourself? Who works for whom, how each is paid in general terms, authority, and who holds the shipper.',
+    tag: 'dispatch decisions — dispatcher or book direct',
+    hero: '/assets/img/brokerage-hero.jpg',
+    annots: ['WORKS FOR THE CARRIER', 'BROKER AUTHORITY?', 'WHO SIGNS THE RATE CON', 'YOU APPROVE LOADS'],
+    h1: 'Use a Dispatcher, or <span class="y">Book With Brokers Yourself?</span>',
+    lead: 'Most carriers haul plenty of brokered freight, so the real decision is not dispatcher or broker — it is whether you deal with brokers yourself, or put a dispatcher on your side of every one of those calls. This page is for the carrier making that call: who each party works for, how each is paid, what authority sits where, and when doing it yourself is the better answer.',
+    quick: 'A freight broker contracts with the shipper and separately with the carrier, holds its own broker authority, and earns the difference between the two rates — so on any load it is negotiating against the carrier. A truck dispatcher works for the carrier, is paid by the carrier under a dispatch agreement, and books freight under the carrier\'s own authority. A carrier can book with brokers directly or have a dispatcher do it; the dispatcher makes sense once the time spent sourcing, negotiating and papering loads costs more than the dispatch fee.',
+    whatH2: 'The decision a carrier is actually making',
+    what: [
+      'Brokers are a major source of freight for almost every carrier, and they are not going anywhere. A broker\'s customer is the shipper: it signs one contract with the shipper and another with your company, and keeps the gap between the two. When a broker offers you a load, it is on the other side of the negotiation. That is fine — it is how the market works — but it means somebody on your side has to negotiate back.',
+      'Booking direct, that somebody is you: finding the load, negotiating the rate, getting set up with the broker, reading the rate confirmation and chasing detention, usually after a day of driving or running the company. With a dispatcher, it is a person who works for your carrier and is paid by your carrier. If you want the general explainer on what each party is, our field guide on <a href="/blog/truck-dispatcher-vs-freight-broker">truck dispatcher vs freight broker</a> covers it; this page is about which way to run your own trucks.',
+    ],
+    freightTag: 'four points to settle',
+    freightH2: 'Four things to know before you decide',
+    freight: [
+      ['works for', 'Who is on your side', 'A dispatcher works for your carrier. A broker\'s customer is the shipper; it contracts with you separately.'],
+      ['paid by', 'Who pays whom', 'You pay a dispatcher under a dispatch agreement. A broker pays you, and earns the gap between the shipper\'s rate and yours.'],
+      ['authority', 'Whose authority the load moves under', 'A broker uses its own broker authority. A dispatcher acting as your agent books under your carrier authority.'],
+      ['relationship', 'Who holds the shipper', 'On a brokered load the shipper is the broker\'s customer. A load booked direct from a shipper is your contract.'],
+    ],
+    deskTag: 'how to decide',
+    deskH2: 'When booking direct works, and when a dispatcher pays off',
+    desk: [
+      { h: 'Booking direct works when you have the hours', p: 'Plenty of owner-operators book their own freight well: they know their lanes, have broker relationships that call them first, and have time at night to work the boards and the paperwork. If that is you and the trucks stay loaded, a dispatcher has to earn its fee against your own hours — and it may not.' },
+      { h: 'A dispatcher pays off when your hours run out', p: 'When a broker offers a load, whatever it saves on your rate stays in its margin. A dispatcher is on your side of that call, pushing the rate up and the terms in your favour, and taking the setups, rate cons and detention claims with it. Once sourcing and paperwork are eating your driving or management time, or reloads are coming late, that is the point a dispatcher earns its place. See <a href="/services/truck-dispatch/owner-operators">dispatch for owner-operators</a>.' },
+      { h: 'The line a dispatcher should not cross', p: 'A dispatcher acting as the carrier\'s agent, under a written agreement and booking under the carrier\'s own authority, is not arranging freight in its own name. A dispatch service that decides which of several carriers gets a load, or takes payment from the shipper side, can be treated under federal rules as brokering — which needs broker authority. Ask any dispatch service which side of that line it is on, and get the answer in the agreement.' },
+      { h: 'Who holds the customer', p: 'With a broker in the middle, the shipper is the broker\'s customer, and the carrier usually never deals with the shipper directly. When a dispatcher books a load straight from a shipper for your truck, the contract is yours. Freight from our own rigging and <a href="/services/project-freight">project freight</a> work moves through our licensed broker and carrier partners, and the rate confirmation always shows who the carrier is contracting with.' },
+    ],
+    rateTag: 'quick check',
+    rateH2: 'How to tell which one you are dealing with',
+    rateIntro: 'A few plain questions sort a dispatcher from a broker — and from a dispatcher that is quietly acting as one:',
+    rates: [
+      'Who is the contract with? A dispatch agreement is between you and the dispatcher; a broker-carrier agreement is with the broker',
+      'Who pays whom? You pay a dispatcher; a broker pays you',
+      'Whose name is on the rate confirmation as the carrier? It should always be yours',
+      'Does the company hold its own broker authority, and is it acting under it for this load?',
+      'Does the dispatch service take any payment from shippers or brokers? If so, ask why',
+    ],
+    faq: [
+      ['Should I use a dispatcher or book loads with brokers myself?', 'Book direct if you have the lanes, the broker relationships and the hours to source, negotiate and paper every load without it costing you driving or management time. Use a dispatcher once those hours are worth more than the dispatch fee. Either way, most of the freight may still come through brokers.'],
+      ['Does a truck dispatcher need broker authority?', 'A dispatcher acting purely as the carrier\'s agent — under a written agreement, booking under the carrier\'s own authority — does not arrange freight in its own name. A dispatch service that allocates loads among carriers or takes payment from the shipper side can cross into brokering, which requires broker authority. Ask any dispatcher which side of that line it is on.'],
+      ['Does Badass Logistics act as a broker on dispatched loads?', 'No. The dispatch desk works for your trucks under your authority, and you approve every load. Badass holds no operating authority and owns no trucks; freight from our own rigging projects moves through our licensed broker and carrier partners.'],
+      ['Do I still need brokers if I have a dispatcher?', 'Usually, yes. Brokers supply a large share of the freight most carriers run. A dispatcher works with brokers on your behalf — setups, negotiation, rate confirmations and detention — alongside direct shippers and project freight.'],
+      ['How is a dispatcher paid compared with a broker?', 'A dispatcher is paid by the carrier under the dispatch agreement. A broker is paid by the shipper and keeps the difference after paying the carrier. See <a href="/services/truck-dispatch/what-drives-dispatch-cost">what drives the cost of truck dispatch</a> for the factors behind a dispatch fee.'],
+    ],
+    siblings: ['what-drives-dispatch-cost', 'dispatch-and-factoring', 'dispatcher-vs-in-house'],
+    guides: [['truck-dispatcher-vs-freight-broker', 'Truck Dispatcher vs Freight Broker'], ['freight-broker-vs-forwarder-vs-3pl', 'Freight Broker vs Forwarder vs 3PL']],
+    cta: 'Want someone on your side of the rate?',
+  },
+
+  'dispatch-and-factoring': {
+    name: 'Truck Dispatch and Freight Factoring',
+    short: 'Dispatch &amp; Factoring',
+    linkText: 'how dispatch and factoring fit together',
+    faqH2: 'Dispatch and factoring',
+    blurb: 'What factoring is, where a dispatcher and a factoring company each fit, and what to check in a factoring agreement.',
+    title: 'Truck Dispatch and Freight Factoring: How They Fit | Badass Logistics',
+    description: 'How truck dispatch and freight factoring fit together: what factoring is, who does what between dispatcher and factor, credit checks, paperwork, and what to check in a factoring agreement.',
+    tag: 'dispatch decisions — dispatch &amp; factoring',
+    hero: '/assets/img/brokerage-freight.jpg',
+    annots: ['BOL + POD ✓', 'INVOICE PACKET SENT', 'CREDIT CHECKED', 'NOA ON FILE'],
+    h1: 'Truck Dispatch and <span class="y">Freight Factoring</span>',
+    lead: 'Brokers and shippers often pay carriers weeks after delivery, and a truck needs fuel tomorrow. Freight factoring closes that gap by advancing cash against your invoices. Dispatch and factoring are separate services from separate companies, but they touch the same paperwork on every load — and when the two are lined up properly, you get paid faster with less chasing.',
+    quick: 'Freight factoring is selling your unpaid freight invoices to a factoring company, which advances you most of the invoice value soon after delivery and collects payment from the broker or shipper later. A truck dispatcher finds and books the loads and builds the paperwork; the factoring company funds the invoices and collects them. Badass Logistics works with whichever factoring company a carrier already uses, or none, and builds and submits the invoice packet on every load.',
+    whatH2: 'What freight factoring is, in plain terms',
+    what: [
+      'When a load delivers, the carrier invoices the broker or shipper — and then waits for payment on that customer\'s terms, which can be weeks. Factoring sells that invoice to a factoring company. The factor advances most of the invoice value soon after you submit the paperwork, collects the full payment from the broker or shipper when it comes due, and releases the remainder to you minus its fee.',
+      'To make that work, the factor sends a notice of assignment to your customers telling them to pay the factor instead of you. Most factors also check the credit of the brokers and shippers you haul for, because their money is riding on those customers paying. That credit check turns out to be one of the most useful parts of the arrangement — for you and for your dispatcher.',
+    ],
+    freightTag: 'who does what',
+    freightH2: 'Where the dispatcher ends and the factor begins',
+    freight: [
+      ['dispatcher', 'Books the load', 'Finds and negotiates the freight, sends it for your approval, and gets the rate confirmation signed.'],
+      ['credit', 'Checks the customer first', 'Before booking, the desk checks the broker or shipper against your factor\'s credit approval, where your factor offers one.'],
+      ['paperwork', 'Builds the invoice packet', 'Rate con, signed BOL, POD and any lumper or detention receipts collected and assembled after delivery.'],
+      ['factor', 'Funds and collects', 'The factoring company advances against the invoice, collects from the broker or shipper, and handles the receivable.'],
+    ],
+    deskTag: 'how the desk fits',
+    deskH2: 'How a dispatch desk works with your factoring company',
+    desk: [
+      { h: 'Credit checked before the load, not after', p: 'Booking a load with a broker your factor will not fund is how a carrier ends up hauling freight it cannot get advanced on. Where your factor provides credit approvals, the desk checks the broker or shipper before the load is offered to you, and flags anyone your factor has declined.' },
+      { h: 'A complete packet the first time', p: 'Factors fund clean paperwork and hold up anything missing. The desk collects the signed BOL and POD, matches them to the rate confirmation, adds lumper and detention receipts, and submits the packet in the format your factor wants — so an advance is not held up by a missing signature.' },
+      { h: 'Notices of assignment kept straight', p: 'Once you factor, your customers are told to pay the factor. The desk keeps that notice on file with each broker setup, so payment goes where it should and you are not chasing an invoice paid to the wrong place.' },
+      { h: 'Your factor is your choice', p: 'The desk works with whichever factoring company you already use, or with none if you invoice brokers directly. We do not require you to use a particular factor, and changing factors is your decision, not ours.' },
+    ],
+    rateTag: 'before you sign',
+    rateH2: 'What to check in any factoring agreement',
+    rateIntro: 'Factoring agreements vary widely, and the terms matter more than the headline. Read for these before you sign — and none of this is advice to use or avoid any particular company:',
+    rates: [
+      '<strong>Recourse or non-recourse:</strong> who carries the loss if a broker or shipper never pays, and exactly which situations the non-recourse cover applies to',
+      '<strong>All invoices or your choice:</strong> whether you must factor every load, or can choose which invoices to sell',
+      '<strong>Fees and deductions:</strong> what the fee is charged on, and which other charges, reserves or deductions apply beyond it',
+      '<strong>Term and exit:</strong> how long the agreement runs, how much notice it takes to leave, and how the factor releases your notices of assignment when you go',
+      '<strong>Disputes and short-pays:</strong> what happens when a broker pays less than the invoice, or disputes a charge like detention',
+      '<strong>Credit tools:</strong> whether the factor checks broker and shipper credit for you before you book, and how fast',
+    ],
+    faq: [
+      ['What is freight factoring?', 'Selling your unpaid freight invoices to a factoring company. It advances most of the invoice value soon after delivery, collects from the broker or shipper later, and keeps a fee for doing it.'],
+      ['Do I need factoring to use a dispatch service?', 'No. Factoring is optional. The desk can submit invoice packets to your factoring company or send invoices straight to the broker or shipper if you do not factor.'],
+      ['Will you make me use a specific factoring company?', 'No. You choose your factoring company, or none. The desk works with whichever one you use.'],
+      ['What is the difference between recourse and non-recourse factoring?', 'With recourse factoring, if the broker or shipper does not pay, you owe the advance back to the factor. With non-recourse, the factor carries that loss in the situations the agreement defines — usually a customer\'s insolvency, not a billing dispute. Read exactly what is covered.'],
+      ['How does a dispatcher help me get paid faster?', 'By checking a broker\'s credit before booking, collecting a complete set of paperwork on every load, and submitting the invoice packet promptly after delivery. Most factoring delays come from missing or mismatched documents.'],
+      ['Do you dispatch owner-operators who factor?', 'Yes — owner-operators from one truck up and fleets, as long as the MC authority has been active for 90+ days. <a href="/services/truck-dispatch/owner-operators">See dispatch for owner-operators →</a>'],
+    ],
+    siblings: ['what-drives-dispatch-cost', 'dispatch-vs-freight-broker', 'owner-operators'],
+    guides: [['how-do-truck-dispatchers-get-paid', 'How Do Truck Dispatchers Get Paid?'], ['truck-dispatch-for-small-fleets', 'Truck Dispatch for Owner-Operators and Small Fleets']],
+    cta: 'Want the paperwork handled on every load?',
+  },
+};
+const DECIDE_ORDER = ['dispatcher-vs-in-house', 'what-drives-dispatch-cost', 'dispatch-vs-freight-broker', 'dispatch-and-factoring'];
+const ALL = { ...EQUIPMENT, ...FLEET, ...DECIDE };
 
 // ---------- shared blocks ----------
 const HUB_URL = '/services/truck-dispatch/equipment';
@@ -876,12 +1190,13 @@ const ctaBand = (h2, p) => `
 // ---------- equipment page ----------
 function equipmentPage(slug, e, kind = 'equipment') {
   const isFleet = kind === 'fleet';
-  const POOL = isFleet ? FLEET : EQUIPMENT;
+  const isDecide = kind === 'decide';
+  const flat = isFleet || isDecide;           // no equipment-hub level in the breadcrumb
   const url = `${DOMAIN}/services/truck-dispatch/${slug}`;
   const rel = `services/truck-dispatch/${slug}.html`;
   assertImg(e.hero, slug);
 
-  const svcSchema = {
+  const serviceRef = {
     '@context': 'https://schema.org', '@type': 'Service',
     serviceType: strip(e.name),
     name: strip(e.name),
@@ -891,13 +1206,17 @@ function equipmentPage(slug, e, kind = 'equipment') {
     description: strip(e.quick),
     url,
   };
+  const svcSchema = isDecide
+    // A decision page is about the dispatch service, it is not a second one.
+    ? null
+    : serviceRef;
   const breadcrumb = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
       { '@type': 'ListItem', position: 2, name: 'Truck Dispatch', item: `${DOMAIN}/services/truck-dispatch` },
-      ...(isFleet ? [] : [{ '@type': 'ListItem', position: 3, name: 'Dispatch by Equipment', item: `${DOMAIN}${HUB_URL}` }]),
-      { '@type': 'ListItem', position: isFleet ? 3 : 4, name: strip(e.name), item: url },
+      ...(flat ? [] : [{ '@type': 'ListItem', position: 3, name: 'Dispatch by Equipment', item: `${DOMAIN}${HUB_URL}` }]),
+      { '@type': 'ListItem', position: flat ? 3 : 4, name: strip(e.name), item: url },
     ],
   };
   const faqSchema = {
@@ -905,20 +1224,24 @@ function equipmentPage(slug, e, kind = 'equipment') {
     mainEntity: e.faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })),
   };
   const webPage = { '@context': 'https://schema.org', '@type': 'WebPage', url, name: strip(e.title), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.answer-box'] } };
+  if (isDecide) webPage.about = { '@type': 'Service', name: 'Truck Dispatch', url: `${DOMAIN}/services/truck-dispatch`, provider: serviceRef.provider };
 
   const guides = (e.guides || []).filter(([g]) => liveGuide(g));
-  const siblings = (e.siblings || []).filter(s => POOL[s]);
+  // Siblings resolve across every pool, so the owner-operator page can point
+  // at the hotshot desk and a decision page at the owner-operator page.
+  const siblings = (e.siblings || []).filter(s => ALL[s] && s !== slug);
+  const moreDecide = DECIDE_ORDER.filter(d => d !== slug);
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-${headBlock({ title: e.title, description: e.description, url, hero: e.hero, extraSchema: [svcSchema, breadcrumb, faqSchema, webPage] })}
+${headBlock({ title: e.title, description: e.description, url, hero: e.hero, extraSchema: [svcSchema, breadcrumb, faqSchema, webPage].filter(Boolean) })}
 </head>
 <body>
 ${topbar()}
 ${header()}
 
-<div class="wrap breadcrumb"><a href="/">Home</a> / <a href="/services/truck-dispatch">Truck Dispatch</a> / ${isFleet ? '' : `<a href="${HUB_URL}">Equipment</a> / `}${strip(e.short)}</div>
+<div class="wrap breadcrumb"><a href="/">Home</a> / <a href="/services/truck-dispatch">Truck Dispatch</a> / ${flat ? '' : `<a href="${HUB_URL}">Equipment</a> / `}${strip(e.short)}</div>
 
 <section class="page-hero photo" style="background-image:url('${e.hero}')"><div class="wrap">
   <span class="section-tag hand">// ${e.tag}</span>
@@ -936,7 +1259,7 @@ ${header()}
 </div></section>
 
 <section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap">
-  <span class="section-tag hand">${isFleet ? 'what the fleet gets' : 'what the desk books'}</span>
+  <span class="section-tag hand">${e.freightTag || (isFleet ? 'what the fleet gets' : 'what the desk books')}</span>
   <h2 class="section-title">${e.freightH2}</h2>
   <div class="cap-grid">
     ${e.freight.map(([k, h, p]) => `<div class="cap"><div class="k">${k}</div><h3>${h}</h3><p>${p}</p></div>`).join('\n    ')}
@@ -947,7 +1270,7 @@ ${header()}
   <span class="bgnote" style="top:10%;right:5%;transform:rotate(-4deg)">YOU APPROVE EVERY LOAD</span>
   <span class="bgnote" style="bottom:12%;left:4%;transform:rotate(4deg)">MC ACTIVE 90+ DAYS</span>
   <div class="wrap prose">
-  <span class="section-tag hand">the desk</span>
+  <span class="section-tag hand">${e.deskTag || 'the desk'}</span>
   <h2>${e.deskH2}</h2>
   ${e.desk.map(d => `<h3>${d.h}</h3>\n  <p>${d.p}</p>`).join('\n  ')}
 </div></section>
@@ -955,9 +1278,9 @@ ${header()}
 <section class="bg-paper notes-bg" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);">
   <span class="bgnote" style="top:10%;right:5%;transform:rotate(-4deg)">NO FLAT RATES</span>
   <div class="wrap prose">
-  <span class="section-tag hand">${isFleet ? 'getting started' : 'rate work'}</span>
+  <span class="section-tag hand">${e.rateTag || (isFleet ? 'getting started' : 'rate work')}</span>
   <h2>${e.rateH2}</h2>
-  <p>${isFleet ? 'Pricing is set on the onboarding call once we know the fleet — no number before that, and no setup or upfront fee. These are the things the call works through:' : `Every load is negotiated against the lane and the work the freight actually takes. These are the factors the desk argues from — no rate sheet, and no number quoted before we know your truck:`}</p>
+  <p>${e.rateIntro ? e.rateIntro : isFleet ? 'Pricing is set on the onboarding call once we know the fleet — no number before that, and no setup or upfront fee. These are the things the call works through:' : `Every load is negotiated against the lane and the work the freight actually takes. These are the factors the desk argues from — no rate sheet, and no number quoted before we know your truck:`}</p>
   <ul class="checklist" style="margin-bottom:18px;">${e.rates.map(r => `<li><span>${r}</span></li>`).join('')}</ul>
 </div></section>
 
@@ -967,13 +1290,14 @@ ${header()}
   <p>You keep your operating authority, your insurance and your drivers — whether that is one truck you drive yourself or a fleet. You approve every load before it is booked — no forced dispatch. Driving or hiring, maintenance, and your safety and compliance program stay with you; the desk plugs into your company rather than replacing it. There is no setup or upfront fee, and the desk runs 24/7.</p>
   <p>Badass Logistics is an industrial <a href="/services/rigging">rigging</a> company first, which is where the freight advantage comes from: our own projects generate loads that need covering, and <a href="/services/project-freight">project freight</a> between sites moves through our licensed broker and carrier partners. Badass holds no operating authority and owns no trucks — your trucks haul the freight, our desk finds and papers it.</p>
   <p>See the full <a href="/services/truck-dispatch">truck dispatch service</a>, browse <a href="${HUB_URL}">dispatch by equipment type</a>, or see how the desk works for ${FLEET_ORDER.filter(f => f !== slug).map(f => `<a href="/services/truck-dispatch/${f}">${FLEET[f].short.toLowerCase().replace('desk', 'coverage')}</a>`).join(', ')}.</p>
+  <p>Still deciding? ${moreDecide.map(d => `<a href="/services/truck-dispatch/${d}">${DECIDE[d].linkText}</a>`).join(' · ')}.</p>
 </div></section>
 
 <section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap">
-  <span class="section-tag hand">${isFleet ? 'other fleet sizes' : 'other equipment'}</span>
-  <h2 class="section-title">${isFleet ? 'How the desk works at other sizes' : 'Dispatch for other equipment'}</h2>
+  <span class="section-tag hand">${isDecide ? 'before you sign' : isFleet ? 'other fleet sizes' : 'other equipment'}</span>
+  <h2 class="section-title">${isDecide ? 'Other dispatch decisions' : isFleet ? 'How the desk works at other sizes' : 'Dispatch for other equipment'}</h2>
   <div class="grid-services" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:22px;">
-    ${siblings.map(s => `<a class="svc-card" href="/services/truck-dispatch/${s}"><div class="num">// dispatch</div><h3>${POOL[s].short}</h3><p>${POOL[s].blurb}</p><span class="more">${strip(POOL[s].name)} →</span></a>`).join('\n    ')}${isFleet ? `
+    ${siblings.map(s => `<a class="svc-card" href="/services/truck-dispatch/${s}"><div class="num">// ${DECIDE[s] ? 'decide' : 'dispatch'}</div><h3>${ALL[s].short}</h3><p>${ALL[s].blurb}</p><span class="more">${strip(ALL[s].name)} →</span></a>`).join('\n    ')}${flat ? `
     <a class="svc-card" href="${HUB_URL}"><div class="num">// dispatch</div><h3>By Equipment</h3><p>Van, reefer, flatbed, hotshot, 26ft box truck and more — what the desk does with each.</p><span class="more">Dispatch by equipment →</span></a>` : ''}
   </div>
 </div></section>
@@ -988,10 +1312,10 @@ ${guides.length ? `
 
 <section class="notes-bg"><div class="wrap prose">
   <span class="section-tag hand">questions</span>
-  <h2>${isFleet ? strip(e.name) : `${strip(e.short)} dispatch`} FAQ</h2>
+  <h2>${e.faqH2 || (flat ? strip(e.name) : `${strip(e.short)} dispatch`)} FAQ</h2>
   ${e.faq.map(([q, a]) => `<h3>${q}</h3>\n  <p>${a}</p>`).join('\n  ')}
 </div></section>
-${ctaBand(isFleet ? e.cta : `${strip(e.short)} — one truck or a fleet?`, 'Tell us how many trucks you run, your equipment, how long your MC authority has been active, and the lanes you want. We\'ll set up an onboarding call and get you covered.')}
+${ctaBand(flat ? e.cta : `${strip(e.short)} — one truck or a fleet?`, 'Tell us how many trucks you run, your equipment, how long your MC authority has been active, and the lanes you want. We\'ll set up an onboarding call and get you covered.')}
 
 ${footer(rel)}
 </body>
@@ -1079,9 +1403,18 @@ ${header()}
 <section><div class="wrap">
   <span class="section-tag hand">by fleet size</span>
   <h2 class="section-title">Dispatch by fleet size</h2>
-  <p class="section-intro">Four trucks and twenty-five trucks break dispatch in different places. Here is how the desk works at each size — and after hours.</p>
+  <p class="section-intro">One truck and twenty-five trucks break dispatch in different places. Here is how the desk works at each size — from a single owner-operator up — and after hours.</p>
   <div class="grid-services" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px;">
     ${FLEET_ORDER.map(s => `<a class="svc-card" href="/services/truck-dispatch/${s}"><div class="num">// fleet</div><h3>${FLEET[s].short}</h3><p>${FLEET[s].blurb}</p><span class="more">${strip(FLEET[s].name)} →</span></a>`).join('\n    ')}
+  </div>
+</div></section>
+
+<section class="bg-paper" style="border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);"><div class="wrap">
+  <span class="section-tag hand">before you sign</span>
+  <h2 class="section-title">Dispatch decisions</h2>
+  <p class="section-intro">The questions to settle before handing your trucks to any dispatch service — ours included.</p>
+  <div class="grid-services" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px;">
+    ${DECIDE_ORDER.map(s => `<a class="svc-card" href="/services/truck-dispatch/${s}"><div class="num">// decide</div><h3>${DECIDE[s].short}</h3><p>${DECIDE[s].blurb}</p><span class="more">${strip(DECIDE[s].name)} →</span></a>`).join('\n    ')}
   </div>
 </div></section>
 
@@ -1122,6 +1455,13 @@ for (const slug of FLEET_ORDER) {
   fs.writeFileSync(path.join(OUT_DIR, `${slug}.html`), equipmentPage(slug, e, 'fleet'));
   built.push({ slug, url: `/services/truck-dispatch/${slug}`, name: strip(e.name), kind: 'fleet' });
 }
+for (const slug of DECIDE_ORDER) {
+  const e = DECIDE[slug];
+  if (!e) throw new Error(`DECIDE_ORDER lists ${slug} with no DECIDE entry`);
+  if (EQUIPMENT[slug] || FLEET[slug]) throw new Error(`${slug} is in more than one page block`);
+  fs.writeFileSync(path.join(OUT_DIR, `${slug}.html`), equipmentPage(slug, e, 'decide'));
+  built.push({ slug, url: `/services/truck-dispatch/${slug}`, name: strip(e.name), kind: 'decide' });
+}
 fs.writeFileSync(path.join(OUT_DIR, 'equipment.html'), hubPage());
 
 // pillar grid (sentinel)
@@ -1129,9 +1469,14 @@ if (fs.existsSync(PILLAR)) {
   let p = fs.readFileSync(PILLAR, 'utf8');
   const S = `<!--${SENTINEL}_START-->`, E = `<!--${SENTINEL}_END-->`;
   if (p.includes(S) && p.includes(E)) {
-    const cards = ORDER.map(s =>
-      `    <a class="svc-card" href="truck-dispatch/${s}"><div class="num">// dispatch</div><h3>${EQUIPMENT[s].short}</h3><p>${EQUIPMENT[s].blurb}</p><span class="more">${strip(EQUIPMENT[s].name)} →</span></a>`
-    ).join('\n');
+    // Equipment desks first, then the owner-operator page and the decision
+    // pages — the pillar has no other generated link block into these.
+    const card = (s, num) => `    <a class="svc-card" href="truck-dispatch/${s}"><div class="num">// ${num}</div><h3>${ALL[s].short}</h3><p>${ALL[s].blurb}</p><span class="more">${strip(ALL[s].name)} →</span></a>`;
+    const cards = [
+      ...ORDER.map(s => card(s, 'dispatch')),
+      card('owner-operators', '1–3 trucks'),
+      ...DECIDE_ORDER.map(s => card(s, 'decide')),
+    ].join('\n');
     p = p.replace(new RegExp(`${S}[\\s\\S]*?${E}`), `${S}\n${cards}\n  ${E}`);
     fs.writeFileSync(PILLAR, p);
   } else {
@@ -1145,8 +1490,9 @@ fs.writeFileSync(path.join(ROOT, 'data/dispatch-equipment.json'), JSON.stringify
   count: built.length,
   equipment: ORDER.length,
   fleet: FLEET_ORDER.length,
+  decide: DECIDE_ORDER.length,
   pages: built,
 }, null, 2) + '\n');
 
-console.log(`✓ Built ${ORDER.length} dispatch × equipment + ${FLEET_ORDER.length} fleet-model pages + 1 hub (${HUB_URL})`);
+console.log(`✓ Built ${ORDER.length} dispatch × equipment + ${FLEET_ORDER.length} fleet-model + ${DECIDE_ORDER.length} decision pages + 1 hub (${HUB_URL})`);
 console.log(`✓ Updated truck-dispatch pillar grid + data/dispatch-equipment.json`);

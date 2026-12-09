@@ -64,6 +64,25 @@ const NAV = `\n${chrome.topbar()}\n${chrome.header()}`;
 const FOOTER_FOR = (rel) => chrome.footer(rel);
 
 // ---------- SERVICES (genuinely distinct copy per vertical) ----------
+// Plant relocation: question-shaped, city-specific sections built only from the
+// researched per-metro fields (data/metros.json detail). Each section is emitted
+// only when its field exists, so a metro without research gets nothing invented.
+function plantLocalQA(c) {
+  const m = c.metro || {};
+  const ox = (a) => a.length <= 1 ? (a[0]||'') : a.length === 2 ? a.join(' and ') : a.slice(0,-1).join(', ') + ', and ' + a[a.length-1];
+  const td = (t) => String(t).replace(/\.$/, '');
+  const out = [];
+  if (m.sectors && m.sectors.length) out.push([`How do you plan a plant relocation in ${c.city}?`,
+    `Start from what the plant makes. ${c.city}'s floors are built around ${ox(m.sectors)}${m.equipment && m.equipment.length ? `, which means the schedule is dominated by ${ox(m.equipment)}` : ''}. The line that takes longest to recommission comes out first and goes back in first; utilities and support equipment follow so nothing waits on the new floor.`]);
+  if (m.corridors && m.corridors.length) out.push([`Which ${c.city} industrial areas do plant moves come out of?`,
+    `${ox(m.corridors)}. Each has its own door sizes, docks and approach roads, so the path of travel is surveyed at both buildings before a teardown date is set.`]);
+  if (m.stock) out.push([`What does ${c.city} building stock mean for a plant move?`,
+    `${td(m.stock).charAt(0).toUpperCase() + td(m.stock).slice(1)}. That decides whether lines leave on skates through a dock, are split to clear a doorway, or need a lift, and it is checked on the survey rather than discovered on rig day.`]);
+  if (m.rail || m.port) out.push([`How does freight leave a ${c.city} plant move?`,
+    `${[m.rail && td(m.rail), m.port && td(m.port)].filter(Boolean).join('. ')}. Loads between sites move as project freight through our licensed broker and carrier partners, sequenced to the rig-out and rig-in.`]);
+  return out.map(([h, a]) => `\n  <h2>${h}</h2>\n  <p>${a}</p>`).join('');
+}
+
 const SERVICES = {
   'cnc-machine-movers': {
     name:'CNC Machine Movers', serviceType:'CNC Machine Moving', hero:'/assets/img/loads/load-machine-loadout.jpg', band:'/assets/img/rigging-crane.jpg',
@@ -136,8 +155,10 @@ const SERVICES = {
       [`How do you handle the freight on a ${c.city} plant move?`,`It runs as project freight: machines are crated or prepped, loaded in sequence, and moved on dedicated partner-carrier capacity scheduled around the rig-out and rig-in, so trucks arrive when the crew is ready.`],
       [`Do you reinstall the line in the new building?`,`Yes — every machine is set, leveled, and squared to spec in the new layout, ready for recommissioning. We hand off a floor that's ready to run.`],
     ],
-    titleFn:(CS)=>`Factory & Plant Relocation in ${CS} | Badass Logistics`,
-    descFn:(CS)=>`Factory and plant relocation in ${CS} — lines moved in phases so the floor keeps running. Teardown, transport, reinstall, leveling. Same-day quotes.`,
+    titleFn:(CS)=>`${CS} Plant Relocation Services & Factory Moves | Badass Logistics`,
+    descFn:(CS)=>`Plant and factory relocation in ${CS} — lines moved in phases so the floor keeps running. Teardown, freight, reinstall, leveling. Same-day quotes.`,
+    answerFn:(c)=>`${c.metro&&c.metro.industry?`In ${c.city}, a plant relocation is planned around the metro's ${c.metro.industry}: `:`In ${c.city}, `}Badass Logistics maps both buildings, tears down and tags each line in sequence, moves it through our licensed broker and carrier partners as project freight, then rigs, sets and levels it in the new layout. Quoted the same day. Call (307) 284-1332.`,
+    localQA:plantLocalQA,
     quoteFactors:['The asset list: how many machines and lines, and their weights','Phasing — what has to keep running while the rest moves','Teardown, tagging, and reassembly scope with your trades and OEMs','Truckload count, crating, and whether dedicated lanes make sense','Reinstall, leveling, and the start-up date the schedule works back from'],
     pillarFile:'services/plant-relocation.html', sentinel:'PR_METROS', cardNoun:'plant relocation',
   },
@@ -469,21 +490,9 @@ const METRO_COPY = {
 
   // plant-relocation: sequencing is the product, so sectors + equipment drive
   // the teardown order and stock lands in the floor slot.
+  // base/floor/away retired for plant-relocation: plantLocalQA() renders the same
+  // researched fields as question-shaped sections, so keeping both repeated them.
   'plant-relocation': {
-    base: (c, m) => enough(m.corridors && m.corridors.length, m.sectors && m.sectors.length) ? [
-      m.corridors && m.corridors.length ? `A ${c.city} plant move is shaped first by where the plant is: ${oxford(m.corridors)} hold most of the metro's industrial floor space.` : '',
-      m.sectors && m.sectors.length ? `What has to come out of those buildings follows the metro's ${oxford(m.sectors)} — and that is what sets the teardown order, because the equipment that takes longest to recommission has to move first.` : '',
-    ].filter(Boolean).join(' ') : '',
-    floor: (c, m) => enough(m.equipment && m.equipment.length >= 3, m.stock) ? [
-      (m.equipment && m.equipment.length >= 3) ? `A ${c.city} equipment schedule typically runs to ${oxford(m.equipment)}, and the order those come apart and go back together is the plan.` : '',
-      m.stock ? `The local stock — ${trimDot(m.stock)} — is what turns a sequence on paper into a sequence that survives rig day.` : '',
-    ].filter(Boolean).join(' ') : '',
-    away: (c, m) => (m.rail || m.port) ? [
-      `Plant moves rarely stay inside ${c.city}.`,
-      m.rail ? `${trimDot(m.rail)}.` : '',
-      m.port ? `${trimDot(m.port)}.` : '',
-      `With ${c.ix} for the road legs, a consolidation or a move to a sister plant usually has several workable routings — and which one we use changes the crating, the sequence, and how long anything sits in staging.`,
-    ].filter(Boolean).join(' ') : '',
     faq: (c, m) => (m.sectors && m.sectors.length && m.corridors && m.corridors.length) ? [
       `What kinds of ${c.city} plants do you relocate?`,
       `Production floors across the metro's ${oxford(m.sectors)}, in and out of ${oxford(m.corridors)}. Single lines, whole facilities, and consolidations of two sites into one. <a href="/contact">Get a quote →</a>`,
@@ -785,10 +794,10 @@ ${NAV}
 {"@context":"https://schema.org","@type":"WebPage","url":"${url}","name":"${title}","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".answer-box"]}}
 </script>
 <section><div class="wrap prose">
-  <div class="answer-box"><p><strong>Quick answer:</strong> ${site.brand} provides ${lc(svc.serviceType)} in ${CS} and the surrounding metro. ${svc.snippet} Our crews work across ${city} and nearby ${c.stName} metros, and moves between facilities run as project freight under the same plan — usually quoted the same day. Call (307) 284-1332.</p></div>
+  <div class="answer-box"><p><strong>Quick answer:</strong> ${svc.answerFn ? svc.answerFn(c) : `${site.brand} provides ${lc(svc.serviceType)} in ${CS} and the surrounding metro. ${svc.snippet} Our crews work across ${city} and nearby ${c.stName} metros, and moves between facilities run as project freight under the same plan — usually quoted the same day. Call (307) 284-1332.`}</p></div>
   <h2>${svc.introH2(c)}</h2>
   ${svc.introPs(c).map(p=>`<p>${p}</p>`).join('\n  ')}${metroSlot(serviceSlug, 'base', c) ? `
-  <p>${metroSlot(serviceSlug, 'base', c)}</p>` : ''}
+  <p>${metroSlot(serviceSlug, 'base', c)}</p>` : ''}${svc.localQA ? svc.localQA(c) : ''}
 </div></section>
 ${industrySection(svc, c, serviceSlug)}
 

@@ -3,7 +3,7 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'loads/tarped-flatbed-load-blue-kenworth.jpg',
   date: '2026-09-22',
-  updated: '2026-11-29',
+  updated: '2026-12-09',
   title: 'How to Tarp a Flatbed Load: Sequence, Tarps, Claims',
   desc: 'How a flatbed load actually gets tarped — steel, lumber, and hay tarps, corner protection, strap pattern, and how tarping sits on top of securement underneath.',
   dek: 'Tarping is the last step, not a fix for the ones before it. Get the securement underneath wrong and no tarp saves the load.',
@@ -33,6 +33,15 @@ module.exports = {
 </div>
 <p>Using a lumber tarp on a steel load is the most common mismatch a dispatch desk sees repeated: the lighter fabric can't take a coil band or a sharp flange edge and tears out at the first pothole, and the claim that follows blames the driver for a tarp that was never rated for that cargo. Match the tarp class to the freight before the truck leaves the yard, not after a shipper calls about a torn cover.</p>
 
+<h2>Steel, lumber and hay tarps: how each one is secured</h2>
+<p>The sequence is the same for every cargo, but what changes is the tarp, how far it hangs, and how tight it is pulled. Badass does not haul these loads. We dispatch owner-operators (one truck or more) and fleets that run flatbeds, and the differences below are what separates a clean delivery from a claim on those trucks.</p>
+<ul>
+  <li><strong>Steel.</strong> Steel tarps have a smaller drop, because the load is compact and dense and a long skirt only flaps. Coils and bundles often get a smoke tarp or nose tarp over the front and a lighter cover behind, so the leading edge is not left to peel. Tie the tarp down tight against the cargo and put edge protection on every banded corner and sharp flange, because steel cuts fabric first.</li>
+  <li><strong>Lumber.</strong> Lumber tarps are larger, with deeper side drops and flaps that fold over the ends of the stack. The load is tall and square, so the tarp needs enough material to reach down past the bottom course of boards on both sides and cover the end grain. Keep the flaps pinned so they cannot lift in a crosswind. Pull the cover firm without bar-tightness, so the stack can settle without tearing a grommet.</li>
+  <li><strong>Hay.</strong> The aim is to keep the bales dry. The tarp must shed rain over the whole top and run down both sides, with seams lapped so water runs off and not in. Hay is light and tall, so it catches wind far more than steel does, and the strap or rope pattern has to hold the cover down along the full height of the stack.</li>
+</ul>
+<p>For all three, keep bungee or strap spacing even and close enough that no span of tarp can lift between anchors, and tighten the pattern more at the front, where wind hits first. Put corner protection or edge guards wherever the tarp crosses a sharp or banded edge. Federal rules (49 CFR 392.9) require the driver to re-check cargo and securement within the first 50 miles, then at each change of duty status or every 3 hours or 150 miles, whichever comes first. Re-tension anything slack and look for chafing each time.</p>
+
 <h2>What's the actual sequence for tarping a flatbed load?</h2>
 <p>Corners first, then the body of the tarp, then the strap or bungee pattern working from the center out — in that order, every time, because a tarp thrown on loose and adjusted afterward almost always ends up with a gap somewhere wind can find.</p>
 <ol>
@@ -51,7 +60,7 @@ module.exports = {
 
 <h2>How should straps and bungees be patterned across a tarped load?</h2>
 <p>Bungees and rope run at consistent spacing — commonly every 18 to 24 inches along the rub rail — alternating sides as they go, so the tension pulling the tarp down on one side is matched by a hook doing the same job across from it. An uneven pattern, with bungees clustered at one end and stretched thin at the other, is exactly how a tarp starts working loose from the sparse end first.</p>
-<p>Hook bungees to the trailer's rub rail, stake pockets, or dedicated tarp D-rings — the same style of fixed hardware used for cargo tie-downs, never to the load itself and never to another bungee as a makeshift extension. A bungee that's stretched past roughly 50% of its relaxed length to reach an anchor point is doing more work than it's rated for and is the piece most likely to snap on a rough stretch of interstate. If the spacing doesn't reach, that's a sign the tarp or the anchor points are wrong for that load, not a problem to solve by overstretching what's already hooked.</p>
+<p>Hook bungees to the trailer's rub rail, stake pockets, or dedicated tarp D-rings — the same style of fixed hardware used for cargo tie-downs, never to the load itself and never to another bungee as a makeshift extension. A bungee stretched far past its relaxed length to reach an anchor is being overworked and is the piece most likely to snap. Follow the manufacturer's stated maximum stretch. If the spacing doesn't reach, that's a sign the tarp or the anchor points are wrong for that load, not a problem to solve by overstretching what's already hooked.</p>
 <p>On longer loads, a top rope run the full length through tarp grommets — cinched down at intervals, not just at the two ends — keeps the whole cover from ballooning in the middle even when every edge bungee is holding. That center rope is the difference between a tarp that stays flat under wind load and one that fills like a sail between anchor points.</p>
 
 <h2>What does wind actually do to a badly tarped load?</h2>

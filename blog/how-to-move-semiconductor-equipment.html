@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Move Semiconductor Equipment: Fab Tool Relocation | Badass Logistics</title>
+<meta name="description" content="How a fab tool move runs: tool vendor sequencing, decontamination, cleanroom entry rules, raised floor loading, shock and tilt monitoring, and crating.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#141414">
+<link rel="canonical" href="https://badasslogistics.com/blog/how-to-move-semiconductor-equipment">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Move Semiconductor Equipment: Fab Tool Relocation">
+<meta property="og:description" content="How a fab tool move runs: tool vendor sequencing, decontamination, cleanroom entry rules, raised floor loading, shock and tilt monitoring, and crating.">
+<meta property="og:url" content="https://badasslogistics.com/blog/how-to-move-semiconductor-equipment">
+<meta property="og:image" content="https://badasslogistics.com/assets/img/loads/white-glove-crated-equipment-delivery.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Move Semiconductor Equipment: Fab Tool Relocation">
+<meta name="twitter:description" content="How a fab tool move runs: tool vendor sequencing, decontamination, cleanroom entry rules, raised floor loading, shock and tilt monitoring, and crating.">
+<meta name="twitter:image" content="https://badasslogistics.com/assets/img/loads/white-glove-crated-equipment-delivery.jpg">
+<link rel="sitemap" type="application/xml" href="https://badasslogistics.com/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Architects+Daughter&family=Barlow:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Architects+Daughter&family=Barlow:wght@400;500;600;700&display=swap"></noscript>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="../assets/img/loads/white-glove-crated-equipment-delivery.jpg" fetchpriority="high">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  .blog-hero { padding:60px 0 30px; border-bottom:3px solid var(--ink); background:var(--paper,#f7f4ea); }
+  .post { max-width:820px; margin:0 auto; }
+  .post .meta { font-family:"Barlow",sans-serif; font-weight:600; font-size:14px; letter-spacing:.5px; text-transform:uppercase; color:var(--yellow-deep); margin-bottom:10px; }
+  .post-body h2 { font-family:"Anton",sans-serif; font-size:30px; margin:38px 0 12px; line-height:1.15; }
+  .post-body h3 { font-size:22px; margin:26px 0 8px; }
+  .post-body p, .post-body li { font-size:18px; line-height:1.7; }
+  .post-body ul { margin:10px 0 10px 22px; }
+  .post-body li { margin-bottom:7px; }
+  .post-body a { color:var(--yellow-deep); text-decoration:underline; font-weight:600; }
+  .keyfacts { border:3px solid var(--ink); box-shadow:var(--shadow); background:var(--white); padding:22px 26px; margin:26px 0; }
+  .keyfacts h3 { margin-top:0; }
+  .post-img { width:100%; border:3px solid var(--ink); box-shadow:var(--shadow); margin:8px 0 6px; display:block; }
+  .blog-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:22px; margin-top:30px; }
+  .blog-card { border:3px solid var(--ink); box-shadow:var(--shadow); background:var(--white); text-decoration:none; color:var(--ink); display:flex; flex-direction:column; overflow:hidden; transition:transform .08s; }
+  .blog-card:hover { transform:translate(-2px,-2px); }
+  .blog-card .thumb { height:160px; background-size:cover; background-position:center; border-bottom:3px solid var(--ink); }
+  .blog-card .pad { padding:18px 20px 22px; }
+  .blog-card .cat { font-family:"Barlow",sans-serif; font-weight:700; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--yellow-deep); }
+  .blog-card h3 { font-family:"Anton",sans-serif; font-size:21px; line-height:1.2; margin:6px 0 8px; }
+  .blog-card p { font-size:15px; opacity:.85; margin:0; }
+  .related { border-top:3px solid var(--ink); margin-top:46px; padding-top:24px; }
+  .related a { display:inline-block; margin:0 10px 10px 0; background:var(--ink); color:var(--white); padding:8px 14px; box-shadow:3px 3px 0 var(--yellow-deep); text-decoration:none; font-weight:700; font-size:15px; }
+  .related a:hover { background:var(--yellow-deep); color:var(--ink); }
+  .tldr { border:3px solid var(--ink); background:var(--yellow,#ffd21e); box-shadow:var(--shadow); padding:18px 24px; margin:6px 0 30px; }
+  .tldr-tag { display:block; font-size:14px; letter-spacing:1px; text-transform:uppercase; opacity:.75; margin-bottom:4px; }
+  .tldr p { font-size:19px; line-height:1.6; font-weight:600; margin:0; }
+  .post-body figure { margin:26px 0; }
+  .post-body figure img { width:100%; height:auto; border:3px solid var(--ink); box-shadow:var(--shadow); display:block; }
+  .post-body figcaption { font-family:"Barlow",sans-serif; font-size:14px; opacity:.72; margin-top:8px; font-style:italic; }
+  .post-body .takeaways { border-left:6px solid var(--yellow-deep); background:var(--paper,#f7f4ea); padding:16px 22px; margin:24px 0; }
+  .post-body .takeaways h3 { margin:0 0 8px; font-size:18px; text-transform:uppercase; letter-spacing:.5px; }
+  .post-body .takeaways li { margin-bottom:6px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Move Semiconductor Equipment: Fab Tool Relocation",
+  "description": "How a fab tool move runs: tool vendor sequencing, decontamination, cleanroom entry rules, raised floor loading, shock and tilt monitoring, and crating.",
+  "image": [
+    "https://badasslogistics.com/assets/img/loads/white-glove-crated-equipment-delivery.jpg"
+  ],
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "wordCount": 1940,
+  "articleSection": "Rigging",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Organization",
+    "name": "Badass Logistics",
+    "url": "https://badasslogistics.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Badass Logistics",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://badasslogistics.com/assets/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://badasslogistics.com/blog/how-to-move-semiconductor-equipment"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".tldr",
+      ".lead"
+    ]
+  },
+  "keywords": "semiconductor equipment moving, fab tool relocation, cleanroom equipment rigging, wafer fab tool move, semiconductor tool crating, raised floor tool loading, tool decontamination before move"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://badasslogistics.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://badasslogistics.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Move Semiconductor Equipment: Fab Tool Relocation",
+      "item": "https://badasslogistics.com/blog/how-to-move-semiconductor-equipment"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is responsible for decontaminating a semiconductor tool before a move?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The tool vendor and the owner's environmental and safety staff, working from the tool's documentation and the facility's procedures. The rigging crew should receive written clearance that the tool is safe to handle before any lifting begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the rigging company disconnect and reconnect the tool's utilities?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normally no. Process and facility utilities are disconnected, capped and later reconnected by the facility's technicians or specialists they authorize, and the vendor verifies the tool afterward. The rigger handles weight, path and handling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you check whether a raised floor can carry a fab tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare the tool's real loaded weight, including skates and rigging, against the floor manufacturer's rated concentrated and rolling loads, with the facility's engineers. Panels with cutouts or perforations are identified, and load spreading is specified where ratings are close."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are shock and tilt indicators used for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They record whether a tool or crate exceeded an impact or tilt threshold in transit. They are fitted before the tool leaves its position and checked and photographed at each handoff. The vendor decides what inspection follows if one trips."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a semiconductor tool need air-ride transport?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is the manufacturer's call. The OEM's shipping or relocation documentation states what transport, crating and disassembly the tool requires, and the move plan follows it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What usually delays a fab tool relocation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A destination bay that is not ready, vendor engineers who were not booked early enough, and missing transit hardware. All three are schedule items that should be resolved well before move day."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap"><div>📍 88 locations nationwide &nbsp;·&nbsp; <strong>All 50 states</strong> &nbsp;·&nbsp; Riggers first</div><div><a href="tel:3072841332">📞 (307) 284-1332</a> &nbsp;·&nbsp; <a href="/contact"><strong>Get a Quote</strong></a></div></div></div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="/"><span class="brand"><span class="l1">BADASS</span><span class="l2">LOGISTICS</span></span></a>
+  <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <nav class="main" id="nav">
+    <a href="/">Home</a>
+    <div class="nav-drop"><a href="/services/rigging">Rigging</a><div class="drop drop-2col"><a href="/services/rigging">Industrial Rigging</a><a href="/services/machinery-moving">Machinery Moving</a><a href="/services/plant-relocation">Plant Relocation</a><a href="/services/machinery-removal">Machinery Removal</a><a href="/services/mri-medical-equipment-rigging">MRI & Medical</a><a href="/services/lab-equipment-movers">Lab & Precision</a><a href="/services/cnc-machine-movers">CNC Machine Movers</a><a href="/services/printing-press-movers">Printing Press Movers</a><a href="/services/crane-services">Crane & Rigging</a><a href="/services/heavy-lift-rigging">Jacking & Skidding</a><a href="/services/millwright-services">Millwright Services</a><a href="/services/forklift-loading-unloading">Loading & Unloading</a><a href="/services/data-center-rigging">Data Center Rigging</a><a href="/services/hvac-chiller-rigging">Chiller & Boiler</a><a href="/services/transformer-generator-rigging">Transformers & Generators</a></div></div>
+    <div class="nav-drop"><a href="/services/project-freight">Project Freight</a><div class="drop"><a href="/services/project-freight">Project Freight</a><a href="/services/container-to-warehouse">Container to Warehouse</a><a href="/services/crating-packing">Crating & Packing</a><a href="/services/dedicated-lanes">Dedicated Lanes & FTL</a></div></div>
+    <a href="/services/truck-dispatch">Truck Dispatch</a>
+    <a href="/locations">Locations</a>
+    <a href="/blog/">Blog</a>
+    <a href="/about">About</a>
+    <a class="btn" style="font-size:14px;padding:9px 16px;box-shadow:3px 3px 0 var(--ink)" href="/contact">Get a Quote</a>
+  </nav>
+</div></header>
+
+<div class="wrap breadcrumb"><a href="/">Home</a> / <a href="/">Blog</a> / Rigging</div>
+
+<section class="page-hero photo" style="background-image:url('../assets/img/loads/white-glove-crated-equipment-delivery.jpg')"><div class="wrap">
+  <span class="section-tag hand">// rigging</span>
+  <h1>How to Move Semiconductor Equipment: Fab Tool Relocation</h1>
+  <p class="lead">A fab tool is moved by the people who understand its insides, rigged by the people who understand its weight, and cleared by the people who own the cleanroom. The job is getting all three on one sequence.</p>
+</div>
+  <span class="annot hand tag warn a1">FIELD GUIDE</span>
+  <span class="annot hand a4">BY THE CREW ✓</span>
+</section>
+
+<section class="notes-bg">
+  <span class="bgnote" style="top:6%;right:4%;transform:rotate(-4deg)">REAL LOADS — REAL NUMBERS</span>
+  <span class="bgnote" style="top:38%;right:6%;transform:rotate(3deg)">NO FLUFF, JUST SPECS</span>
+  <span class="bgnote" style="top:70%;right:4%;transform:rotate(-3deg)">FROM THE DISPATCH DESK</span>
+  <div class="wrap">
+  <article class="post prose post-body">
+    <p class="meta">Rigging · By the Badass Logistics crew · December 9, 2026</p>
+    
+    <div class="tldr" id="quick-answer">
+      <span class="tldr-tag hand">// quick answer</span>
+      <p>Moving semiconductor equipment is a three-party job: the tool vendor decides how the tool is prepared, decontaminated, disconnected and requalified; the facility handles utility hookup and cleanroom rules; the rigger handles weight, path and handling. Raised floor loading, shock and tilt indicators, and clean crating are checked before the tool leaves its bay, and the OEM sets every limit.</p>
+    </div>
+    <p>Most machinery moves have one boss: the plant engineer who owns the machine and the schedule. A fab tool move has at least three, and they do not report to each other. The tool vendor owns the tool's condition and its warranty. The facility owns the cleanroom, the subfab and every utility that feeds the bay. The rigging crew owns weight, path and handling. When those three agree on one written sequence, the move is routine. When they find out about each other's requirements on move day, the tool sits on a dock while somebody argues about a gowning rule.</p>
+
+<p>This article covers the rigging and sequencing side. It does not replace the tool manufacturer's relocation procedure. Anything below that touches a limit, a torque, a purge, a tilt angle or a weight is a question for the OEM, and the OEM's number wins every time.</p>
+
+<h2>Who actually runs a semiconductor tool relocation?</h2>
+<p>The tool vendor runs the tool-side steps, the facility runs the room and utilities, and the rigging contractor runs the physical move between them. Splitting the roles that way is not a courtesy, it is how the liability and the warranty are usually structured. The vendor's field service team typically prepares the tool for shipment: taking it down safely, draining or purging what needs draining or purging, securing internal moving parts with the transit hardware the design calls for, and later bringing it back up and requalifying it. The rigger does not open the tool, and should not be asked to.</p>
+<p>The facility side is the part that gets underestimated. Somebody has to disconnect and cap process utilities at the source, which in a fab means the facility's own technicians or a specialist they authorize, not the movers. The same people reconnect and verify at the destination. Facility rules also decide what can enter the cleanroom at all: what a crew wears, what goes through an airlock or a material pass-through, what gets wiped down first, and which doors and elevators are cleared for what size of load.</p>
+<p>The rigger's job is to take the vendor's handling instructions and the facility's entry rules and turn them into a lift and path plan that satisfies both. A <a href="what-is-a-machinery-move-survey">move survey</a> done with all three parties walking the route is where that plan stops being theoretical.</p>
+
+<h2>What happens to the tool before it is rigged?</h2>
+<p>It gets decontaminated, de-energized, disconnected and secured, in that order, by the vendor and the facility, and only then does the rigging crew touch it. Tools that have run process chemistry or hazardous byproducts can carry residues on internal surfaces and in lines. Whether and how a given tool is cleaned, purged and certified safe to handle is a determination for the vendor and the owner's environmental and safety staff, working from the tool's own documentation and the facility's procedures. A rigging crew should receive that clearance in writing before a strap goes on, not a verbal "it's fine."</p>
+<p>The same sequence matters for moving parts. Stages, robots, load-lock mechanisms and anything on a precision motion axis usually need to be locked down with vendor-specified transit hardware before the tool moves an inch. If that hardware was lost at install, finding it, or getting replacements from the OEM, becomes a long-lead item that belongs on the schedule weeks ahead. A tool that is rigged without its transit locks is a tool the vendor may decline to requalify.</p>
+
+<h2>How are cleanroom entry rules handled during the move?</h2>
+<p>By treating the cleanroom as a controlled space with its own access procedure, planned in advance with the facility, and by keeping the tool's path through it as short and as clean as possible. The facility defines the procedure: crew gowning requirements, which tools and equipment may be brought in, cleaning of anything that crosses the boundary, and whether the tool leaves through a dedicated material path or the same one personnel use. The rigging crew follows it as written, including the tedious parts.</p>
+<p>That has equipment consequences. Rigging gear that goes into the cleanroom is usually chosen for the environment: skates, jacks and lifting devices that can be cleaned and that will not shed material or leak fluid, and softer, cleaner slings and covers rather than whatever is on the truck. Fork trucks and pallet jacks that run outdoors do not roll into the bay without the facility's say-so. Some facilities want equipment staged and cleaned in an anteroom; others specify their own transport. Ask, and get the answer in the move plan.</p>
+<p>The tool itself is typically wrapped and sealed by the vendor or per the vendor's instructions, so that its internal surfaces are protected for the trip, and that wrap is not removed until the tool is back inside a controlled space at the destination.</p>
+
+<h2>Can a raised floor take a fab tool?</h2>
+<p>Only if someone has checked it, and the check is against the floor system's rated loads, not against a guess. Many cleanroom and subfab arrangements use a raised or perforated floor over a plenum or a subfab level, and a tool that sits happily at rest can still exceed what the floor is rated for when it is moving on skates or casters, because rolling concentrates weight into small contact patches. Rated static load, rated concentrated load and rated rolling load are different values on the floor manufacturer's data, and the facility's engineers know which values apply to their floor.</p>
+<p>Practically, the route is walked and every panel along it is identified: any with cutouts, any perforated for airflow, any that has been repaired or swapped. Load spreading, in the form of plating or a protective path laid over the panels, is specified by the facility's structural engineer when the rated values are close to the tool's weight. The same logic applies to slab-on-grade bays, elevators and dock plates, where the question is rated capacity versus the real loaded weight, including skates and rigging. The principles are the same ones covered in <a href="floor-loading-for-machinery">floor loading for machinery</a>, with a lower tolerance for improvisation. The <a href="how-to-move-a-data-center">data center move</a> deals with the same raised-floor mechanics for rolling racks; a fab tool is often far less forgiving of a mistake.</p>
+
+<h2>How do you protect a vibration-sensitive tool in transit?</h2>
+<p>With handling that avoids shocks, crating built to the OEM's transit specification, and indicators that record whether it worked. Lithography, metrology and inspection tools in particular depend on precision optics, stages and alignments that were set at the factory or at install. Whether a given tool tolerates being moved on a standard truck, needs air-ride equipment, or has to be partially disassembled is the manufacturer's decision, found in its relocation or shipping documentation.</p>
+<p>Shock and tilt indicators are the standard way to turn "we were careful" into evidence. They go on the tool or crate before it leaves its position, they are checked and photographed at every handoff, and they travel with the paperwork. A tripped indicator is not automatically a damaged tool, but it is a documented event, and the vendor decides what inspection follows. Without the indicator, a hard hit on a dock plate is an argument. With it, it is a record. A related set of concerns for an even more sensitive instrument is laid out in <a href="how-to-move-a-cmm">how to move a CMM</a>.</p>
+<p>The same thinking applies at the destination. A tool that arrives undamaged but is set on a floor that transmits vibration can still fail its requalification, which is why the destination's isolation, whether pads, an isolated pedestal or a dedicated pad in the slab, is verified before the tool is set. The tradeoffs between those approaches are discussed in <a href="vibration-isolators-vs-grouted-anchors">vibration isolators vs grouted anchors</a>.</p>
+
+<h2>How should a fab tool be crated?</h2>
+<p>To the vendor's specification where one exists, and otherwise to a design that supports the tool at its rated lift points, isolates it from shock, and keeps the interior clean. A crate for this kind of equipment is not a pallet and a wrap. Typical elements are a rigid base with defined fork or lifting provisions, internal bracing that holds the tool without loading delicate surfaces, shock-absorbing mounts where the OEM calls for them, and a sealed barrier layer so the tool stays clean through the trip. Desiccant, humidity indicators and similar protection are used where moisture matters, in line with what the OEM requests.</p>
+<p>The crate also has to work for the people handling it. Marked lift points, a stated center of gravity, orientation markings and indicator windows that can be read without opening anything all save time on the dock. Where the tool crosses a border, the crating also has to satisfy the destination's rules on wood packaging; see <a href="export-crating-requirements">export crating requirements</a>. Crating work and clean packing are handled through <a href="../services/crating-packing">crating and packing</a>, and the move of delicate instruments generally falls under <a href="../services/lab-equipment-movers">lab and precision equipment moving</a>.</p>
+
+<h2>How does the move sequence against the tool vendor?</h2>
+<p>Backward from the vendor's requalification slot, with the vendor's field team booked on both ends. Tool vendors schedule their engineers weeks out and often coordinate several customers, so the physical move does not get to pick its own date. The usual order is: vendor and facility approve the plan, the tool is taken down and decontaminated, utilities are disconnected and capped, the tool is secured and wrapped, rigged out and shipped, received into a prepared bay, set and leveled, utilities reconnected by the facility, and the vendor brings it up and requalifies it. Each handoff is a signature, not an assumption.</p>
+<p>Two things routinely slip. The first is a destination that is not ready: the bay is not clean, utilities are not live, or the floor is not verified. The second is a handoff gap, where nobody was assigned to unwrap the tool, check the indicators and sign for it. Both are fixed on paper well before move day. Where a fab move is one piece of a larger relocation, such as an entire line or a bay, the sequencing sits inside a <a href="../services/plant-relocation">plant relocation</a> schedule, and the setting, leveling and anchoring at the destination often involve <a href="../services/millwright-services">millwright services</a> working to the vendor's installation instructions.</p>
+<p>Freight between sites moves through our licensed broker and carrier partners, on equipment the tool vendor's transit requirements call for.</p>
+
+<div class="keyfacts">
+  <h3>Fab tool move checklist</h3>
+  <ul>
+    <li>OEM relocation procedure in hand, and all limits taken from it, not from the crew</li>
+    <li>Written roles: vendor, facility, rigger, with a named contact for each</li>
+    <li>Written decontamination and safe-to-handle clearance before rigging starts</li>
+    <li>Transit locks and hardware confirmed on hand, or ordered from the OEM</li>
+    <li>Cleanroom entry, gowning and equipment rules agreed with the facility</li>
+    <li>Raised floor, elevator and dock rated values checked against the real loaded weight</li>
+    <li>Shock and tilt indicators fitted, photographed, and logged at each handoff</li>
+    <li>Crate built to the OEM specification with marked lift points</li>
+    <li>Destination bay, utilities and isolation verified before delivery</li>
+    <li>Vendor engineers booked for both takedown and requalification</li>
+  </ul>
+</div>
+
+<div class="takeaways">
+  <h3>Bottom line</h3>
+  <ul>
+    <li>Three parties own a fab tool move, and the plan fails where their requirements are not reconciled in writing.</li>
+    <li>Decontamination and takedown come before rigging, and the clearance should be on paper.</li>
+    <li>Check the floor against rolling and concentrated load ratings, with the facility's engineers.</li>
+    <li>Indicators turn careful handling into a record the vendor can act on.</li>
+    <li>Sequence backward from the vendor's requalification slot, not from the truck.</li>
+  </ul>
+</div>
+
+<p>Planning a tool, a bay or a line move and need the rigging side sequenced against your vendor and facility teams? Send the OEM's relocation documentation, the route drawings and your target window and we will build the handling plan. <a href="../contact">Start here</a>.</p>
+    <div class="faq" style="margin-top:40px;">
+      <h2>Frequently asked questions</h2>
+      
+    <details><summary>Who is responsible for decontaminating a semiconductor tool before a move?</summary><div class="a">The tool vendor and the owner's environmental and safety staff, working from the tool's documentation and the facility's procedures. The rigging crew should receive written clearance that the tool is safe to handle before any lifting begins.</div></details>
+    <details><summary>Does the rigging company disconnect and reconnect the tool's utilities?</summary><div class="a">Normally no. Process and facility utilities are disconnected, capped and later reconnected by the facility's technicians or specialists they authorize, and the vendor verifies the tool afterward. The rigger handles weight, path and handling.</div></details>
+    <details><summary>How do you check whether a raised floor can carry a fab tool?</summary><div class="a">Compare the tool's real loaded weight, including skates and rigging, against the floor manufacturer's rated concentrated and rolling loads, with the facility's engineers. Panels with cutouts or perforations are identified, and load spreading is specified where ratings are close.</div></details>
+    <details><summary>What are shock and tilt indicators used for?</summary><div class="a">They record whether a tool or crate exceeded an impact or tilt threshold in transit. They are fitted before the tool leaves its position and checked and photographed at each handoff. The vendor decides what inspection follows if one trips.</div></details>
+    <details><summary>Does a semiconductor tool need air-ride transport?</summary><div class="a">That is the manufacturer's call. The OEM's shipping or relocation documentation states what transport, crating and disassembly the tool requires, and the move plan follows it.</div></details>
+    <details><summary>What usually delays a fab tool relocation?</summary><div class="a">A destination bay that is not ready, vendor engineers who were not booked early enough, and missing transit hardware. All three are schedule items that should be resolved well before move day.</div></details>
+    </div>
+    <div class="related">
+      <strong style="display:block;margin-bottom:12px;font-family:'Anton',sans-serif;font-size:20px;">Keep reading</strong>
+      <a href="how-to-move-a-data-center">How to Move a Data Center</a>
+      <a href="how-to-move-a-cmm">How to Move a CMM</a>
+      <a href="floor-loading-for-machinery">Floor Loading for Machinery</a>
+      <a href="../services/lab-equipment-movers">Lab & Precision Equipment Movers</a>
+    </div>
+  </article>
+</div></section>
+
+<div class="cta-band"><div class="wrap" style="padding-top:56px;padding-bottom:56px;text-align:center;">
+  <h2>Got something that needs rigging?</h2>
+  <p>Tell us what's moving, where it's going, and the deadline. We'll plan the rest.</p>
+  <a class="btn dark" href="../contact">Get a Free Quote</a>
+</div></div>
+<footer><div class="wrap"><div class="cols">
+  <div><h4>Badass Logistics</h4><p style="opacity:.85;max-width:300px;">Riggers first. Every kind of industrial rigging — machinery moving, plant relocation, MRI and medical equipment, crane lifts, millwright work — plus project freight for the jobs we rig, and truck dispatch for owner-operators and fleets.</p></div>
+  <div><h4>Rigging Services</h4><a href="/services/rigging">Industrial Rigging</a><a href="/services/machinery-moving">Machinery Moving</a><a href="/services/plant-relocation">Factory & Plant Relocation</a><a href="/services/machinery-removal">Machinery Removal & Decommissioning</a><a href="/services/mri-medical-equipment-rigging">Medical Equipment & MRI Rigging</a><a href="/services/lab-equipment-movers">Lab & Precision Equipment Movers</a><a href="/services/cnc-machine-movers">CNC Machine Movers</a><a href="/services/printing-press-movers">Printing Press Movers</a><a href="/services/crane-services">Crane & Rigging Services</a><a href="/services/heavy-lift-rigging">Jacking, Skidding & Gantry Lifts</a><a href="/services/millwright-services">Millwright & Machine Installation</a><a href="/services/forklift-loading-unloading">Machinery Loading & Unloading</a><a href="/services/data-center-rigging">Data Center Rigging</a><a href="/services/hvac-chiller-rigging">Chiller, Boiler & HVAC Rigging</a><a href="/services/transformer-generator-rigging">Transformer & Generator Moving</a></div>
+  <div><h4>Project Freight</h4><a href="/services/project-freight">Project Freight</a><a href="/services/container-to-warehouse">Container to Warehouse</a><a href="/services/crating-packing">Industrial Crating & Packing</a><a href="/services/dedicated-lanes">Dedicated Lanes & Project FTL</a><h4 style="margin-top:22px;">Truck Dispatch</h4><a href="/services/truck-dispatch">Truck Dispatch for Trucking Companies</a></div>
+  <div><h4>Company</h4><a href="/about">About Us</a><a href="/locations">Locations</a><a href="/blog/">Blog</a><a href="/rigging-cost-estimator">Cost Estimator</a><a href="/trailer-selector">Trailer Selector</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div>
+</div><div class="covstrip">Coverage: <a href="/locations/texas">Texas</a> · <a href="/locations/california">California</a> · <a href="/locations/florida">Florida</a> · <a href="/locations/georgia">Georgia</a> · <a href="/locations/illinois">Illinois</a> · <a href="/locations/ohio">Ohio</a> · <a href="/locations/pennsylvania">Pennsylvania</a> · <a href="/locations/new-york">New York</a> · <a href="/locations"><strong>All 88 locations →</strong></a></div><div class="footer-nap"><span class="nap-name">Badass Logistics</span><span>1001 S Main St, STE 500, Kalispell, MT 59901</span><span><a href="tel:3072841332">(307) 284-1332</a></span><span><a href="mailto:info@badasslogistics.com">info@badasslogistics.com</a></span></div>
+<div class="legal"><span>© 2022–2026 Badass Logistics. All rights reserved.</span><span class="hand">riggers first. made to move heavy things.</span></div></div></footer>
+
+</body>
+</html>

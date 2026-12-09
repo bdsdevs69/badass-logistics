@@ -3,16 +3,17 @@ module.exports = {
   cat: 'Project Freight',
   hero: 'loads/tarped-flatbed-load-blue-kenworth.jpg',
   date: '2026-09-17',
+  updated: '2026-12-09',
   title: 'Dedicated Freight Lanes: When a Project Needs Its Own Trucks',
   desc: 'Dedicated vs spot vs contract freight explained, when dedicated capacity makes sense for industrial projects, and how to plan a dedicated lane that holds up.',
   dek: 'Booking forty loads one at a time is how a relocation falls behind. Here is how dedicated lanes work and when a project needs one.',
-  tldr: 'A dedicated freight lane reserves truck capacity on a specific route for a set period, instead of buying each load on the spot market. It makes sense when a project has predictable, repeated moves between the same places — plant relocations, phased equipment deliveries, warehouse-to-site runs — and when a late or missing truck costs more than the capacity. Planning a lane means sizing the volume and cadence, matching equipment to the freight, and syncing delivery windows with the crews loading and unloading.',
+  tldr: 'A dedicated freight lane is truck capacity committed to one route for a set period instead of bought load by load. It fits projects with repeated moves between the same sites, such as plant relocations, phased equipment deliveries and warehouse-to-site runs, where a late truck costs more than the capacity. Planning one means sizing volume and cadence, matching equipment to freight, and syncing windows with the loading crews.',
   keywords: 'dedicated freight lanes, dedicated lane, dedicated truckload capacity, spot vs contract freight, project freight, plant relocation trucking',
   body: `
 <p>One load is easy to book. Forty loads between the same two buildings over three weeks is a different problem. Book them one at a time and you get a different truck every day, a different trailer type than the last one, drivers who don't know either site, and arrival times nobody can plan a crew around. That's the problem dedicated lanes solve.</p>
 
-<h2>What is a dedicated freight lane?</h2>
-<p>A dedicated lane is truck capacity committed to a specific route for a defined period. Instead of posting each shipment and taking whatever truck is available at whatever rate the market sets that day, the capacity is arranged up front — a set number of trucks, on a set schedule, running the same origin and destination.</p>
+<h2>What is a dedicated lane in trucking?</h2>
+<p>A dedicated lane in trucking is a fixed route, such as one plant to another or a staging yard to a job site, where truck capacity is committed in advance for a set period instead of being bought load by load. For a shipper or project team, it means the same origin, destination, schedule and kind of equipment every run, arranged up front through our licensed broker and carrier partners, so loads show up when the crews at each end are ready. For the carrier's side of the same arrangement, see <a href="dedicated-lanes-vs-spot-freight.html">dedicated lanes vs spot freight</a>.</p>
 <p>For industrial projects, "dedicated" usually means dedicated to the project: trucks cycling between a plant being emptied and a plant being filled, or between a staging warehouse and a job site, for as long as the project needs them.</p>
 
 <h2>Dedicated vs spot vs contract freight — what's the difference?</h2>
