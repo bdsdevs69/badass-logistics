@@ -3,11 +3,12 @@ module.exports = {
   cat: 'Medical Rigging',
   hero: 'loads/white-glove-crated-equipment-delivery.jpg',
   date: '2026-09-18',
-  title: 'Hospital Equipment Relocation: How a Department Move Runs',
-  desc: 'How hospital equipment relocation actually works: who owns what between OEM, biomed, EHS and the rigger, the sign-offs that gate the move, routes and night windows.',
+  updated: '2026-12-10',
+  title: 'Hospital Equipment Relocation, Reallocation and Removal',
+  desc: 'Hospital equipment relocation, reallocation between departments and sites, and removal of retired equipment: who owns what and the sign-offs that gate each move.',
   dek: 'The rigging is the easy part. What decides whether a hospital move lands on schedule is who owns which piece of it, and which signature is missing at 2am.',
-  tldr: 'A hospital equipment move is won or lost on ownership and sequence, not on rigging. Five parties each own a slice — the OEM, biomed, facilities, EHS and infection control, and the rigging crew — and four documents gate the work: decontamination sign-off, an infection control risk assessment, radiation release for imaging, and a booked elevator embargo.',
-  keywords: 'hospital equipment movers, hospital equipment relocation, healthcare facility move, medical equipment relocation, hospital department move, biomed equipment moving',
+  tldr: 'Hospital equipment relocation covers three jobs: moving to a new room or building, reallocating equipment between departments or sites, and removing retired devices. All run the same sequence: biomed inventory, decontamination sign-off, OEM de-install, rigging, then reinstall and functional check. Four documents gate the work: decontamination, an infection control risk assessment, radiation release and a booked elevator embargo.',
+  keywords: 'reallocation of medical equipment, medical equipment reallocation, hospital equipment removal, healthcare facility relocation, moving a hospital, hospital relocation, hospital equipment movers, hospital equipment relocation, healthcare facility move, medical equipment relocation, hospital department move, biomed equipment moving',
   body: `
 <p>Nothing about a hospital move is hard in isolation. Each individual item has been moved a thousand times before. What makes department relocations go sideways is that five different organizations each own part of the same machine, the building never closes, and one missing signature stops a crew that is already on the clock.</p>
 
@@ -65,6 +66,40 @@ module.exports = {
 <h2>How is the inventory tracked?</h2>
 <p>Off biomed's asset list, item by item, scanned out of the old location and into the new one. Every move is also a retirement decision — a meaningful share of what is in the room is at end of life and should be decommissioned rather than carried across, and deciding that in advance shrinks the job. Anything with a cold chain or a calibration interval gets flagged on the same list, because those two categories are what generate the 6am phone calls. On the disposal side the handling is the same discipline as any <a href="../services/machinery-removal.html">equipment removal and decommissioning</a> job.</p>
 
+
+<h2>How do you reallocate medical equipment between departments or sites?</h2>
+<p>Reallocation of medical equipment means moving a device that is still in service from one department, floor or hospital in a health system to another. It is a smaller job than a facility move, but it carries the same gates, and it adds one question a relocation does not: should this asset move at all. The sequence:</p>
+<ol>
+  <li><strong>Inventory and decision.</strong> Biomed pulls the asset record, service history, age and remaining support life. Anything near end of life is a retirement candidate, not a reallocation candidate.</li>
+  <li><strong>Decontamination.</strong> The releasing department cleans the device and issues the certificate before anyone touches it.</li>
+  <li><strong>De-install.</strong> The OEM or service organization disconnects anything tied to the machine itself, and facilities isolates power, gas and water at the source.</li>
+  <li><strong>Rigging.</strong> The crew moves it along the walked route, by elevator and corridor for an internal move, or crated and loaded for a move between sites. Between-site freight moves through our licensed broker and carrier partners.</li>
+  <li><strong>Reinstall and sign-off.</strong> The receiving room is ready first, the OEM reinstalls and calibrates, and biomed runs the functional check and updates the asset location before the device returns to service.</li>
+</ol>
+<p>Ionizing imaging such as X-ray, CT and fluoroscopy, and anything holding a sealed source, also need the radiation release described above. MRI has no ionizing source, so its gate is magnet and cryogen handling by the OEM. For a single high-value item, the same steps are covered in more detail in <a href="how-to-move-an-mri-machine.html">how to move an MRI machine</a>. For what drives the scope of a move like this, see <a href="how-much-does-it-cost-to-move-medical-equipment.html">what to expect when moving medical equipment</a>.</p>
+
+<h2>What does hospital equipment removal involve?</h2>
+<p>Hospital equipment removal is the de-install and exit of retired devices: end-of-life imaging, sterilizers, lab analyzers and the like. It is rigging work with a disposal decision attached, and the order matters:</p>
+<ul>
+  <li><strong>Decide the destination first.</strong> Resale, manufacturer take-back, redeployment to another site, or recycling. The route out depends on the answer.</li>
+  <li><strong>Clear it clinically.</strong> Decontamination certificate, plus data and media sanitization for anything holding patient information, and radiation release for X-ray, CT and sealed sources.</li>
+  <li><strong>De-install properly.</strong> The OEM or service organization handles anything specialized, for example cryogen and magnet handling on MRI, and facilities caps utilities.</li>
+  <li><strong>Rig out.</strong> Disassemble to what fits the elevator and doorway, protect the route, and load for the receiving party or disposal vendor.</li>
+  <li><strong>Close the paper.</strong> Biomed removes the asset from the register, and the room is handed back made safe.</li>
+</ul>
+<p>The general method is in the <a href="equipment-decommissioning-checklist.html">equipment decommissioning checklist</a> and on the <a href="../services/machinery-removal.html">machinery removal</a> service page.</p>
+
+<h2>How is a whole hospital or healthcare facility moved?</h2>
+<p>Moving a hospital, or a healthcare facility relocation, is a phased program run over months. The equipment side runs in roughly these phases:</p>
+<ol>
+  <li><strong>Plan.</strong> Asset inventory, move versus retire decisions, the ownership matrix, and a schedule built around the destination being ready first.</li>
+  <li><strong>Prepare the destination.</strong> Utilities, anchors, inspections and equipment-room readiness, completed before anything leaves the old site.</li>
+  <li><strong>Move in waves.</strong> Non-clinical and low-risk equipment first, then departments in a planned order, with the heavy fixed equipment (imaging, sterile processing) sequenced around OEM availability.</li>
+  <li><strong>Patient move.</strong> Run by the hospital's clinical teams; rigging stays out of its way and finishes the equipment ahead of it.</li>
+  <li><strong>Close out.</strong> Functional checks, vacated-site de-installs and removals, and the asset register reconciled.</li>
+</ol>
+<p>The rigging and equipment scope is a <a href="../services/plant-relocation.html">facility relocation</a> job with medical-specific gates. See the <a href="plant-relocation-checklist.html">plant relocation checklist</a> for the general framework.</p>
+
 <div class="keyfacts">
   <h3>The pre-move checklist</h3>
   <ul>
@@ -99,14 +134,15 @@ module.exports = {
   faq: [
     { q: 'Who is responsible for de-installing hospital equipment?', a: 'The OEM or a third-party service organization that supports the platform handles de-installation and reinstallation, because the warranty and the calibration depend on it. Facilities handles power, water, medical gas and network; biomed owns the asset inventory and the functional check; and the rigging crew moves components once they are free. Their availability usually sets the date.' },
     { q: 'What sign-offs are needed before hospital equipment can be moved?', a: 'Four: a decontamination certificate for anything leaving a clinical area, an infection control risk assessment permit that sets the barrier class and route, a written radiation release from the physicist or radiation safety officer for imaging and oncology equipment, and a booked elevator embargo. Interim life safety measures get added if egress or fire systems are affected.' },
-    { q: 'Do hospital equipment moves have to happen at night?', a: 'Usually, yes. The department either side of the room being emptied keeps treating patients, and routes through a live hospital cross patient transport during the day. Night and weekend windows are also when an elevator can be embargoed without disrupting clinical operations. The window is booked in advance, not negotiated on the night.' },
-    { q: 'What should be ready at the new location before equipment arrives?', a: 'Everything. Power terminated and inspected, chilled water and medical gas live and tested, network drops pulled and labeled, floor prepared and anchor locations cored, and the room clean to the department’s standard. Moving first and finishing the destination in parallel is how equipment ends up crated in a corridor for a week.' },
-    { q: 'What is the hardest equipment to move in a hospital?', a: 'Sterile processing tends to be the worst — autoclaves and washer-disinfectors are heavy, plumbed, steam-fed and often built into the room. Imaging is close behind because it is anchored, alignment-critical and gated by physics testing. OR booms and lights are structural work rather than equipment work, since they mount into the building steel above the ceiling.' },
     { q: 'What goes wrong most often on hospital relocations?', a: 'Paperwork and surveys, not rigging. A decontamination certificate that was never issued, a destination room that is not powered or inspected, an elevator that takes the weight but not the length, a structurally mounted item nobody surveyed, or an ICRA barrier that was never built. All five are avoidable at the planning stage.' },
+    { q: 'What is reallocation of medical equipment?', a: 'Moving a device that is still in service from one department, floor or site in a health system to another. Biomed decides whether it should move, the department decontaminates it, the OEM or service organization de-installs and reinstalls it, a rigging crew moves it, and biomed runs the functional check before it returns to service.' },
+    { q: 'How does hospital equipment removal work?', a: 'The destination is decided first (resale, take-back, redeployment or recycling), then the equipment is cleared with decontamination, data sanitization and any radiation release, de-installed by the OEM or service organization, rigged out, and removed from the asset register.' },
+    { q: 'How is a hospital or healthcare facility relocated?', a: 'In phases: plan and inventory, prepare the destination, move equipment in waves with imaging and sterile processing sequenced around OEM availability, hand off the patient move to clinical teams, then close out with functional checks, vacated-site removals and register reconciliation.' },
   ],
   related: [
     { h: 'Medical & Imaging Equipment Rigging', u: '../services/mri-medical-equipment-rigging.html' },
     { h: 'How to Move an X-Ray Machine', u: 'how-to-move-an-x-ray-machine.html' },
+    { h: 'Equipment Decommissioning Checklist', u: 'equipment-decommissioning-checklist.html' },
     { h: 'Plant & Facility Relocation', u: '../services/plant-relocation.html' },
     { h: 'Plant Relocation Checklist', u: 'plant-relocation-checklist.html' },
   ],

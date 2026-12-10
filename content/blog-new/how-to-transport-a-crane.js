@@ -3,15 +3,35 @@ module.exports = {
   cat: 'Project Freight',
   hero: 'rigging-crane.jpg',
   date: '2026-10-19',
-  title: 'How to Transport a Crane: Mobilization, Load by Load',
+  updated: '2026-12-10',
+  title: 'How to Transport a Crane: Truck Cranes, Crawlers and Mobilization',
   desc: 'Moving a crane between jobs means breaking it into loads first: boom sections, counterweight, outrigger pads, and the carrier for each one.',
   dek: 'A crane does not travel as one object. It travels as a stack of components that each need their own load, their own rigging, and a receiving site that is ready before the first truck shows up.',
-  tldr: 'Transporting a crane means disassembling it into separate loads first: boom sections, counterweight slabs, outrigger pads, and the carrier or undercarriage, each sized and rigged by its own weight rather than the crane\'s total. Counterweight always ships as its own freight because it is removable ballast with no connections to protect. The receiving site needs ground, laydown space, and a rebuild crew ready before the first load arrives.',
+  tldr: 'Crane mobilization is moving a crane to a job and getting it ready to lift; demobilization is the reverse. Truck and all-terrain cranes drive themselves but shed counterweight and pads; crawler and lattice-boom cranes break into many loads, each sized by its own weight. The receiving site needs ground, laydown space, and a rebuild crew ready first.',
   keywords: 'how to transport a crane, moving a mobile crane, crane mobilization, crane mobilisation, shipping crane components, how to move a crawler crane, crane disassembly for transport, crane counterweight transport',
   body: `
 <p>Nobody drives a crane onto a trailer and drives it off at the other end. Past a certain size, a crane is not one load — it is a boom, a set of counterweight slabs, a pile of outrigger pads, and a carrier or crawler undercarriage, each traveling as its own piece of freight with its own weight, its own rigging, and its own trailer. The crane working a site on Monday was six or eight separate loads on Friday, and it will be six or eight loads again on the way to the next job. Mobilization is the work of taking it apart correctly, moving the pieces, and putting it back together so it lifts exactly the way it did before — and for a crane owner or a rigging crew running one, that breakdown is the actual job, not a detail to wave past on the way to the next site.</p>
 
 <p>This is rigging and planning work, not trucking. The pieces still have to get from one yard to the next, and that movement runs through our licensed broker and carrier partners rather than anything we operate ourselves. What decides whether the mobilization goes well is everything on this side of that line: what comes apart, how it is packaged, what it weighs once it is broken down, and whether the site on the other end is ready for it.</p>
+
+<h2>What does crane mobilization mean?</h2>
+<p>Crane mobilization is everything between a crane sitting in one yard and that crane ready to lift at the next site: breaking it down as far as the move requires, moving the pieces, rebuilding it, and function-checking it. Demobilization is the same job run backwards when the work is done. The terms are used loosely on quotes and schedules, so confirm what is included: teardown, the movement of loads, assembly crane and crew, and the final function check are four separate pieces of work.</p>
+
+<h2>Which cranes drive themselves and which come apart?</h2>
+<p>Truck-mounted, all-terrain, and rough-terrain cranes have their own carrier and engine, so the machine itself rolls to the next job. What changes is how much gets stripped first: counterweight often comes off and ships as its own load, outrigger pads travel separately, and a long boom may be pinned down or removed. Crawler cranes and lattice-boom cranes are different. They do not road-travel as a unit, so they arrive as boom sections, counterweight slabs, jib, upper works, and tracks, each one a load of its own. The rest of this page applies in full to the second group and in part to the first.</p>
+
+<h2>What should you know before moving a truck crane?</h2>
+<ul>
+  <li><strong>What stays on and what comes off.</strong> Confirm with the crane's manual and its owner whether counterweight, boom sections, jib, and outrigger pads travel on the carrier or separately.</li>
+  <li><strong>The real weight and dimensions of each load,</strong> measured or taken from the manufacturer, not estimated from the crane's size.</li>
+  <li><strong>Who moves each piece.</strong> Anything that does not drive itself moves through our licensed broker and carrier partners, and the carrier and equipment owner decide how each load is cleared to travel.</li>
+  <li><strong>The receiving site.</strong> Ground at the setup location, room to extend outriggers, and overhead clearance at the gate and on the way in.</li>
+  <li><strong>Who rebuilds it.</strong> An assembly crane, a crew, and the teardown log should be ready before the first load arrives.</li>
+  <li><strong>The function check.</strong> Plan time for boom, swing, outrigger, and load-moment checks before the first real pick.</li>
+</ul>
+
+<h2>How is a crane relocated within a site?</h2>
+<p>Crane relocation inside one site is a smaller version of the same planning. A crawler crane can usually walk on its tracks, often with the boom lowered and shortened, but only over ground that was checked for the crane's bearing pressure along the whole path, not just at the destination. Soft fill, buried utilities, and slopes along the route are the usual problems. Mats are laid under the tracks or outriggers where the ground cannot be confirmed; the sizing logic is covered in <a href="crane-mats-and-ground-bearing-pressure.html">crane mats and ground bearing pressure</a>. A truck crane relocating within a site is usually re-set on outriggers over fresh mats at each new position.</p>
 
 <h2>What comes off a crane before it travels?</h2>
 <p>The boom, the counterweight, and the outrigger pads come off first, and on a crawler crane the upper works separate from the tracks as well. How far the breakdown goes depends on the crane and the move: a smaller rough-terrain or all-terrain crane traveling a short distance between jobs might retract its boom, pin the sections, and roll on its own wheels with counterweight left on; a large crawler crane moving any real distance comes apart almost entirely, because its working weight with full counterweight and a long boom is nowhere close to what any single trailer can carry.</p>
@@ -69,14 +89,15 @@ module.exports = {
 `,
   faq: [
     { q: 'How do you transport a crane between job sites?', a: 'By breaking it into separate loads before anything moves — boom sections, counterweight slabs, outrigger pads, and on a crawler crane the undercarriage and upper works all come apart and ship individually, each sized to its own weight and dimensions rather than the crane\'s total. The pieces then move load by load through a carrier, and get rebuilt at the destination in reverse order from how they were taken apart.' },
+    { q: 'What does crane mobilization mean?', a: 'It is the full job of getting a crane ready to lift at a new site: teardown as far as the move requires, moving the pieces, rebuilding, and a function check. Demobilization is the same process in reverse at the end of the job.' },
+    { q: 'Can a truck crane drive to the next job as it is?', a: 'A truck or all-terrain crane has its own carrier, so the machine itself rolls, but counterweight, outrigger pads, and sometimes boom sections are often stripped and moved as separate loads. Confirm what stays on with the crane owner and the manual.' },
     { q: 'Why does crane counterweight have to ship separately?', a: 'Because it is dead ballast with no structural or hydraulic connections to protect, which makes it the easiest major component to pull off and also usually the heaviest single thing on the crane. Counterweight gets split across two or more loads so each trailer\'s axle distribution stays clean, and because it is added back last during reassembly in the sequence that keeps the crane stable while the boom goes up.' },
     { q: 'How many truckloads does it take to move a crane?', a: 'It depends entirely on the individual weight and dimensions of each component once the crane is broken down, not on the crane\'s total operating weight. A mid-size crane might move on four or five loads; a large crawler crane with a long boom and full counterweight commonly breaks into a dozen or more once every boom section, counterweight slab grouping, outrigger pad set, and undercarriage piece is accounted for separately.' },
     { q: 'What does a site need ready before a crane arrives for reassembly?', a: 'Confirmed ground bearing capacity at the actual setup location, a laydown area large enough to lay out boom sections in build order, a crane or gantry and crew on site to do the rebuild, clear access for each incoming load, and the pin and assembly log from the teardown. A crane that arrives to an unready site sits disassembled, which is the costliest way for it to spend a day.' },
-    { q: 'Does the crane owner or the rigging crew handle transport compliance on a component?', a: 'The crane\'s owner and the carrier moving that load — that call sits outside the rigging scope. The breakdown crew\'s job is to hand over an accurate, confirmed weight and dimension for every piece, not to carry any part of the transport paperwork itself.' },
-    { q: 'In what order is a crane reassembled after it is mobilized?', a: 'In reverse of how it was taken apart: undercarriage or carrier first, the upper works and boom base next, boom sections built outward from the base rather than from the tip, and counterweight added last in the sequence the manufacturer specifies. A full function check — boom motion, swing, outriggers or tracks, and the load moment system, all with nothing on the hook — comes before the crane picks anything for real.' },
   ],
   related: [
     { h: 'Crane Rental vs Rigging Company', u: 'crane-rental-vs-rigging-company.html' },
+    { h: 'Crane Mats and Ground Bearing Pressure', u: 'crane-mats-and-ground-bearing-pressure.html' },
     { h: 'What Is a Critical Lift?', u: 'what-is-a-critical-lift.html' },
     { h: 'Jacking and Skidding Explained', u: 'jacking-and-skidding-explained.html' },
     { h: 'Crane Services', u: '../services/crane-services.html' },
