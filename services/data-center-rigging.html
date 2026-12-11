@@ -25,6 +25,15 @@
   gtag('js', new Date());
   gtag('config', 'AW-18295250442');
 </script>
+<!-- Keeps the ad click measurable on these pages. form-guard.js stores the
+     gclid in sessionStorage so an enquiry submitted two pages later on
+     /contact still carries it into the ops portal; without it a visitor who
+     lands here off an ad and converts on /contact is recorded as 'direct'.
+     call-tracking.js counts a tap on the phone number as the "Phone tap on
+     website" conversion, and must load after the gtag block above. Neither
+     script needs a form on the page. -->
+<script src="/assets/form-guard.js" defer></script>
+<script src="/assets/call-tracking.js" defer></script>
 <link rel="sitemap" type="application/xml" href="https://badasslogistics.com/sitemap.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
