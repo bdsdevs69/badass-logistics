@@ -348,10 +348,15 @@ const POSTS = [
     cat: 'Rigging',
     hero: 'loads/load-machine-loadout.jpg',
     date: '2026-06-10',
+    updated: '2026-12-14',
     title: 'How to Move a CNC Machine Without Wrecking It',
     desc: 'Moving a CNC machine or machining center: OEM prep, rigging with toe jacks and skates, why you never lift from the wrong points, transport on air-ride, and re-leveling at the destination.',
-    dek: 'A CNC machine is a precision instrument that weighs as much as a truck. Moving one is equal parts paperwork, physics, and patience.',
+    dek: 'A CNC machine is a precision instrument that can weigh as much as a loaded truck. Moving one is equal parts paperwork, physics, and patience.',
+    tldr: 'To move a CNC machine: drain fluids and lock every axis in its transport position, rig it only from the manufacturer\'s lift points with toe jacks and skates, haul it as project freight on air-ride equipment through licensed broker and carrier partners, then set it, re-level it to the builder\'s spec, and requalify it with a test cut before production. CNC routers and plasma tables follow the same sequence with their own gantry, rail, and slat-bed details.',
+    keywords: 'how to move a CNC machine, hauling a CNC machine, moving a CNC router, moving a plasma table, CNC machine relocation, CNC re-leveling after move',
     body: `
+<p><strong>Short answer:</strong> you move a CNC machine by prepping and locking it to the manufacturer's procedure, rigging it from its designated lift points, hauling it on air-ride equipment, and re-leveling and requalifying it at the destination. The sections below cover each step, including CNC routers and plasma tables. For budgeting, see <a href="how-much-does-it-cost-to-move-a-cnc-machine.html">what it costs to move a CNC machine</a>.</p>
+
 <p>A CNC machine is the worst combination of properties a load can have: extremely heavy (5,000 to 60,000+ lbs), top-heavy with a high center of gravity, full of precision-ground surfaces that hold tolerances in ten-thousandths — and usually parked in the middle of a working shop with 30 inches of clearance on either side. This is precisely the job <a href="what-is-industrial-rigging.html">industrial rigging</a> exists for.</p>
 
 <h2>Before anything moves: machine prep</h2>
@@ -375,14 +380,47 @@ const POSTS = [
   <p>Weight and C.G. from the manual, not a guess · doorway and path clearances measured to the inch · floor capacity along the route · lift points per the OEM · transport on air-ride only · re-level at destination to the builder's spec before first cut.</p>
 </div>
 
-<h2>Transport and reinstallation</h2>
-<p>Machining centers ride <strong>air-ride trailers</strong>, tarped or shrink-wrapped against weather, often with shock indicators on the crate. Moves between facilities run as <a href="../services/project-freight.html">project freight</a>, timed so the rigging crew is waiting when the truck arrives. At the destination the process reverses — skate in, set on the new pad, then <strong>level to the manufacturer's spec</strong> and recommission. Leveling isn't cosmetic: machine geometry, circularity, and positioning accuracy all start from a level casting.</p>
+<h2>How do you move a CNC router or plasma table?</h2>
+<p>Routers and plasma tables are lighter than a machining center, but they are long, wide, and built from welded frames that are easy to rack. The sequence is the same; the details change:</p>
+<ul>
+  <li><strong>Gantry and rails.</strong> Park the gantry at the position the manual gives for transport and lock it. Rails and rack-and-pinion drives are the reference for the whole machine, so protect them from impact and from anything resting on them.</li>
+  <li><strong>Sectional beds.</strong> Many large routers and plasma tables ship in sections. Match-mark every joint, photograph the bed and rail alignment before teardown, and bag and label the hardware. Reassembly is where accuracy is won or lost.</li>
+  <li><strong>Water tables, slats, and dust collection.</strong> Drain and dry water tables, pull the slats and the slag, and disconnect the dust collector, vacuum pump, and torch height control as separate items. Loose slats and consoles ride crated, not inside the machine.</li>
+  <li><strong>Controller and cabling.</strong> Tag every cable at both ends, remove the console or pendant, and crate it. Plasma power supplies, chillers, and air dryers travel as their own pieces.</li>
+  <li><strong>Lifting.</strong> Long frames flex. Use a spreader bar or the frame points in the manual, never the rails, gantry beam, or sheet metal. Many routers move well on skates and toe jacks; larger tables may need a gantry or crane pick.</li>
+</ul>
 
-<p>One crew that rigs it out, hauls it, and sets it back down — that's the whole point of doing <a href="../services/rigging.html">rigging</a> and transport under one roof. Moving a VMC, lathe, or a whole machine shop? <a href="../contact.html">Send us the model list and both floor plans</a> — we'll plan the move machine by machine.</p>
+<h2>Plant-to-plant moves versus in-plant moves</h2>
+<p>An <strong>in-plant move</strong> (across the shop or to another bay) is a rigging job only: prep, lift, skate along a floor-load-checked route, set, and level. There is no trailer, but the same prep applies, because axes slide on a skate just as they do on a truck.</p>
+<p>A <strong>plant-to-plant move</strong> adds freight. Both ends need planning: dock or ground-level loadout, door and aisle clearances, and floor capacity at the new site. Rigging crews are scheduled at pickup and delivery so the machine is never sitting on a trailer waiting for someone to set it.</p>
+
+<h2>How is a CNC machine hauled between sites?</h2>
+<p>Hauling is project freight, booked through our licensed broker and carrier partners. For precision machines the equipment matters:</p>
+<ul>
+  <li><strong>Air-ride equipment</strong> reduces the shock loads that reach spindle bearings, ways, and ballscrews. Smaller routers and tables can ship crated or on pallets in enclosed equipment.</li>
+  <li><strong>Blocking and securement</strong> goes through the base or the builder's tie-down points, never over the spindle head, gantry, rails, or ways. Wrap and tarp the machine against road film and rain.</li>
+  <li><strong>Shipped dimensions</strong>, including the skate or crate, set the equipment type and the route. Confirm them before the carrier is chosen.</li>
+  <li><strong>Condition photos</strong> at pickup and delivery settle questions before they become disputes.</li>
+</ul>
+
+<h2>Re-leveling and recommissioning after the move</h2>
+<p>Setting the machine on its pad is the start of installation, not the end. A typical sequence:</p>
+<ol>
+  <li>Verify the foundation meets the builder's requirements, and set the machine on the specified pads or mounts. See <a href="machine-foundations-and-grouting.html">machine foundations and grouting</a>.</li>
+  <li>Level with precision machinist or electronic levels on machined reference surfaces, in both axes. A twisted base changes the machine's geometry without damaging a single part. See <a href="machine-leveling-and-alignment.html">machine leveling and alignment</a>.</li>
+  <li>Remove shipping brackets and blocking, reconnect power, air, and coolant through a qualified electrician, and bring the controller up.</li>
+  <li>Check geometry (tram the spindle, check squareness, run a ballbar or laser where the work requires it) and run a test cut in your actual material.</li>
+  <li>Recheck level after the floor and machine settle, typically after a couple of weeks of running.</li>
+</ol>
+<p>A millwright or OEM service technician usually owns the final requalification. We coordinate the rigging and placement so the machine lands where they need it.</p>
+
+<p>One plan covers the <a href="../services/rigging.html">rigging</a> out, the freight arranged through our licensed broker and carrier partners, and the set-down at the other end. Moving a VMC, lathe, or a whole machine shop? <a href="../contact.html">Send us the model list and both floor plans</a> — we'll plan the move machine by machine.</p>
 `,
     faq: [
-      { q: 'How much does it cost to move a CNC machine?', a: 'Drivers are machine weight and size, rigging complexity at both ends (clearances, floor capacity, crane vs. skate), distance, and OEM prep requirements. A small VMC across town is a different job than a 40,000-lb horizontal machining center across the country — send the model and both site layouts for a real number.' },
+      { q: 'How much does it cost to move a CNC machine?', a: 'It depends on the machine, both sites and the distance — the full breakdown is in our guide to what it costs to move a CNC machine. Send the model and both site layouts for a real quote.' },
       { q: 'Can I move a CNC machine with a forklift?', a: 'Only if the manual explicitly allows fork lifting at designated points and the truck has the capacity at that load center — many machines are too heavy, too top-heavy, or have no safe fork pockets. Lifting from the wrong points can permanently distort machine geometry.' },
+      { q: 'Can a CNC router or plasma table be moved in one piece?', a: 'Small and mid-size routers often can, on skates and toe jacks, with the gantry locked. Large routers and plasma tables usually come apart in sections along the bed joints. Match-mark and photograph every joint so the rail alignment can be restored on reassembly.' },
+      { q: 'Do I need a truck to move a CNC machine between plants?', a: 'Yes. Plant-to-plant moves ship as project freight, arranged through our licensed broker and carrier partners, on air-ride equipment for precision machines, with rigging at both ends.' },
       { q: 'Does a CNC machine need to be re-leveled after a move?', a: 'Yes, always. The machine must be set on its new foundation and leveled to the builder\'s specification before cutting — geometry, accuracy, and repeatability all depend on it. Plan for leveling and recommissioning time in the move schedule.' },
     ],
     related: [
