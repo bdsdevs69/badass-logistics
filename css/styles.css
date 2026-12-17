@@ -459,3 +459,12 @@ nav.main .nav-drop .drop a:hover { background: var(--yellow); color: var(--ink);
 .towns-table tbody tr:last-child td { border-bottom: 0; }
 .towns-table tbody tr:nth-child(odd) td { background: var(--cream-2); }
 @media (max-width: 600px) { .towns-table { font-size: 14px; } .towns-table th, .towns-table td { padding: 7px 10px; } }
+
+/* Comparison table inside field guides. Cells wrap, so it fits a phone without scrolling. */
+.compare { width: 100%; margin: 20px 0; border-collapse: collapse; font-size: 15px; line-height: 1.45; background: var(--white); border: 3px solid var(--ink); box-shadow: var(--shadow); }
+.compare th, .compare td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--grid-bold); overflow-wrap: break-word; }
+.compare th { font-family: "Anton", sans-serif; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; font-size: 13px; background: var(--yellow); border-bottom: 3px solid var(--ink); }
+.compare td:first-child { font-weight: 700; }
+.compare tbody tr:last-child td { border-bottom: 0; }
+.compare tbody tr:nth-child(odd) td { background: var(--cream-2); }
+@media (max-width: 600px) { .compare { font-size: 13.5px; } .compare th, .compare td { padding: 7px 8px; } }
