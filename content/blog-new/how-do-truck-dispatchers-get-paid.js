@@ -3,77 +3,85 @@ module.exports = {
   cat: 'Dispatch',
   hero: 'dispatch-agent.jpg',
   date: '2026-09-17',
-  updated: '2026-11-29',
-  title: 'How Do Truck Dispatchers Get Paid? Pricing Models Explained for Fleets',
-  desc: 'How truck dispatch services get paid — percentage of gross, flat per-truck fees, and hybrid models — plus what the fee should include and red flags.',
-  dek: 'Before you sign with a dispatch service, know exactly how they make money, what the fee covers, and who else might be paying them.',
-  tldr: 'Independent truck dispatch services are usually paid by the carrier, most commonly as a percentage of each load\'s gross revenue or as a flat weekly fee per truck, with some offering hybrid or tiered pricing for larger fleets. What matters as much as the model is scope — whether the fee covers only booking loads or also broker setups, rate cons, check calls, detention claims, and billing — and whether the dispatcher is paid by anyone else, such as brokers, which can create a conflict of interest.',
-  keywords: 'how do truck dispatchers get paid, truck dispatch fees, dispatch service pricing, fleet dispatch cost, truck dispatcher percentage, dispatch services for trucking companies',
+  updated: '2026-12-21',
+  title: 'How Do Truck Dispatchers Get Paid? Pay Models Explained',
+  desc: 'How do truck dispatchers get paid? Per load, a weekly flat fee, or a share of gross, how independent and company dispatchers differ, and what the carrier gets.',
+  dek: 'Before you sign with a dispatcher, know how they make money, what that pay covers, and who else might be paying them.',
+  tldr: 'A company dispatcher is paid a wage or salary. An independent dispatcher or dispatch service is paid by the carrier, usually per load, as a flat weekly fee per truck, or as a share of the gross on each load it books. What the pay covers, and whether anyone else also pays the dispatcher, matters more than the model.',
+  keywords: 'how do truck dispatchers get paid, how do dispatchers get paid, how do freight dispatchers get paid, how dispatchers make money, dispatcher revenue model, what does a truck dispatcher do, dispatch service cost',
   body: `
-<p>If you run a trucking company, a dispatch service is either a cost center that pays for itself or an expense that quietly eats your margin. The difference is usually hidden in how the dispatcher gets paid and what that payment actually covers.</p>
+<p><strong>Short answer:</strong> a truck dispatcher is paid by the carrier, not by the broker or shipper. An in-house dispatcher draws a wage or salary. An independent dispatcher or dispatch service charges the carrier per load, a flat weekly fee per truck, or a share of the gross on the loads it books, and some mix the models. The model changes how risk and incentives are split. It does not change who should be paying.</p>
+
+<h2>What does a truck dispatcher do?</h2>
+<p>Truck dispatching is the work of keeping a truck loaded and moving: finding freight, negotiating rates with brokers and shippers, planning lanes around the driver's hours, handling paperwork, and watching each load until it is delivered and invoiced. The pay models below all compensate that same job, whether it sits inside your company or with an outside service.</p>
 
 <h2>How do independent truck dispatchers get paid?</h2>
-<p>Independent dispatch services are typically paid by the carrier they work for. The most common models are:</p>
+<p>Independent dispatchers and dispatch services work for the carrier and are paid by the carrier. The common models are:</p>
 <div class="keyfacts">
-  <h3>Common dispatch pricing models</h3>
+  <h3>Common dispatcher pay models</h3>
   <ul>
-    <li><strong>Percentage of gross</strong> — the dispatcher earns a percentage of each load's revenue. Their pay rises with your rates, which aligns incentives on price.</li>
-    <li><strong>Flat weekly fee per truck</strong> — a fixed charge per power unit per week, regardless of load count. Predictable, and often attractive for larger or steadier fleets.</li>
-    <li><strong>Hybrid or tiered</strong> — a base fee plus a smaller percentage, or rates that step down as the fleet grows.</li>
+    <li><strong>Per load</strong> — a set charge each time a load is booked and completed. Simple to follow and easy to compare against what a single load earns.</li>
+    <li><strong>Flat weekly fee per truck</strong> — a fixed charge per power unit per week, regardless of load count. Predictable, and often a good fit for steady lanes.</li>
+    <li><strong>Share of gross</strong> — the dispatcher earns a share of each load's revenue, so their pay rises when your rate rises. It aligns incentives on price, and it costs more as revenue grows.</li>
+    <li><strong>Hybrid or tiered</strong> — a base fee plus a smaller share, or terms that change as the number of trucks grows.</li>
   </ul>
 </div>
-<p>Pricing varies widely by equipment type, freight, region, and how much back-office work is included, so compare offers on scope, not just the headline number.</p>
+<p>Terms vary with equipment, freight, region, and how much back-office work is included. Compare offers on scope first and the headline number second.</p>
 
-<h2>Which dispatch pricing model is better for a fleet?</h2>
-<p>There's no universal answer. A percentage model rewards the dispatcher for higher rates but costs more as revenue climbs. A flat per-truck fee is predictable but doesn't directly tie the dispatcher's pay to rate quality. For fleets with several trucks running steady lanes, per-truck or tiered pricing often becomes more attractive; for fleets with volatile freight, a percentage can be easier to live with. Model both against your actual weekly gross before deciding.</p>
+<h2>How do company dispatchers get paid?</h2>
+<p>A dispatcher employed by a carrier or fleet is paid like any other employee: an hourly wage or salary, and in some companies a bonus tied to the fleet's results. The carrier carries the cost whether trucks are busy or idle, and must also cover nights, weekends, and time off. Independent dispatch moves that cost from a fixed payroll line to a fee that tracks the work or the freight.</p>
 
-<h2>What should a dispatch fee include?</h2>
-<p>Two dispatch services charging the same can deliver very different work. Ask for the scope in writing:</p>
+<h2>How do dispatchers make money, and who pays them?</h2>
+<p>The clean revenue model is simple: the carrier pays the dispatcher for work done on the carrier's behalf. Trouble starts when a dispatcher also takes money from the other side of the load. If a dispatcher is compensated by brokers or shippers for the freight it books, its incentives may not line up with yours, and it blurs the line between dispatching and brokering freight. Ask directly who pays them. For the legal and practical difference, see <a href="truck-dispatcher-vs-freight-broker.html">truck dispatcher vs freight broker</a>.</p>
+
+<h2>Which dispatch pay model is better for a fleet or owner-operator?</h2>
+<p>There is no universal answer. A share-of-gross model rewards the dispatcher for stronger rates but grows more costly as revenue climbs. A flat per-truck fee is predictable but does not tie the dispatcher's pay to rate quality. A per-load model suits an owner-operator who runs irregularly. Fleets on steady lanes often prefer flat or tiered terms, while fleets with volatile freight may find a share easier to live with. Model each option against your own weekly gross before deciding.</p>
+
+<h2>What does the carrier get for the dispatch fee?</h2>
+<p>Two services with the same pay model can deliver very different work. Ask for the scope in writing:</p>
 <ul>
-  <li>Freight sourcing and lane planning across your trucks</li>
+  <li>Freight sourcing and lane planning for semi, hotshot, and 26-foot box trucks</li>
   <li>Rate negotiation on every load</li>
   <li>Broker and shipper setup packets</li>
   <li>Rate confirmation review</li>
   <li>Check calls and tracking updates</li>
-  <li>Detention, layover, and TONU documentation and pursuit</li>
+  <li>Detention, layover, and TONU documentation and follow-up</li>
   <li>BOL and POD collection and invoice packets</li>
   <li>Factoring submissions</li>
   <li>Compliance documents kept current (insurance certificates, W-9, authority letters)</li>
 </ul>
 <p>If a service only books loads, the rest of that work lands back on your office.</p>
 
-<h2>Can a dispatcher be paid by brokers too?</h2>
-<p>A dispatcher who works for your company should be paid by your company. If a dispatcher also receives compensation from brokers or shippers for the loads they book, their incentives may not line up with yours, and it may raise questions about whether they're operating as a broker. Ask directly who pays them. For more on the difference, see <a href="truck-dispatcher-vs-freight-broker.html">truck dispatcher vs freight broker</a>.</p>
-
 <h2>What are red flags in dispatch contracts?</h2>
 <ul>
-  <li>Forced dispatch — loads booked without your approval, or penalties for declining</li>
+  <li>Forced dispatch: loads booked without your approval, or penalties for declining</li>
   <li>Unclear or unwritten scope</li>
   <li>Long lock-in periods with hard exit terms</li>
   <li>Requests for control of your authority or accounts beyond what the work needs</li>
-  <li>Guaranteed revenue numbers before they know your lanes and equipment</li>
+  <li>Guaranteed revenue before they know your lanes and equipment</li>
   <li>Vague answers about who else pays them</li>
 </ul>
 
 <h2>Is outsourced dispatch worth it for a small fleet?</h2>
-<p>For many fleets in the four-to-twenty truck range, outsourcing costs less than building an in-house desk with coverage for nights, weekends, and time off — and it can bring freight relationships a small carrier doesn't have. The math depends on your freight and how much back-office work the service truly takes on. Our guide to <a href="truck-dispatch-for-small-fleets.html">truck dispatch for small fleets</a> walks through the decision.</p>
+<p>For many small fleets, outsourcing costs less than building an in-house desk with coverage for nights, weekends, and time off, and it can bring freight relationships a small carrier does not have. The answer depends on your freight and how much back-office work the service truly takes on. Our guide to <a href="truck-dispatch-for-small-fleets.html">truck dispatch for small fleets</a> walks through the decision.</p>
 
 <div class="takeaways">
   <h3>Bottom line</h3>
   <ul>
-    <li>Dispatchers are usually paid by the carrier: percentage of gross, flat per truck, or hybrid.</li>
-    <li>Scope matters as much as price. Get the included work in writing.</li>
+    <li>Company dispatchers draw a wage; independent dispatchers are paid by the carrier per load, per truck per week, or as a share of gross.</li>
+    <li>Scope matters as much as the model. Get the included work in writing.</li>
     <li>Ask who else pays them, and never accept forced dispatch.</li>
   </ul>
 </div>
 
-<p>Running one truck or a fleet? See our <a href="../services/truck-dispatch.html">truck dispatch for owner-operators and fleets</a> — there is no setup or upfront fee, and pricing is discussed on an onboarding call once we know your trucks.</p>
+<p>Running one truck or a fleet? Our <a href="../services/truck-dispatch.html">truck dispatch for owner-operators and fleets</a> is for carriers with MC authority active 90 days or more. There is no setup or upfront fee, and terms are discussed on an onboarding call once we know your trucks. Questions? Call (307) 284-1332.</p>
 `,
   faq: [
-    { q: 'How do truck dispatchers get paid?', a: 'Independent dispatch services are usually paid by the carrier, commonly as a percentage of each load\'s gross revenue, a flat weekly fee per truck, or a hybrid of the two.' },
-    { q: 'Is a percentage or flat fee better for truck dispatch?', a: 'It depends on your fleet and freight. Percentage pricing ties the dispatcher\'s pay to your rates; flat per-truck pricing is more predictable. Model both against your real weekly revenue.' },
-    { q: 'Should a dispatcher be paid by brokers?', a: 'A dispatcher working for your company should be paid by your company. Payments from brokers or shippers can create conflicts of interest and raise questions about their role.' },
-    { q: 'What does a truck dispatch fee usually include?', a: 'It varies. Good services include freight sourcing, rate negotiation, broker setups, rate con review, check calls, detention claims, and billing paperwork. Always confirm scope in writing.' },
+    { q: 'How do truck dispatchers get paid?', a: 'Company dispatchers are paid a wage or salary. Independent dispatchers and dispatch services are paid by the carrier, usually per load, as a flat weekly fee per truck, or as a share of the gross on the loads they book.' },
+    { q: 'How do freight dispatchers get paid?', a: 'The same way: an employed dispatcher draws a wage, and an independent one is paid by the carrier under a per-load, flat per-truck, share-of-gross, or hybrid arrangement.' },
+    { q: 'How do dispatchers make money?', a: 'By charging the carrier for the work of finding, booking, and managing loads. A dispatcher that is also paid by brokers or shippers can have a conflict of interest, so ask who pays them.' },
+    { q: 'Is a flat fee or a share of gross better for truck dispatch?', a: 'It depends on your freight. A share ties the dispatcher\'s pay to your rates; a flat per-truck fee is more predictable. Model both against your real weekly revenue.' },
+    { q: 'What does a truck dispatch fee usually include?', a: 'It varies. Good services include freight sourcing, rate negotiation, broker setups, rate con review, check calls, detention follow-up, and billing paperwork. Confirm scope in writing.' },
   ],
   related: [
     { h: 'Truck Dispatch for Trucking Companies', u: '../services/truck-dispatch.html' },
