@@ -284,6 +284,7 @@ const POSTS = [
     cat: 'Freight & Trucking',
     hero: 'loads/load-reels-container.jpg',
     date: '2026-06-10',
+    updated: '2026-12-09',
     title: 'What Is Drayage? Container Trucking From Port to Door, Explained',
     desc: 'Drayage is the short-haul truck move that gets shipping containers from ports and rail ramps to warehouses. How it works, what per diem and demurrage really mean, and how to avoid the fees.',
     dek: 'Your container crossed the ocean. The last stretch, from the port or rail ramp to your dock, is where the clocks and fees live.',
@@ -500,60 +501,117 @@ const POSTS = [
     cat: 'Specialized Freight',
     hero: 'loads/crating-shrink-wrap-electrical-equipment.jpg',
     date: '2026-07-01',
-    title: 'White-Glove Freight and Custom Crating, Explained',
-    desc: 'Sensitive, high-value, or fragile equipment does not ship on a standard pallet and a prayer. White-glove freight means custom crating, cushioning, enclosed air-ride transport, and hand placement at the far end. Here is what you are actually paying for.',
-    dek: 'When "it got there" is not good enough. Custom crating, cushioning, air-ride, and a careful set-down — how fragile, high-value freight actually ships.',
-    tldr: 'White-glove freight is a service level, not a truck: fragile or high-value equipment gets custom crating and cushioning, shrink-wrap and moisture protection, enclosed air-ride transport, and hand placement (curbside, inside, or to the exact spot) at delivery — with the packaging engineered to the item, not stuffed into a standard box.',
-    keywords: 'white glove freight, custom crating, shrink wrap freight, fragile equipment shipping, inside delivery, air ride transport',
+    updated: '2026-12-28',
+    title: 'White-Glove Freight and Custom Crating for Ground Transport',
+    desc: 'Ground transportation crating explained: skid vs crate, blocking inside the box, air-ride, and what white-glove freight adds for fragile machine components.',
+    dek: 'When arriving is not good enough. How fragile, high-value equipment gets skidded, crated, and set down when it travels by truck.',
+    tldr: 'Ground transportation crating is packaging built to survive braking, cornering, road vibration, and forklift handling on a truck move. Depending on the item, that means a skid and wrap, an open crate, or a fully enclosed crate, with the equipment anchored and cushioned inside. White-glove freight adds careful transport and placement beyond the loading dock.',
+    keywords: 'ground transportation crating, white glove freight, white glove packaging, custom crating, skidded shipment, skid cargo, air ride transport',
     body: `
-<p>Some freight cannot ride on a standard pallet wrapped in a few turns of stretch film. A sensitive electrical cabinet, a piece of lab equipment, a control console — anything fragile, precise, or expensive needs packaging built for it and handling that treats it like it matters. That service level has a name: <strong>white-glove freight</strong>. Here is what it actually includes.</p>
+<p>Crating for a truck move has one job: get a fragile or high-value item through braking, turns, road vibration, and every lift along the way in the condition it left. Some items only need a solid skid and a good wrap. Others need a fully enclosed crate with the equipment anchored and cushioned inside. <strong>White-glove freight</strong> is the service level around that packaging: more protection, more careful handling, and placement that does not stop at the dock.</p>
 
 <figure>
   <img src="../assets/img/loads/crating-shrink-wrap-electrical-equipment.jpg" alt="Badass Logistics crew member shrink-wrapping and crating a sensitive electrical enclosure before loading for transport" loading="lazy" width="600" height="800">
-  <figcaption>Custom crating in progress — the enclosure is wrapped and cased to its shape before it ever sees a truck.</figcaption>
+  <figcaption>Wrapping in progress: cabinets and crated components get stretch film at the curb.</figcaption>
 </figure>
+
+<h2>Ground transportation crating: what changes on a truck?</h2>
+<p>A crate is designed around the trip it has to survive, and a truck trip is not the same as an ocean or air shipment.</p>
+<ul>
+  <li><strong>Ground.</strong> The main hazards are hard braking, lane changes and curves, continuous vibration, potholes and dock transitions, and forklift or pallet jack handling. The design priorities are a strong base, solid anchoring, cushioning where the item is delicate, and enough weather protection for the trailer type.</li>
+  <li><strong>Export by sea.</strong> Longer transit, humidity swings, and more handoffs push the design toward sealed moisture barriers and desiccant. Solid wood packaging in international trade also generally has to meet ISPM 15. Our <a href="export-crating-requirements.html">export crating guide</a> covers that.</li>
+  <li><strong>Air.</strong> Crate weight and outside dimensions matter much more, because they affect what can be loaded and how it is billed. The carrier or forwarder sets the limits, so get them before anything is built.</li>
+</ul>
+<p>A domestic truck move within the United States does not normally call for ISPM 15 stamped lumber. If there is any chance the crate will later leave the country, say so before it is built.</p>
+
+<h2>What is a skidded shipment? Skid vs. crate</h2>
+<p>A <strong>skidded shipment</strong> is freight fastened to a skid: a base with runners that lets a forklift get underneath and keeps the item off the floor. Skid cargo has a foundation but no walls. A crate adds an enclosure around that foundation. The usual choices look like this.</p>
+<ul>
+  <li><strong>Skid and wrap.</strong> Suits rugged equipment with a sturdy frame that will not be bumped from the sides or have anything set against it. The item is bolted or banded to the base and wrapped against dust and moisture.</li>
+  <li><strong>Open or slatted crate.</strong> A framed structure that guards against contact and gives handlers something to work around, while leaving the contents visible. It does little against weather on its own.</li>
+  <li><strong>Fully enclosed crate.</strong> Sheathed on every side. It suits sensitive surfaces, control cabinets, optics, electronics, and anything that could be punctured, scratched, or soaked.</li>
+</ul>
+<p>A heavier box is not automatically a better one. The right choice depends on the weight and center of gravity, how fragile the item is, how many times it will be lifted, whether it rides enclosed, and whether it will sit in storage before installation.</p>
 
 <h2>Custom crating, built to the item</h2>
-<p>White-glove starts with a crate <strong>engineered to the load</strong>, not a stock box it half-fits. That means a wooden crate or skid sized to the equipment, internal blocking so nothing shifts, and foam or cushioning wherever impact or vibration would do damage. Heavy items get a base a forklift or pallet jack can actually pick from the right points.</p>
+<p>Custom crating starts with the equipment, not a stock box it half fits. Before anyone cuts lumber, the builder needs the real dimensions including protrusions, the weight, where the center of gravity sits, which points can carry load, and what must never be touched.</p>
+<ol>
+  <li><strong>The base.</strong> Runners and deck sized for the weight, with forklift or pallet jack entry where the load can be picked in balance. Feet and frames should bear on solid structure, not on a thin span of decking.</li>
+  <li><strong>Anchoring.</strong> Where the machine has mounting holes or designated tie points, use them. Panels, handles, guards, and cable trays are rarely built to hold a machine still.</li>
+  <li><strong>Internal blocking.</strong> Moving assemblies such as tables, heads, doors, and drawers are locked or removed. Loose parts are packed and labeled separately so they cannot strike the main unit.</li>
+  <li><strong>Cushioning.</strong> Foam or isolating material goes where shock or vibration would do damage. Cushioning has to be matched to the weight resting on it: too firm transmits the hit, too soft bottoms out.</li>
+  <li><strong>Walls and lid.</strong> Stiff enough for the handling expected, and fastened so the crate can be opened without prying against the equipment.</li>
+  <li><strong>Marking.</strong> Gross weight, center of gravity, which side is up, where to lift, and whether anything may be stacked on top.</li>
+</ol>
 
-<h2>Wrap, cushion, and protect</h2>
-<p>Inside the crate, the equipment gets <strong>shrink-wrap and moisture barriers</strong> against road spray and humidity, corner and edge protection, and cushioning tuned to how fragile it is. For electronics and machined surfaces, that protection is the difference between plug-in-and-go and a warranty claim.</p>
+<h2>White-glove packaging: wrap, cushion, and protect</h2>
+<p>White-glove packaging is the layer between the equipment and the crate. It usually includes <strong>shrink-wrap or a barrier bag</strong> against road spray and humidity, corner and edge protection, padding on finished surfaces, and anti-static material for exposed electronics. Bare machined surfaces may also need a corrosion inhibitor, if the manufacturer allows it, and a sealed package often gets desiccant.</p>
+<p>One thing to plan for in winter: cold equipment brought into a warm, humid room can collect condensation. Ask the manufacturer how long it should acclimate before it is unwrapped or powered up.</p>
 
 <figure>
-  <img src="../assets/img/loads/white-glove-crated-equipment-delivery.jpg" alt="Crated and shrink-wrapped electrical equipment staged on pallets at a curbside white-glove delivery" loading="lazy" width="800" height="600">
-  <figcaption>Crated, wrapped, and palletized for a controlled set-down — packaging engineered to the item, not the truck.</figcaption>
+  <img src="../assets/img/loads/white-glove-crated-equipment-delivery.jpg" alt="Crated and shrink-wrapped equipment staged on pallets at the curb" loading="lazy" width="800" height="600">
+  <figcaption>Crated, wrapped, and palletized at the curb.</figcaption>
 </figure>
 
-<h2>Enclosed, air-ride transport</h2>
-<p>White-glove freight rides <strong>enclosed and on air-ride</strong> — out of the weather and off the road shock. It is blocked and braced so it cannot walk around the trailer, and high-value shipments can travel with shock indicators so any rough handling is visible on arrival. It is the same standard we hold for <a href="how-to-move-an-mri-machine.html">medical imaging</a> and precision machinery.</p>
+<h2>Do you need enclosed, air-ride transport?</h2>
+<p>For fragile freight, usually yes. An <strong>enclosed trailer</strong> keeps weather and road debris off the crate. <strong>Air-ride suspension</strong> uses air springs that generally give a gentler ride than steel springs. It reduces road shock but does not remove it, and it does nothing about the forces of a hard stop or a sharp curve. The crate still has to be secured.</p>
+<p>That is two separate jobs. Federal cargo securement rules deal with keeping cargo from shifting or falling on or within the vehicle. A crate can be strapped down well and still hold a machine that slides around inside it, so the anchoring in the box matters as much as the straps outside it. For how loads are held in the trailer, see <a href="blocking-bracing-and-dunnage-explained.html">blocking, bracing, and dunnage</a>.</p>
+<p>For especially sensitive items, shock and tilt indicators can be fixed to the crate. They do not protect anything, but they flag rough handling so the receiver knows to inspect closely before signing.</p>
 
 <h2>Delivery that does not stop at the tailgate</h2>
-<p>Standard freight ends when the pallet hits the dock. White-glove goes further: <strong>curbside, threshold, inside, or spot placement</strong> depending on what you booked, with the crew handling the last few feet as carefully as the last few hundred miles. Packaging and debris can be removed on request so you are left with the equipment, ready to install.</p>
+<p>Basic freight delivery often ends at the dock or the back of the truck. White-glove goes further: <strong>curbside, threshold, inside, or spot placement</strong>, depending on what was booked. Those terms are not defined the same way by every company, so write down exactly where the item should end up and who removes the packaging.</p>
+<p>Check the path before the truck arrives:</p>
+<ul>
+  <li>Is there a loading dock, or will the crate need a liftgate or a forklift? A liftgate has its own rated capacity and platform size.</li>
+  <li>Will the crated item, not just the bare machine, fit through the doors, corridors, and elevator?</li>
+  <li>Can the floor, ramp, or elevator carry the weight plus the moving equipment?</li>
+  <li>Where will it be uncrated, and is there room to take the sides off?</li>
+</ul>
+<p>When the final stretch involves jacks, skates, or a gantry, it has moved past delivery into <a href="what-is-industrial-rigging.html">industrial rigging</a> and should be planned that way.</p>
 
 <figure>
-  <img src="../assets/img/loads/palletized-equipment-curbside-unload.jpg" alt="Palletized, shrink-wrapped industrial equipment and a metal control cabinet set down for curbside unloading" loading="lazy" width="800" height="600">
-  <figcaption>The last few feet handled with the same care as the haul — set down where it needs to go, not just dropped at a dock.</figcaption>
+  <img src="../assets/img/loads/palletized-equipment-curbside-unload.jpg" alt="Shrink-wrapped equipment, a metal cabinet and a wooden crate on pallets at the curb" loading="lazy" width="800" height="600">
+  <figcaption>The last few feet need the same planning as the road miles.</figcaption>
 </figure>
 
+<h2>Who custom crates fragile machine components?</h2>
+<p>Three kinds of providers commonly do it: dedicated crating and packaging shops, specialty movers, and riggers who crate as part of a machine move. A shop is a natural fit when the part can be brought to them. On-site crating makes sense when the component is part of an installed machine that has to be disconnected, removed, and protected where it sits. The original equipment manufacturer may also publish packing instructions or sell shipping brackets, so ask them first.</p>
+<p>Whoever you choose, ask how they will anchor the item, what they need to know about its center of gravity, who locks or removes moving parts, and how the crate will be lifted at each end.</p>
+<p>We crate as part of rigging and project freight work, not as a parcel or single-load shipping counter. When freight moves between sites, it travels through our licensed broker and carrier partners. The scope is on our <a href="../services/crating-packing.html">crating and packing page</a>.</p>
+
+<h2>What to send when you ask about crating</h2>
+<ul>
+  <li>Photos from all sides, plus any manufacturer lifting or packing instructions.</li>
+  <li>Dimensions, weight, and the center of gravity if it is published.</li>
+  <li>Fragile areas, loose accessories, and any fluids that need draining.</li>
+  <li>Pickup and delivery conditions: docks, doors, stairs, elevators, and floor type.</li>
+  <li>Timing, storage between sites, and whether any leg leaves the country.</li>
+</ul>
+
 <div class="takeaways">
-  <h3>What "white glove" buys you</h3>
+  <h3>The short version</h3>
   <ul>
-    <li>A crate engineered to the item — blocking, foam, and a liftable base.</li>
-    <li>Shrink-wrap, moisture barriers, and cushioning against road shock and weather.</li>
-    <li>Enclosed, air-ride transport, blocked and braced, shock-indicator optional.</li>
-    <li>Placement past the tailgate — curbside, inside, or to the exact spot.</li>
+    <li>A skid is a base. A crate is a base plus an enclosure.</li>
+    <li>Ground crating is designed around braking, turns, vibration, and handling.</li>
+    <li>Anchor the equipment inside the crate, then secure the crate in the trailer.</li>
+    <li>Air-ride softens road shock but does not replace securement.</li>
+    <li>Define the set-down point and check the path before delivery day.</li>
   </ul>
 </div>
 
-<p>Have something fragile, high-value, or one-of-a-kind to move? Our rigging and <a href="../services/machinery-moving.html">machinery moving</a> crews crate it, haul it, and set it down right. <a href="../contact.html">Tell us what it is and where it is going.</a></p>
+<p>Moving fragile or high-value equipment as part of a machine move or project? <a href="../contact.html">Tell us what it is and where it is going.</a></p>
 `,
     faq: [
-      { q: 'What does white-glove freight mean?', a: 'It is a premium handling level for fragile, high-value, or sensitive shipments. It typically includes custom crating and cushioning, enclosed air-ride transport, and hand placement at delivery — curbside, inside, or to a specific spot — instead of a standard drop at a loading dock.' },
-      { q: 'What is custom crating?', a: 'A shipping crate built to the specific item instead of a stock box. It is sized to the equipment with internal blocking, foam or cushioning where needed, moisture protection, and a base that can be safely lifted by forklift or pallet jack from the correct points.' },
-      { q: 'Does white-glove include inside delivery?', a: 'It can. Depending on the service level you book, delivery ranges from curbside set-down to threshold, inside, or exact-spot placement, with packaging and debris removed on request so the equipment is left ready to install.' },
+      { q: 'What does white-glove freight mean?', a: 'It is a higher handling level for fragile, high-value, or sensitive shipments. It typically includes added packaging or custom crating, careful transport that is often enclosed and air-ride, and placement beyond the loading dock. The exact scope varies by provider, so confirm it in writing.' },
+      { q: 'What is custom crating?', a: 'A shipping crate built to the specific item instead of a stock box. It is sized to the equipment, with anchoring and internal blocking, cushioning where needed, moisture protection, and a base that can be lifted by forklift or pallet jack from the correct points.' },
+      { q: 'What is a skidded shipment?', a: 'Freight fastened to a skid, which is a base with runners that a forklift can get under. A skid supports the item but does not enclose it. If it needs protection from contact or weather, it may need a crate as well.' },
+      { q: 'Do I need ISPM 15 lumber for a domestic truck shipment?', a: 'Generally not for a move within the United States, because ISPM 15 is a standard for wood packaging in international trade. If the crate is leaving the country now or later, confirm the destination rules before it is built.' },
+      { q: 'Does white-glove include inside delivery?', a: 'It can. Depending on the service level booked, delivery ranges from curbside set-down to threshold, inside, or exact-spot placement. Ask who removes the packaging and debris, and confirm it before the delivery date.' },
     ],
     related: [
-      { h: 'Machinery Moving', u: '../services/machinery-moving.html' },
+      { h: 'Industrial Crating &amp; Packing', u: '../services/crating-packing.html' },
+      { h: 'Export Crating Guide', u: 'export-crating-requirements.html' },
+      { h: 'Blocking, Bracing and Dunnage', u: 'blocking-bracing-and-dunnage-explained.html' },
       { h: 'How to Move an MRI Machine', u: 'how-to-move-an-mri-machine.html' },
       { h: 'Get a Quote', u: '../contact.html' },
     ],
@@ -882,6 +940,7 @@ const POSTS = [
     cat: "Machinery Moving",
     hero: "loads/load-machine-loadout.jpg",
     date: "2026-07-03",
+    updated: "2026-12-09",
     title: "How to Move a Metal Lathe Without Twisting the Bed",
     desc: "How to move a metal lathe without twisting the bed: rigging points, chuck and tailstock prep, skating, air-ride vs flatbed, and how to level it after the move.",
     dek: "Long, headstock-heavy, and allergic to twist — a lathe move is won or lost at the rigging points and finished with a machinist level.",

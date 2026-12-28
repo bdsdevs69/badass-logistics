@@ -1,90 +1,87 @@
 module.exports = {
   slug: 'how-to-move-a-waterjet-cutter',
   cat: 'Machinery Moving',
-  hero: 'loads/load-machine-loadout.jpg',
+  hero: 'loads/tarped-machinery-flatbed-warehouse-loadout.jpg',
   date: '2026-09-23',
-  title: 'How to Move an Abrasive Waterjet Cutter',
-  desc: 'Moving a waterjet cutter: draining and clearing the catch tank of garnet, rigging the intensifier pump separately, plumbing, and re-leveling the table.',
-  dek: 'The gantry is the easy pick. The catch tank full of wet garnet is the weight nobody budgets for, and it has to come out before the machine moves an inch.',
-  tldr: 'Moving an abrasive waterjet cutter means rigging the catch tank, the intensifier pump, and the gantry as separate problems. The tank must be drained and its packed garnet removed before any lift — a neglected tank can outweigh the cutting table. The pump ships on its own frame, depressurized and locked out, tubing capped rather than kinked. The tank is re-leveled before the rails return, resealed before water returns.',
-  keywords: 'waterjet moving, waterjet cutter relocation, abrasive waterjet rigging, moving a water jet machine, waterjet catch tank removal, garnet removal waterjet',
+  updated: '2026-12-28',
+  title: 'Waterjet Movers: How to Move a Waterjet Cutter',
+  desc: 'Waterjet moving and relocation: what the rigger, service tech and licensed trades each handle, tank and pump prep, and what to send for a quote.',
+  dek: 'A waterjet move is shared work. Settle who handles the pump, the utilities, the tank cleanout and the lifts before anyone books a date.',
+  tldr: 'Waterjet movers rig and set the machine, but a relocation also needs an OEM or qualified service tech for the pump, gantry lockdown and recommissioning, and licensed trades for power and water. Before any lift, the pump is locked out and depressurized and the catcher tank is drained and cleared as the OEM manual directs. The new site ends with re-leveling and recalibration.',
+  keywords: 'waterjet movers, waterjet moving, waterjet cutter relocation, moving a water jet machine, abrasive waterjet rigging, waterjet catcher tank removal',
   body: `
-<p>A waterjet cutter looks like one machine on the floor: a gantry over a table, a pump enclosure off to the side, hose running between them. It rigs like three. The gantry and cutting head are the straightforward part — a bridge on rails, well within what any rigging crew handles daily. The catch tank underneath it and the intensifier pump beside it are where a waterjet move gets planned wrong, usually because both look lighter than they are until someone actually opens them up.</p>
+<p>Moving an abrasive waterjet takes more than a rigging crew. The rigger lifts, skates and sets the machine, the OEM or a qualified service technician handles the pump and the motion system, and licensed trades handle the utilities. The machine usually moves as several pieces or systems: the cutting table and gantry, the catcher tank, the high-pressure pump and the support equipment around them. How far it comes apart depends on the model, so the manufacturer's relocation instructions set the plan. Contact the manufacturer early, since some ask to hear from you before a machine is moved.</p>
 
-<p>The tank holds water, garnet abrasive, and years of cut sludge from whatever material the shop has been slicing. The pump runs pressures that do real damage if handled carelessly even sitting still, disconnected and cold. Get those two right and the gantry move is routine. Get them wrong and the crew finds out the hard way, with a forklift already under a tank that weighs three times what the spec sheet says empty.</p>
+<h2>Who does what on a waterjet relocation?</h2>
+<ul>
+  <li><strong>Rigger or machinery mover:</strong> surveys the route, plans the picks, moves each section, and sets and rough-levels it at the destination.</li>
+  <li><strong>OEM or qualified waterjet technician:</strong> depressurizes and disconnects the high-pressure system, installs shipping restraints, then reconnects, calibrates and commissions.</li>
+  <li><strong>Electrician:</strong> disconnects and reconnects the pump, controller and auxiliary power, and confirms the new supply matches the nameplates.</li>
+  <li><strong>Plumber or facility maintenance:</strong> supply water, drain, compressed air and any cooling connections.</li>
+  <li><strong>Your shop:</strong> backs up the controller, arranges disposal of spent abrasive and sludge, and gets the manuals out.</li>
+</ul>
+<p>Agree on that split in writing. The gap that stalls a move is usually a task each party assumed another one had.</p>
 
-<h2>Why does the catch tank weigh so much more than expected?</h2>
-<p>Because nobody weighs what's actually in it — they weigh the empty tank from a spec sheet and assume that number still applies after years of cutting. A catch tank fills with garnet abrasive that settles out of suspension and packs down at the bottom, plus swarf and cut debris from the material being processed, plus the water itself. Garnet is dense — abrasive settles into a compacted layer that is heavier per cubic foot than most people expect from something that pours like sand — and a tank that has been running for even a year or two without a full clean-out can be carrying a genuinely large accumulated mass sitting under the water line where nobody can see it.</p>
-<p>A shop that has never fully emptied the tank has no real number for what's in there, only an estimate based on how long it's been running and what's been cut. That is the number that has to be confirmed before rigging plans a lift point or a crew tries to tip the tank onto a skid — not the catalog weight for the empty vessel.</p>
+<h2>What should you have ready for a waterjet moving quote?</h2>
+<ul>
+  <li>Make, model, serial number and table size</li>
+  <li>Pump type (intensifier or direct-drive) and a photo of its nameplate</li>
+  <li>The installation or relocation manual, with section weights, lift points and footprint</li>
+  <li>Photos of the machine, the inside of the tank, the pump and every auxiliary unit: abrasive hopper, chiller, water treatment, abrasive removal system</li>
+  <li>When the tank was last cleaned out, and what materials have been cut since</li>
+  <li>Door widths and heights, aisle turns, ramps, pits and dock details at both sites</li>
+  <li>Whether the machine stays in the building or ships to another site, and the dates it can be down</li>
+</ul>
 
-<h2>How is the catch tank drained and cleared before the move?</h2>
-<p>In stages, because water, sludge, and packed garnet do not come out the same way or at the same rate. Water drains first through the tank's normal drain fitting or a pump-out, down to whatever level the sludge starts. Below that, the packed garnet and swarf layer has to be physically removed — vacuumed out with an industrial wet vac or shoveled out through an access port, depending on the tank's design and how solid the accumulation has become. A tank that has run for years without cleaning can have abrasive packed hard enough at the bottom that it behaves more like wet concrete than loose grit, and that layer does not vacuum out easily.</p>
-<p>Some shops treat a relocation as the excuse to finally do the full clean-out that routine maintenance kept deferring. That is the right instinct — moving a tank full of garnet costs real crew time in lifting capacity and disposal handling either way, and it is far easier to do that work with the tank stationary and accessible than after it is loaded on a trailer.</p>
+<h2>What should happen before the machine is shut down?</h2>
+<p>Record how the machine performs while it still runs. Cut a test part, measure it and keep it with the results, so there is something to compare against after the move. Back up the controller: machine parameters, calibration files, cutting libraries and part programs, along with any software licence keys or dongles. Note open faults, leaks and worn items so they are not later mistaken for move damage, and so the technician can bring seals, filters or other parts to the reinstall. Photograph and label every cable, hose and pipe connection before anything comes apart.</p>
 
-<div class="keyfacts">
-  <h3>What the catch tank actually holds</h3>
-  <ul>
-    <li>Standing water, drained first through the normal drain path</li>
-    <li>Garnet abrasive that settled out and compacted at the bottom over the tank's service life</li>
-    <li>Swarf and cut debris from whatever material the shop has processed</li>
-    <li>A false floor or slat grating, which comes out and moves separately</li>
-    <li>Sludge that behaves like loose material near the surface and packed fill deeper down</li>
-  </ul>
-</div>
+<h2>How is the pump made safe and moved?</h2>
+<p>A qualified technician shuts the system down, relieves stored pressure, locks out the electrical supply and verifies zero pressure before any high-pressure fitting is loosened. That applies to intensifier and direct-drive pumps alike. Switching the pump off is not the same as verifying it is depressurized.</p>
+<p>The pump is normally a separate lift on its own frame or enclosure. It is picked at the points the manufacturer identifies, never by tubing, hoses or the control panel, and it travels upright and secured. Open ports and lines are capped and tagged as they come apart, because grit in a fitting can show up later as a plugged orifice or a damaged seal. High-pressure tubing is supported and protected in its formed shape, not bent to clear a doorway. If the pump or its lines could see freezing temperatures in transit or storage, ask the OEM how to drain or winterize them.</p>
 
-<h2>Where does the removed garnet and sludge go?</h2>
-<p>Into containment and off to disposal, not into a floor drain or a dumpster with the rest of the shop's scrap. Spent garnet mixed with cutting swarf carries whatever the machine has been cutting — metal fines, coatings, sometimes material that changes how it has to be handled depending on what the shop processes. It gets containerized for whatever disposal or reclamation path the shop already uses for spent abrasive, the same path routine maintenance would use, just at relocation volume instead of a normal cleaning cycle. This is worth confirming with the shop before move day, because it is their waste stream and their disposal arrangement, not something a rigging crew should be guessing at on site.</p>
+<h2>What happens to the water, garnet and sludge?</h2>
+<p>The catcher tank is drained and cleared before it moves, to the level the OEM manual requires. Water comes off first. The settled garnet and cutting debris underneath do not drain with it and have to be shoveled, vacuumed or pulled out by an abrasive removal system. Slats and supports usually come out to reach it, and a tank that has gone a long time without cleaning can be packed hard, so allow time.</p>
+<p>Do not plan a pick from an empty-tank figure until the tank really is empty. Residual abrasive adds weight the drawing does not show, and leftover water can shift as the load tilts.</p>
+<p>Disposal belongs to the shop's waste arrangement. Spent garnet carries whatever the machine has been cutting, so whether it can go out as ordinary industrial waste depends on those materials and local rules. Settle that with your environmental contact or waste hauler before move day, and keep sludge and tank water out of floor drains unless your discharge rules allow it. The abrasive hopper and feed lines should be emptied too, and the garnet kept dry.</p>
 
-<h2>How is the gantry and table rigged once the tank is clear?</h2>
-<p>As a straightforward frame lift, once the tank underneath it is no longer a hazard or a weight unknown. The gantry, rails, and cutting head come apart at the joints the manufacturer designed for service and shipping — the bridge typically separates from its base rails, and the Z-axis head is secured or removed depending on the model. Lift points are the structural frame members, never the linear rails, the drive belts, or the cable carriers that route wiring and hose along the gantry's travel. Those components are precise and comparatively fragile next to the frame they're bolted to.</p>
-<p>The cutting table itself — the slat bed the workpiece sits on — usually lifts separately from the tank it sits inside, since the two are often independent structures even though they look like one unit from the floor. Slats get bundled and tagged for position if the shop wants the same cutting-zone layout at the new site, since a scrambled slat bed is an annoyance to rebuild from scratch.</p>
+<h2>How are the gantry, table and catcher tank rigged?</h2>
+<p>The gantry or bridge is locked or restrained with the manufacturer's shipping hardware so it and the cutting head carriage cannot travel while the machine is lifted or trucked. If the original brackets are gone, ask the OEM for replacements instead of improvising with straps across the rails.</p>
+<p>Where the design separates, the catcher tank is its own lift, apart from the motion system and the pump. Other machines, often smaller ones, are built to move with the bridge supported on the tank frame. Either way, lift only at the designated structural points and keep slings and forks clear of linear rails, ball screws or belts, bellows and cable carriers. Long tanks can twist if picked from the wrong places, so follow the lift drawing for spreader bars and fork positions.</p>
+<p>A move between sites adds cradling, tie-down and weather protection. Transport runs through our licensed broker and carrier partners.</p>
 
-<h2>Why does the intensifier pump move as its own lift?</h2>
-<p>Because it is a precision high-pressure unit bolted to its own base, not a component that rides along with the gantry, and because the pressures it's built for demand it be handled on its own terms even powered down. The intensifier or direct-drive pump — whichever pressurization system the machine runs — sits on its own skid or frame, usually enclosed in its own cabinet, separate from the cutting station entirely. It gets isolated, depressurized, and locked out by the machine's qualified operator or the OEM's service tech on its own schedule before anyone opens a fitting, following the same discipline used for any pressurized system before it is worked on.</p>
-<p>Once it's confirmed at zero pressure, the pump lifts on its designated frame points, never by the hydraulic lines, the high-pressure tubing, or the control panel. The internals — cylinders, check valves, seals — are precision-fit components that do not tolerate being racked or shock-loaded, so the pump rides upright and secured against the kind of jolt a forklift ramp or a rough trailer bed can deliver.</p>
+<h2>What does the new site need before the machine arrives?</h2>
+<p>Work from the manufacturer's site preparation guide, not from what happens to be available at the old bay. Check electrical supply for the pump and controller, water supply flow, pressure, temperature and quality, a drain that is permitted to receive the discharge, and compressed air. Some installations also need a chiller, water softening or filtration, or a closed-loop system, and each of those is another item to disconnect, move and recommission. Leave room around the tank for loading material, servicing the pump and emptying abrasive. Have the utilities stubbed in before delivery, so the sections can be set in their final positions once.</p>
 
-<h2>What happens to the high-pressure plumbing during the move?</h2>
-<p>It gets disconnected, drained, and capped — never bent to route around an obstacle, and never left open. The tubing between the pump and the cutting head runs at pressures far beyond anything in a normal shop air or hydraulic line, and it's built with correspondingly tight bend radii and fitting tolerances. Forcing a kink into it to make it clear a doorway, or leaving a fitting open where dirt and moisture can get in, both turn into a commissioning problem at the new site rather than staying a moving-day inconvenience.</p>
-<p>Every disconnected line gets capped the moment it's open, tagged for which port it came from, and the tubing itself is coiled or crated according to its actual bend radius rather than however it happens to lie flat in a box. Contamination is the quiet risk here — waterjet plumbing runs fine orifices and check valves, and grit or debris introduced during a move shows up later as a clogged orifice or a pump that won't build pressure, not as anything visible during the move itself.</p>
+<h2>How is a waterjet re-leveled and recalibrated?</h2>
+<p>Confirm the new floor first. It has to carry the tank full of water and abrasive plus the material you will load on the slats, not just the dry weight set down on move day. Then position the sections and level them in the order the OEM specifies. Where the tank and motion system stand independently, each gets leveled and their relationship checked. See <a href="machine-leveling-and-alignment.html">machine leveling and alignment</a> for how that work is done.</p>
+<p>The technician then removes the shipping restraints, reconnects utilities, inspects seals, refills the tank and checks for leaks. Pressure comes up in stages while fittings are watched. Abrasive flow is verified, the axes are homed, and squareness, height sensing and nozzle alignment are calibrated as the machine requires. A test part measured against its drawing is the sign-off. A machine that powers up and moves has not yet shown it cuts accurately.</p>
 
-<h2>How is the machine set up and re-leveled at the new site?</h2>
-<p>On a level, adequately supported floor, with the tank re-leveled independently before the gantry rails go back on top of it. Waterjet tables run tight tolerances on the gantry's travel — a table that's out of level even slightly translates into cut accuracy drifting across the work envelope, since the gantry rides rails that assume a flat reference. The tank gets shimmed and leveled first, on its own, before the rail structure is reassembled onto it, rather than leveling the whole stack as one unit and hoping the tank underneath happens to be flat.</p>
-<p>Floor loading matters here in a way that's easy to underweight: a filled catch tank at the new site, once water and a fresh charge of garnet are back in it, is carrying real weight again — potentially close to what it weighed loaded at the old site before the move. That load needs to land on a floor rated to carry it long-term, not just for the few minutes a rigging crew needs to set it down.</p>
-
-<h2>How does the tank get resealed and refilled?</h2>
-<p>By checking every seam and gasket the disassembly touched before water goes back in, then filling and running a leak check before the machine is asked to cut anything. Tanks that split into sections for shipping, or that had access panels removed for the garnet clean-out, have gaskets and seals that get inspected and often replaced rather than reused on faith — a seal that sat dry through a move and a reassembly is a worse bet than a fresh one. The tank gets filled to its working level and left to sit and checked for leaks at every seam before the pump comes up to pressure for the first time.</p>
-<p>Fresh garnet — or the reclaimed abrasive that was saved from the old tank, if the shop runs a reclamation system — goes in after the water is confirmed sound, not before. Running the pump dry or against a leaking seal to "check" it is how a new fitting gets damaged on its first cycle instead of its thousandth.</p>
-
-<h2>What has to be checked before the first cut?</h2>
-<p>Pressure build-up on the intensifier, brought up gradually by whoever commissions the machine rather than jumped straight to full working pressure, along with every reconnected fitting checked for weeping under load before the machine is trusted with a real part. The abrasive feed system — hopper, metering valve, mixing tube — gets confirmed to be feeding correctly, since a move is exactly the kind of disruption that knocks a metering valve's calibration off. Motion system homing and any tool-center-point calibration the controller uses get re-run, the same way any CNC axis gets re-referenced after a machine has been physically moved and re-leveled, because the controller's idea of where zero is does not survive a relocation by assumption.</p>
-<p>Water quality at the new site is worth a check too if the machine wasn't already fed from the same supply — some waterjet systems are sensitive to mineral content and hardness in ways that show up as orifice wear or check-valve fouling well before anyone traces it back to the water.</p>
+<h2>How does a waterjet move compare with other machine tools?</h2>
+<p>The wet tank and ultra-high-pressure system are what set it apart. A laser brings optics and gas handling instead, covered in <a href="how-to-move-a-laser-cutter.html">how to move a laser cutter</a>, and machining centers are covered in <a href="how-to-move-a-cnc-machine.html">how to move a CNC machine</a>. For crews, see <a href="../services/cnc-machine-movers.html">CNC machine movers</a>, or <a href="../services/machinery-moving.html">machinery moving</a> when the whole cutting department is going. To get a plan started, send the items listed above through the <a href="../contact.html">contact page</a>.</p>
 
 <div class="takeaways">
   <h3>Bottom line</h3>
   <ul>
-    <li>The catch tank's garnet and sludge weight is the unknown that gets skipped — confirm it before rigging plans around the spec sheet's empty weight.</li>
-    <li>Drain water, then physically clear packed garnet and swarf, before the tank is lifted or tipped.</li>
-    <li>The intensifier pump is its own lift on its own frame, depressurized and locked out before any fitting opens.</li>
-    <li>High-pressure tubing gets capped and coiled to its bend radius, never kinked to route around an obstacle.</li>
-    <li>Level the tank on its own before the gantry rails go back on top of it — cut accuracy depends on it.</li>
-    <li>Reseal, leak-check on water, and bring pressure up gradually before the machine cuts anything real.</li>
+    <li>Assign the pump, utilities, tank cleanout, rigging and calibration to named parties.</li>
+    <li>Verify the pump is depressurized and locked out before fittings open.</li>
+    <li>Clear water and abrasive from the tank before the lift, and arrange disposal ahead.</li>
+    <li>Lock the gantry, then re-level, recalibrate and cut a test part.</li>
   </ul>
 </div>
-
-<p>Moving a waterjet cell, or a cutting department with more than one machine in it? That's <a href="../services/machinery-moving.html">machinery moving</a> with the same precision-alignment discipline as the rest of the shop floor, backed by <a href="../services/millwright-services.html">millwright services</a> for the leveling and re-referencing once the machine lands. Transport between sites runs through our licensed broker and carrier partners. Send the tank photos and the pump's nameplate data and we will build the plan around them — <a href="../contact.html">start here</a>.</p>
 `,
   faq: [
-    { q: 'Why is a waterjet catch tank so much heavier than its listed weight?', a: 'The listed weight is usually the empty tank from a spec sheet. In service, the tank accumulates garnet abrasive that settles and compacts at the bottom, plus cut swarf and debris, all sitting under the water line where it is easy to miss. A tank that has run for a year or more without a full clean-out can be carrying an accumulated mass well beyond its empty rating, and that number has to be confirmed before a lift is planned.' },
-    { q: 'Does the catch tank need to be fully emptied before a waterjet cutter can be moved?', a: 'Yes. Water drains first through the tank\'s normal drain path, and the packed garnet and swarf layer below it is physically removed — vacuumed or shoveled out through an access port — since it does not drain with the water. A tank moved with abrasive still packed inside is both far heavier than expected and prone to shifting load during transport.' },
-    { q: 'Does the intensifier pump move with the rest of the machine?', a: 'It moves as its own lift, not as a component riding along with the gantry. The pump is isolated, depressurized, and locked out before any fitting is opened, then lifted on its designated frame points — never by the hydraulic lines, high-pressure tubing, or control panel. Its internals are precision-fit and do not tolerate being racked or shock-loaded.' },
-    { q: 'What happens to the high-pressure tubing between the pump and the cutting head?', a: 'It is disconnected, drained, and capped at every open port, then coiled or crated according to its actual bend radius. It is never kinked or forced to route around an obstacle, since the tubing is built to tight tolerances for the pressures it runs, and contamination introduced during a move — grit or debris in an open fitting — tends to show up later as a clogged orifice rather than as a visible problem during the move itself.' },
-    { q: 'Why does the tank get re-leveled separately from the gantry?', a: 'Because the gantry rides rails that assume a flat reference surface, and cut accuracy across the work envelope depends on that reference being true. The tank is shimmed and leveled on its own before the rail structure is reassembled onto it, rather than treating the whole stack as one unit and hoping the tank underneath is flat.' },
-    { q: 'What has to be verified before a relocated waterjet cuts its first real part?', a: 'Gradual pressure build-up on the intensifier with every reconnected fitting checked for weeping, the abrasive feed system confirmed to be metering correctly, and the motion system re-homed with any tool-center-point calibration re-run, since a physical move and re-leveling does not preserve the controller\'s prior reference points.' },
+    { q: 'Who moves a waterjet cutter?', a: 'A machinery mover or rigger moves and sets the sections. The OEM or a qualified waterjet technician handles the high-pressure system, shipping restraints and commissioning, and licensed trades handle electrical and plumbing connections. Confirm with the manufacturer what it requires for warranty before booking.' },
+    { q: 'Does the catcher tank have to be emptied before moving a waterjet?', a: 'Plan on draining the water and removing settled abrasive and cutting debris, to the level the OEM relocation instructions require. The solids do not drain out with the water, and whatever stays in the tank adds weight that the empty-machine figures leave out.' },
+    { q: 'Can a waterjet be moved in one piece?', a: 'Some smaller or integrated machines are designed to move as a unit once drained, with the gantry restrained and the pump handled as the manufacturer directs. Larger systems are usually disassembled. The model-specific installation or relocation manual decides it.' },
+    { q: 'Does the intensifier pump move with the rest of the machine?', a: 'It is normally handled as its own lift. A qualified technician depressurizes it, locks it out and caps the open connections first. It is lifted at designated points, never by tubing, hoses or the control panel. A direct-drive pump needs the same care.' },
+    { q: 'Does a waterjet need recalibration after it is moved?', a: 'Yes, plan on it. The machine is re-leveled, leak-checked and brought up to pressure, then homed and calibrated as the OEM specifies, and proven with a measured test part.' },
   ],
   related: [
+    { h: 'CNC Machine Movers', u: '../services/cnc-machine-movers.html' },
     { h: 'Machinery Moving & Installation', u: '../services/machinery-moving.html' },
-    { h: 'Millwright Services', u: '../services/millwright-services.html' },
+    { h: 'How to Move a Laser Cutter', u: 'how-to-move-a-laser-cutter.html' },
+    { h: 'How to Move a CNC Machine', u: 'how-to-move-a-cnc-machine.html' },
     { h: 'Machine Leveling and Alignment', u: 'machine-leveling-and-alignment.html' },
-    { h: 'What Is a Machinery Move Survey?', u: 'what-is-a-machinery-move-survey.html' },
   ],
 };
